@@ -1,0 +1,7 @@
+scenario_name,mortality_rate,mortality_ref,time_at_slaughter_days,slaughter_ref,notes,result_days_in_pain_adjusted,SADs
+Farmed silkworm larvae,0.1615,"""Disease seems to be a fairly significant cause of silkworm mortality, killing between 10% and 47% of worms depending on the country."" (source)
+
+Mortality by country:
+- India: 15-47%% mortality rate - 18% of total production
+- China: 10-15% mortality rate - 80% of total production
+- Other: Assume 10-47% mortality rate - 2% of total production",42.0,6 week larval stage. Boiled alive during cocoon. (source),,#N/A,#N/A

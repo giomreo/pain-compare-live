@@ -1,0 +1,9 @@
+scenario_name,mortality_rate,mortality_ref,time_at_slaughter_days,slaughter_ref,notes
+Farmed shrimp (Extensive farming),,,115.0,,
+Farmed shrimp (Semi-intensive farming),,,115.0,,
+Farmed shrimp (Intensive farming),,,115.0,,
+Farmed shrimp (Super-intensive farming),,,115.0,,
+Shrimp slaughter through asphyxiation in ice slurry,,,,,
+"Electrocution of shrimp while fully conscious (suffering per second, assuming electricution is 33.33% disabling and 66.67% excruciating as with a chicken)",,,,,
+"Electrocution of shrimp while fully conscious (suffering per second, assuming electricution is 100% excruciating at this voltage)",,,,,
+"Electrocution of shrimp while fully conscious (suffering per second, averaging of above cases)",,,,,

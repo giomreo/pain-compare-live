@@ -1,0 +1,15 @@
+animal,coefficient_giving_2017_as_defined,coefficient_giving_2017_moral_standing,rp_staff_2019_marcus_davies,rp_staff_2019_peter_hurford,rp_book_2024_mean,rp_book_2024_p5,rp_book_2024_median,rp_book_2024_p95,aim_combined,stand_in_for,rp_2023_mean,rp_2023_p5,rp_2023_median,rp_2023_p95
+Pigs,,,,0.93,0.96,0.80,0.99,1.00,0.9423,,,,,
+Cattle,0.75,0.80,0.85,0.91,,,,,0.8254,,0.91,0.712,0.945,0.99
+Sheep,,,,,,,,,0.8656,large mammals,,,,
+Rabbits,,,,,,,,,0.8461,rodents,,,,
+Chickens,0.70,0.80,,0.88,0.87,0.75,0.89,0.95,0.8083,,,,,
+Octopuses,,,0.70,0.78,0.75,0.50,0.78,0.90,0.7435,,,,,
+Rainbow trout,0.60,0.70,,,,,,,0.6481,,,,,
+Carp,,,,0.45,0.70,0.55,0.70,0.85,0.5631,,,,,
+Salmon,,,,0.45,,,,,0.5698,finfish,,,,
+Shrimp,,,,0.43,0.40,0.20,0.37,0.70,0.4161,,,,,
+Crabs,0.07,0.20,0.30,,,,,,0.1613,,0.426,0.078,0.308,0.85
+Black soldier fly,,,,0.29,0.35,0.10,0.35,0.60,0.3208,,,,,
+Silkworms,,,,0.08,,,,,0.0820,,0.082,0.002,0.039,0.239
+Black soldier fly larvae,,,,,,,,,0.0820,silkworm value (larvae group),0.082,0.002,0.039,0.239

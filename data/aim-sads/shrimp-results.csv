@@ -1,0 +1,337 @@
+scenario_name,issue,metric,value
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Annoying pain,6.46875
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Annoying pain,6.776674479
+Farmed shrimp (Extensive farming),High temperature,Annoying pain,2.6153875
+Farmed shrimp (Extensive farming),Low temperature ,Annoying pain,0.4552083333
+Farmed shrimp (Extensive farming),Low salinity,Annoying pain,34.56327995
+Farmed shrimp (Extensive farming),Non-optimal pH,Annoying pain,3.263125
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Annoying pain,6.083170573
+Farmed shrimp (Extensive farming),Water pollutants,Annoying pain,0.5664149306
+Farmed shrimp (Extensive farming),High stocking density,Annoying pain,51.75
+Farmed shrimp (Extensive farming),Lack of substrate,Annoying pain,4.165875
+Farmed shrimp (Extensive farming),Predators,Annoying pain,2.328678125
+Farmed shrimp (Extensive farming),Malnutrition,Annoying pain,0.43728125
+Farmed shrimp (Extensive farming),Hunger,Annoying pain,0.659749275
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Annoying pain,0.00296484375
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Annoying pain,3.773185938
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Annoying pain,0.159215625
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Annoying pain,0.16209375
+Farmed shrimp (Extensive farming),Waterless transport,Annoying pain,0.04483652778
+Farmed shrimp (Extensive farming),Water-based transport,Annoying pain,0.7494798958
+Farmed shrimp (Extensive farming),Harvest,Annoying pain,0.002777777778
+Farmed shrimp (Extensive farming),Slaughter,Annoying pain,0
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Hurtful pain,0.7115625
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Hurtful pain,1.593229167
+Farmed shrimp (Extensive farming),High temperature,Hurtful pain,0.25875
+Farmed shrimp (Extensive farming),Low temperature ,Hurtful pain,0.02395833333
+Farmed shrimp (Extensive farming),Low salinity,Hurtful pain,0.1736979167
+Farmed shrimp (Extensive farming),Non-optimal pH,Hurtful pain,0.326671875
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Hurtful pain,6.326497396
+Farmed shrimp (Extensive farming),Water pollutants,Hurtful pain,0.2315972222
+Farmed shrimp (Extensive farming),High stocking density,Hurtful pain,5.75
+Farmed shrimp (Extensive farming),Lack of substrate,Hurtful pain,0.1466142188
+Farmed shrimp (Extensive farming),Predators,Hurtful pain,0.06708333333
+Farmed shrimp (Extensive farming),Malnutrition,Hurtful pain,0.00021875
+Farmed shrimp (Extensive farming),Hunger,Hurtful pain,0.06525
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Hurtful pain,0.01048177083
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Hurtful pain,0.4192708333
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Hurtful pain,1.275
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Hurtful pain,0.40625
+Farmed shrimp (Extensive farming),Waterless transport,Hurtful pain,0.02870833333
+Farmed shrimp (Extensive farming),Water-based transport,Hurtful pain,0.2502604167
+Farmed shrimp (Extensive farming),Harvest,Hurtful pain,0.01916666667
+Farmed shrimp (Extensive farming),Slaughter,Hurtful pain,3.356481481e-05
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Disabling pain,0.00646875
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Disabling pain,0.01425520833
+Farmed shrimp (Extensive farming),High temperature,Disabling pain,0.000575
+Farmed shrimp (Extensive farming),Low temperature ,Disabling pain,0
+Farmed shrimp (Extensive farming),Low salinity,Disabling pain,0.001736979167
+Farmed shrimp (Extensive farming),Non-optimal pH,Disabling pain,0.00359375
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Disabling pain,0.06239149306
+Farmed shrimp (Extensive farming),Water pollutants,Disabling pain,0.0003993055556
+Farmed shrimp (Extensive farming),High stocking density,Disabling pain,0
+Farmed shrimp (Extensive farming),Lack of substrate,Disabling pain,5.390625e-06
+Farmed shrimp (Extensive farming),Predators,Disabling pain,2.395833333e-05
+Farmed shrimp (Extensive farming),Malnutrition,Disabling pain,0
+Farmed shrimp (Extensive farming),Hunger,Disabling pain,3.625e-07
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Disabling pain,0.01647135417
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Disabling pain,0.0001677083333
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Disabling pain,0.159375
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Disabling pain,0.24375
+Farmed shrimp (Extensive farming),Waterless transport,Disabling pain,4.416666667e-05
+Farmed shrimp (Extensive farming),Water-based transport,Disabling pain,0.001001041667
+Farmed shrimp (Extensive farming),Harvest,Disabling pain,0.005555555556
+Farmed shrimp (Extensive farming),Slaughter,Disabling pain,0.00265162037
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Excruciating pain,0.00071875
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Excruciating pain,0.0012578125
+Farmed shrimp (Extensive farming),High temperature,Excruciating pain,0.0002875
+Farmed shrimp (Extensive farming),Low temperature ,Excruciating pain,0
+Farmed shrimp (Extensive farming),Low salinity,Excruciating pain,0.0008684895833
+Farmed shrimp (Extensive farming),Non-optimal pH,Excruciating pain,0.000359375
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Excruciating pain,0.006239149306
+Farmed shrimp (Extensive farming),Water pollutants,Excruciating pain,0.0001996527778
+Farmed shrimp (Extensive farming),High stocking density,Excruciating pain,0
+Farmed shrimp (Extensive farming),Lack of substrate,Excruciating pain,5.390625e-06
+Farmed shrimp (Extensive farming),Predators,Excruciating pain,4.791666667e-05
+Farmed shrimp (Extensive farming),Malnutrition,Excruciating pain,0
+Farmed shrimp (Extensive farming),Hunger,Excruciating pain,3.625e-07
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Excruciating pain,2.994791667e-05
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Excruciating pain,8.385416667e-05
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Excruciating pain,0.000159375
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Excruciating pain,0.00040625
+Farmed shrimp (Extensive farming),Waterless transport,Excruciating pain,2.208333333e-05
+Farmed shrimp (Extensive farming),Water-based transport,Excruciating pain,0.0003003125
+Farmed shrimp (Extensive farming),Harvest,Excruciating pain,0.0002777777778
+Farmed shrimp (Extensive farming),Slaughter,Excruciating pain,0.0006712962963
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Annoying pain,3.71953125
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Annoying pain,4.082139627
+Farmed shrimp (Semi-intensive farming),High temperature,Annoying pain,1.79471875
+Farmed shrimp (Semi-intensive farming),Low temperature ,Annoying pain,0.4552083333
+Farmed shrimp (Semi-intensive farming),Low salinity,Annoying pain,25.82314019
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Annoying pain,2.537986111
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Annoying pain,5.353190104
+Farmed shrimp (Semi-intensive farming),Water pollutants,Annoying pain,0.7646601563
+Farmed shrimp (Semi-intensive farming),High stocking density,Annoying pain,87.97377813
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Annoying pain,27.7725
+Farmed shrimp (Semi-intensive farming),Predators,Annoying pain,0.5228421094
+Farmed shrimp (Semi-intensive farming),Malnutrition,Annoying pain,0.2477927083
+Farmed shrimp (Semi-intensive farming),Hunger,Annoying pain,0.3733314667
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Annoying pain,0.0038671875
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Annoying pain,4.921546875
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Annoying pain,0.2260861875
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Annoying pain,0.230173125
+Farmed shrimp (Semi-intensive farming),Waterless transport,Annoying pain,0.2241826389
+Farmed shrimp (Semi-intensive farming),Water-based transport,Annoying pain,0.9493412014
+Farmed shrimp (Semi-intensive farming),Harvest,Annoying pain,0.002777777778
+Farmed shrimp (Semi-intensive farming),Slaughter,Annoying pain,0
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Hurtful pain,0.4091484375
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Hurtful pain,0.9597309028
+Farmed shrimp (Semi-intensive farming),High temperature,Hurtful pain,0.177890625
+Farmed shrimp (Semi-intensive farming),Low temperature ,Hurtful pain,0.02395833333
+Farmed shrimp (Semi-intensive farming),Low salinity,Hurtful pain,0.1297743056
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Hurtful pain,0.254078125
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Hurtful pain,5.567317708
+Farmed shrimp (Semi-intensive farming),Water pollutants,Hurtful pain,0.31265625
+Farmed shrimp (Semi-intensive farming),High stocking density,Hurtful pain,9.775
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Hurtful pain,0.977428125
+Farmed shrimp (Semi-intensive farming),Predators,Hurtful pain,0.016171875
+Farmed shrimp (Semi-intensive farming),Malnutrition,Hurtful pain,0.0001239583333
+Farmed shrimp (Semi-intensive farming),Hunger,Hurtful pain,0.09333333333
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Hurtful pain,0.013671875
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Hurtful pain,0.546875
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Hurtful pain,1.8105
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Hurtful pain,0.576875
+Farmed shrimp (Semi-intensive farming),Waterless transport,Hurtful pain,0.1435416667
+Farmed shrimp (Semi-intensive farming),Water-based transport,Hurtful pain,0.3169965278
+Farmed shrimp (Semi-intensive farming),Harvest,Hurtful pain,0.01916666667
+Farmed shrimp (Semi-intensive farming),Slaughter,Hurtful pain,3.356481481e-05
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Disabling pain,0.00371953125
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Disabling pain,0.008587065972
+Farmed shrimp (Semi-intensive farming),High temperature,Disabling pain,0.0019765625
+Farmed shrimp (Semi-intensive farming),Low temperature ,Disabling pain,0
+Farmed shrimp (Semi-intensive farming),Low salinity,Disabling pain,0.001297743056
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Disabling pain,0.002795138889
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Disabling pain,0.05490451389
+Farmed shrimp (Semi-intensive farming),Water pollutants,Disabling pain,0.0005390625
+Farmed shrimp (Semi-intensive farming),High stocking density,Disabling pain,0.0006109375
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Disabling pain,3.59375e-05
+Farmed shrimp (Semi-intensive farming),Predators,Disabling pain,1.6171875e-05
+Farmed shrimp (Semi-intensive farming),Malnutrition,Disabling pain,0
+Farmed shrimp (Semi-intensive farming),Hunger,Disabling pain,9.333333333e-07
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Disabling pain,0.021484375
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Disabling pain,0.00021875
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Disabling pain,0.2263125
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Disabling pain,0.346125
+Farmed shrimp (Semi-intensive farming),Waterless transport,Disabling pain,0.0002208333333
+Farmed shrimp (Semi-intensive farming),Water-based transport,Disabling pain,0.001267986111
+Farmed shrimp (Semi-intensive farming),Harvest,Disabling pain,0.005555555556
+Farmed shrimp (Semi-intensive farming),Slaughter,Disabling pain,0.00265162037
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Excruciating pain,0.00041328125
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Excruciating pain,0.0007576822917
+Farmed shrimp (Semi-intensive farming),High temperature,Excruciating pain,0.0019765625
+Farmed shrimp (Semi-intensive farming),Low temperature ,Excruciating pain,0
+Farmed shrimp (Semi-intensive farming),Low salinity,Excruciating pain,0.0006488715278
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Excruciating pain,0.0002795138889
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Excruciating pain,0.005490451389
+Farmed shrimp (Semi-intensive farming),Water pollutants,Excruciating pain,0.00026953125
+Farmed shrimp (Semi-intensive farming),High stocking density,Excruciating pain,0.0006109375
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Excruciating pain,3.59375e-05
+Farmed shrimp (Semi-intensive farming),Predators,Excruciating pain,3.234375e-05
+Farmed shrimp (Semi-intensive farming),Malnutrition,Excruciating pain,0
+Farmed shrimp (Semi-intensive farming),Hunger,Excruciating pain,9.333333333e-07
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Excruciating pain,3.90625e-05
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Excruciating pain,0.000109375
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Excruciating pain,0.0002263125
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Excruciating pain,0.000576875
+Farmed shrimp (Semi-intensive farming),Waterless transport,Excruciating pain,0.0001104166667
+Farmed shrimp (Semi-intensive farming),Water-based transport,Excruciating pain,0.0003803958333
+Farmed shrimp (Semi-intensive farming),Harvest,Excruciating pain,0.0002777777778
+Farmed shrimp (Semi-intensive farming),Slaughter,Excruciating pain,0.0006712962963
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Annoying pain,0.646875
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Annoying pain,1.2923125
+Farmed shrimp (Intensive farming),High temperature,Annoying pain,0.3724722222
+Farmed shrimp (Intensive farming),Low temperature ,Annoying pain,0.059296875
+Farmed shrimp (Intensive farming),Low salinity,Annoying pain,29.79817708
+Farmed shrimp (Intensive farming),Non-optimal pH,Annoying pain,0.6828125
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Annoying pain,3.949930556
+Farmed shrimp (Intensive farming),Water pollutants,Annoying pain,0.134765625
+Farmed shrimp (Intensive farming),High stocking density,Annoying pain,97.747125
+Farmed shrimp (Intensive farming),Lack of substrate,Annoying pain,52.76775
+Farmed shrimp (Intensive farming),Predators,Annoying pain,0.0694183125
+Farmed shrimp (Intensive farming),Malnutrition,Annoying pain,0.26236875
+Farmed shrimp (Intensive farming),Hunger,Annoying pain,0.4266645333
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Annoying pain,0.00495
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Annoying pain,6.29958
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Annoying pain,0.146478375
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Annoying pain,0.14912625
+Farmed shrimp (Intensive farming),Waterless transport,Annoying pain,0.6725479167
+Farmed shrimp (Intensive farming),Water-based transport,Annoying pain,0.6995145694
+Farmed shrimp (Intensive farming),Harvest,Annoying pain,0.001909722222
+Farmed shrimp (Intensive farming),Slaughter,Annoying pain,0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Hurtful pain,0.071875
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Hurtful pain,0.14274375
+Farmed shrimp (Intensive farming),High temperature,Hurtful pain,0.06588541667
+Farmed shrimp (Intensive farming),Low temperature ,Hurtful pain,0.0005989583333
+Farmed shrimp (Intensive farming),Low salinity,Hurtful pain,0.1497395833
+Farmed shrimp (Intensive farming),Non-optimal pH,Hurtful pain,0.0359375
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Hurtful pain,3.993055556
+Farmed shrimp (Intensive farming),Water pollutants,Hurtful pain,0.044921875
+Farmed shrimp (Intensive farming),High stocking density,Hurtful pain,17.25
+Farmed shrimp (Intensive farming),Lack of substrate,Hurtful pain,1.857113438
+Farmed shrimp (Intensive farming),Predators,Hurtful pain,0.00244375
+Farmed shrimp (Intensive farming),Malnutrition,Hurtful pain,0.00013125
+Farmed shrimp (Intensive farming),Hunger,Hurtful pain,0.1066666667
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Hurtful pain,0.0175
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Hurtful pain,0.7
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Hurtful pain,1.173
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Hurtful pain,0.37375
+Farmed shrimp (Intensive farming),Waterless transport,Hurtful pain,0.430625
+Farmed shrimp (Intensive farming),Water-based transport,Hurtful pain,0.2335763889
+Farmed shrimp (Intensive farming),Harvest,Hurtful pain,0.01317708333
+Farmed shrimp (Intensive farming),Slaughter,Hurtful pain,3.356481481e-05
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Disabling pain,0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Disabling pain,0.0023
+Farmed shrimp (Intensive farming),High temperature,Disabling pain,0.0008784722222
+Farmed shrimp (Intensive farming),Low temperature ,Disabling pain,0
+Farmed shrimp (Intensive farming),Low salinity,Disabling pain,0
+Farmed shrimp (Intensive farming),Non-optimal pH,Disabling pain,0
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Disabling pain,0.03993055556
+Farmed shrimp (Intensive farming),Water pollutants,Disabling pain,0
+Farmed shrimp (Intensive farming),High stocking density,Disabling pain,0.0014375
+Farmed shrimp (Intensive farming),Lack of substrate,Disabling pain,6.828125e-05
+Farmed shrimp (Intensive farming),Predators,Disabling pain,4.3125e-06
+Farmed shrimp (Intensive farming),Malnutrition,Disabling pain,0
+Farmed shrimp (Intensive farming),Hunger,Disabling pain,1.066666667e-06
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Disabling pain,0.0275
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Disabling pain,0.00028
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Disabling pain,0.146625
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Disabling pain,0.22425
+Farmed shrimp (Intensive farming),Waterless transport,Disabling pain,0.0006625
+Farmed shrimp (Intensive farming),Water-based transport,Disabling pain,0.0009343055556
+Farmed shrimp (Intensive farming),Harvest,Disabling pain,0.003819444444
+Farmed shrimp (Intensive farming),Slaughter,Disabling pain,0.00265162037
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Excruciating pain,0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Excruciating pain,0.00014375
+Farmed shrimp (Intensive farming),High temperature,Excruciating pain,0
+Farmed shrimp (Intensive farming),Low temperature ,Excruciating pain,0
+Farmed shrimp (Intensive farming),Low salinity,Excruciating pain,0
+Farmed shrimp (Intensive farming),Non-optimal pH,Excruciating pain,0
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Excruciating pain,0.003194444444
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Annoying pain,0.1138020833
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Annoying pain,0.215625
+Farmed shrimp (Super-intensive farming),High temperature,Annoying pain,0.0296484375
+Farmed shrimp (Super-intensive farming),Low temperature ,Annoying pain,0.001194322917
+Farmed shrimp (Super-intensive farming),Low salinity,Annoying pain,41.61676801
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Annoying pain,0.05690104167
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Annoying pain,2.053894676
+Farmed shrimp (Super-intensive farming),Water pollutants,Annoying pain,0.07486979167
+Farmed shrimp (Super-intensive farming),High stocking density,Annoying pain,91.997125
+Farmed shrimp (Super-intensive farming),Lack of substrate,Annoying pain,55.545
+Farmed shrimp (Super-intensive farming),Predators,Annoying pain,0
+Farmed shrimp (Super-intensive farming),Malnutrition,Annoying pain,0.131184375
+Farmed shrimp (Super-intensive farming),Hunger,Annoying pain,0.3911091556
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Annoying pain,0.00495
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Annoying pain,6.29958
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Annoying pain,0.0350274375
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Annoying pain,0.035660625
+Farmed shrimp (Super-intensive farming),Waterless transport,Annoying pain,0.8070575
+Farmed shrimp (Super-intensive farming),Water-based transport,Annoying pain,0.4996532639
+Farmed shrimp (Super-intensive farming),Harvest,Annoying pain,0.0008680555556
+Farmed shrimp (Super-intensive farming),Slaughter,Annoying pain,0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Hurtful pain,0.005989583333
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Hurtful pain,0.02395833333
+Farmed shrimp (Super-intensive farming),High temperature,Hurtful pain,0.0002994791667
+Farmed shrimp (Super-intensive farming),Low temperature ,Hurtful pain,3.59375e-06
+Farmed shrimp (Super-intensive farming),Low salinity,Hurtful pain,0.0208187934
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Hurtful pain,0.002994791667
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Hurtful pain,2.249421296
+Farmed shrimp (Super-intensive farming),Water pollutants,Hurtful pain,0.02495659722
+Farmed shrimp (Super-intensive farming),High stocking density,Hurtful pain,23
+Farmed shrimp (Super-intensive farming),Lack of substrate,Hurtful pain,1.95485625
+Farmed shrimp (Super-intensive farming),Predators,Hurtful pain,0
+Farmed shrimp (Super-intensive farming),Malnutrition,Hurtful pain,6.5625e-05
+Farmed shrimp (Super-intensive farming),Hunger,Hurtful pain,0.09777777778
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Hurtful pain,0.0175
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Hurtful pain,0.7
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Hurtful pain,0.2805
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Hurtful pain,0.089375
+Farmed shrimp (Super-intensive farming),Waterless transport,Hurtful pain,0.51675
+Farmed shrimp (Super-intensive farming),Water-based transport,Hurtful pain,0.1668402778
+Farmed shrimp (Super-intensive farming),Harvest,Hurtful pain,0.005989583333
+Farmed shrimp (Super-intensive farming),Slaughter,Hurtful pain,3.356481481e-05
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Disabling pain,0
+Farmed shrimp (Super-intensive farming),High temperature,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Low temperature ,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Low salinity,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Disabling pain,0
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Disabling pain,0.02162905093
+Farmed shrimp (Super-intensive farming),Water pollutants,Disabling pain,0
+Farmed shrimp (Super-intensive farming),High stocking density,Disabling pain,0.0014375
+Farmed shrimp (Super-intensive farming),Lack of substrate,Disabling pain,7.1875e-05
+Farmed shrimp (Super-intensive farming),Predators,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Malnutrition,Disabling pain,0
+Farmed shrimp (Super-intensive farming),Hunger,Disabling pain,9.777777778e-07
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Disabling pain,0.0275
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Disabling pain,0.00028
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Disabling pain,0.0350625
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Disabling pain,0.053625
+Farmed shrimp (Super-intensive farming),Waterless transport,Disabling pain,0.000795
+Farmed shrimp (Super-intensive farming),Water-based transport,Disabling pain,0.0006673611111
+Farmed shrimp (Super-intensive farming),Harvest,Disabling pain,0.001736111111
+Farmed shrimp (Super-intensive farming),Slaughter,Disabling pain,0.00265162037
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),High temperature,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Low temperature ,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Low salinity,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Excruciating pain,0.000865162037
+Farmed shrimp (Super-intensive farming),Water pollutants,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),High stocking density,Excruciating pain,0.0014375
+Farmed shrimp (Super-intensive farming),Lack of substrate,Excruciating pain,7.1875e-05
+Farmed shrimp (Super-intensive farming),Predators,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Malnutrition,Excruciating pain,0
+Farmed shrimp (Super-intensive farming),Hunger,Excruciating pain,9.777777778e-07
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Excruciating pain,5e-05
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Excruciating pain,0.00014
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Excruciating pain,3.50625e-05
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Excruciating pain,8.9375e-05
+Farmed shrimp (Super-intensive farming),Waterless transport,Excruciating pain,0.0003975
+Farmed shrimp (Super-intensive farming),Water-based transport,Excruciating pain,0.0002002083333
+Farmed shrimp (Super-intensive farming),Harvest,Excruciating pain,8.680555556e-05
+Farmed shrimp (Super-intensive farming),Slaughter,Excruciating pain,0.0006712962963
+Farmed shrimp (Intensive farming),Water pollutants,Excruciating pain,0
+Farmed shrimp (Intensive farming),High stocking density,Excruciating pain,0.0014375
+Farmed shrimp (Intensive farming),Lack of substrate,Excruciating pain,6.828125e-05
+Farmed shrimp (Intensive farming),Predators,Excruciating pain,8.625e-06
+Farmed shrimp (Intensive farming),Malnutrition,Excruciating pain,0
+Farmed shrimp (Intensive farming),Hunger,Excruciating pain,1.066666667e-06
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Excruciating pain,5e-05
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Excruciating pain,0.00014
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Excruciating pain,0.000146625
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Excruciating pain,0.00037375
+Farmed shrimp (Intensive farming),Waterless transport,Excruciating pain,0.00033125
+Farmed shrimp (Intensive farming),Water-based transport,Excruciating pain,0.0002802916667
+Farmed shrimp (Intensive farming),Harvest,Excruciating pain,0.0001909722222
+Farmed shrimp (Intensive farming),Slaughter,Excruciating pain,0.0006712962963

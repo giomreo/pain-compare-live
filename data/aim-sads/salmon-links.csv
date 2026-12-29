@@ -1,0 +1,9 @@
+scenario_name,issue,field,input,a,b,how,sheet_formula
+Farmed salmon (HIC),Cataracts and blindness,t,time,1.0,-319.375,sheet formula,"=Scenarios!D2-AVERAGE(365,365*0.75)"
+Farmed salmon (HIC),Early mortality,p,mortality,1.0,0.0,sheet formula,=Scenarios!B2
+Farmed salmon (HIC),Crowding,t,time,1.0,0.0,sheet formula,=Scenarios!D2
+Farmed salmon (HIC),Low dissolved oxygen - Suffocation and difficulty to breathe,t,time,0.1875,0.0,sheet formula,"=(AVERAGE(2,7)/24)*Scenarios!D2"
+Farmed salmon (HIC) with sea lice skirts,Cataracts and blindness,t,time,1.0,-319.375,sheet formula,"=Scenarios!D3-AVERAGE(365,365*0.75)"
+Farmed salmon (HIC) with sea lice skirts,Early mortality,p,mortality,1.0,0.0,sheet formula,=Scenarios!B3
+Farmed salmon (HIC) with sea lice skirts,Crowding,t,time,1.0,0.0,sheet formula,=Scenarios!D3
+Farmed salmon (HIC) with sea lice skirts,Low dissolved oxygen - Suffocation and difficulty to breathe,t,time,0.1875,0.0,sheet formula,"=(AVERAGE(2,7)/24)*Scenarios!D3"

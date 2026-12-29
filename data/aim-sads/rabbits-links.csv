@@ -1,0 +1,34 @@
+scenario_name,issue,field,input,a,b,how,sheet_formula
+Caged rabbit,Movement restriction,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Hopping deprivation,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Rearing up onto back feet deprivation,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Resting deprivation,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Gnawing deprivation,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Positive social interaction deprivation,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Sunlight deprivation,o,time,1,0,same number,80.0
+Caged rabbit,Prolonged hunger,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Prolonged thirst,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Heat stress,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Cold stress,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Pododermatitis,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Locomotory disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Skin lesions and wounds,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Skin disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Respiratory disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Gastroenteric disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Caged rabbit,Fear,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Resting deprivation,o,time,1,0,same number,80.0
+Cage-free rabbit (pens),Gnawing deprivation,o,time,1,0,same number,80.0
+Cage-free rabbit (pens),Positive social interaction deprivation,o,time,1,0,same number,80.0
+Cage-free rabbit (pens),Sunlight deprivation,o,time,1,0,same number,80.0
+Cage-free rabbit (pens),Prolonged hunger,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Prolonged thirst,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Heat stress,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Cold stress,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Pododermatitis,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Locomotory disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Skin lesions and wounds,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Skin disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Respiratory disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Gastroenteric disorders,o,time,1,0,same number,"=AVERAGE(70,90)"
+Cage-free rabbit (pens),Fear,o,time,1,0,same number,80.0

@@ -1,0 +1,21 @@
+scenario_name,issue,absolute_time_in_pain_days,prevalence,occurrences,ref_time_in_pain,ref_prevalence,ref_occurrences
+Farmed silkworm larvae,Disease - Flacherie,4.5,0.1767,1.0,"""Flacherie infected silkworms are weak and died within 4th to 5th days regarding to the level of infestation"" (source)","Mortality rate in India is 15-47%. In India, around 57% of disease loss deaths are due to flacherie, 34% grasserie, 2.3% pebrine, and 0.5% muscardine (source) ",Already included in calculations so 1
+Farmed silkworm larvae,Disease - Grasserie,4.5,0.1054,1.0,Unable to find information. Assume same as flacherie.,"Mortality rate in India is 15-47%. In India, around 57% of disease loss deaths are due to flacherie, 34% grasserie, 2.3% pebrine, and 0.5% muscardine (source) ",Already included in calculations so 1
+Farmed silkworm larvae,Disease - Muscardine,1.0,0.00713,1.0,"""Infected larvae become swollen, body hardens after death, become stiff, chalky and mummified within 24 hours"" (source)","Mortality rate in India is 15-47%. In India, around 57% of disease loss deaths are due to flacherie, 34% grasserie, 2.3% pebrine, and 0.5% muscardine (source) ",Already included in calculations so 1
+Farmed silkworm larvae,Disease - Pebrine,5.5,0.00155,1.0,"""The life cycle of Nosema sp. is completed in a week after infection in winter and four days in summer"" (source)","Mortality rate in India is 15-47%. In India, around 57% of disease loss deaths are due to flacherie, 34% grasserie, 2.3% pebrine, and 0.5% muscardine (source) ",Already included in calculations so 1
+Farmed silkworm larvae,Pest - Uzi flies,7.0,0.2743133333,1.0,"""Uzi flies lay eggs at the junctions between body segments on silkworms, which hatch after two to three days. Uzi fly maggots bore into the silkworms, and feed on their flesh, before boring out after around seven days, killing the silkworm.” (source)","Prevalence in Indian states (p2):
+- Karnataka 80%
+- AP 40.5%
+- Tamil Nadu 30%
+- West Bengal 85%
+- Maharashtra 60%
+- MP 10.5%
+
+More prevalence data in India: 14.73%, 8.62%, 4.77%, 10.01%, 5.84%, and 4.77% (source).
+
+More Indian data: 28.33%, 17.62%, 10.78% (source)",Causes death so 1
+Farmed silkworm larvae,Pest - Dermestid beetle,1.208333333,0.10095,1.0,"Assume 10h-2 days based on the following: ""Shubha (2000) reported that four late instar larvae of D. ater were sufficient to devour one moth in 2 days. Ten beetles were sufficient to destroy one laying within 10 h"" (source)","""On an average an individual beetle during its larval period damages 5–7 cocoons. However, the extent of damage caused to pupae (dead and live) and moths of B. mori by D. ater was 16.62 and 3.57 %, respectively"" (source)",Causes death so 1
+Farmed silkworm larvae,Hunger and thirst,10.5,0.266,1.0,"Assume they spend their awake time hungry/thirsty. They seem to sleep 1/4 of the time between each ""instar"" (source).",No data. Assume cannibalism is caused by hunger and thirst so same prevalence as cannibalism.,Already included in calculations so 1
+Farmed silkworm larvae,Suffocation,0.25,0.015,1.0,No data. Assume they take the same amount of time to suffocate as flies trapped in glasses (source).,No data. Mortality rates of 1-2% found in this study due to inadequate bed spacing. We can use that as a proxy. ,Causes death so 1
+Farmed silkworm larvae,Cannibalism,0.01041666667,0.266,1.0,Lack of data. Assume time in pain is the same as cannibalism (pecking attack) in layer hens. Could be much less as silkworms are smaller.,Lack of data for silkworms. Incidence of cannibalism in BSF larave of 6.6-46.6%. Assume similar prevalence in silkworms.,Causes death so 1
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,0.001762152778,1.0,1.0,"It seems to take lobsters and crabs 2-2.5 minutes (page 8), 3 minutes (source), 35-45 seconds (source) to stop feeling pain. Assume the same for silkworms, though it could be less as crabs/lobsters have a harder exterior which may effect things. 3 minutes seems to be the leading number and is most quoted and quoted by Crustacean Compassion so I have put the most weight on this.",This is how all silkworms are slaughtered for silk. ,Slaughter method

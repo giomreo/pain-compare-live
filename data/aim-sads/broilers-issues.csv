@@ -1,0 +1,271 @@
+scenario_name,issue,absolute_time_in_pain_days,prevalence,occurrences,ref_time_in_pain,ref_prevalence,ref_occurrences
+Fast growing breed (HIC),Lameness (Gait score 1),18.83333333,0.144,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 2),14.59166667,0.6165,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 3),19.0875,0.1795,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,18.33333333,0.0355,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,12.33333333,0.0355,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,10.40833333,0.0355,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",7.458333333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",1.458333333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",1.833333333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,17.29166667,0.008,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,12.91666667,0.008,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,10.40833333,0.008,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",10.25,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",5.875,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",4.391666667,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Ascites (non-fatal),18.66666667,0.05,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Ascites (fatal),21.33409722,0.0115,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Sudden death syndrome,0.0006134259259,0.0225,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Early mortality,0.01215277778,0.056,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Fast growing breed (HIC),Heat stress (Week 3),2.916666667,0.06,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Heat stress (Week 4),2.916666667,0.09,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Heat stress (Week 5),2.916666667,0.155,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Heat stress (Week 6),2.916666667,0.25,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Heat stress (Week 7),0.0,0.0,0.0,Set to 0 by scenario,Set to 0 by scenario,Set to 0 by scenario
+Fast growing breed (HIC),Heat stress (Week 8),0.0,0.0,0.0,Set to 0 by scenario,Set to 0 by scenario,Set to 0 by scenario
+Fast growing breed (HIC),Breeder hunger,277.2583333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Breeder acute peritonitis,25.27083333,0.0004,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Breeder chronic peritonitis,137.4833333,0.001875,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Foraging and exploration deprivation,0.6141666667,1.0,7.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Perching deprivation,0.075,1.0,35.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Dustbathing deprivation,0.2083333333,1.0,28.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Fast growing breed (HIC),Sunlight deprivation,31.5,1.0,1.0,Assume waking hours. In the EU there is a requirement to generally require a minimum of 4 to 8 hours of darkness per day to allow for rest (source).,All animals are affected,Already included in calculations so 1
+Fast growing breed (HIC),Crowding,31.5,1.0,1.0,Assume waking hours.,All animals are affected,Already included in calculations so 1
+Fast growing breed (HIC),Chronic hunger,0.0,0.0,0.0,Set to 0 by scenario,Set to 0 by scenario,Set to 0 by scenario
+Fast growing breed (HIC),Depopulation and transport - Fractures,0.8180092593,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,0.9408333333,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Fast growing breed (HIC),Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,0.0008544560185,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.052542675,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.01492425,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,0.0008524305556,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.104895,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.029808,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.20271,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.087,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.00609,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.01015,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.0725,1.5,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.10875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.0410785,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.06235,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.04833333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.04059516667,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Lameness (Gait score 1),17.41666667,0.335,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 2),13.68333333,0.415,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 3),18.6625,0.17,1.5,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,20.0875,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,12.625,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,10.64166667,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",10.1625,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",2.375,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",1.833333333,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,21.12916667,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,15.58333333,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,10.40833333,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",11.17083333,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",5.625,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",2.708333333,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Ascites (non-fatal),7.875,0.005,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Ascites (fatal),21.33409722,0.001,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Sudden death syndrome,0.0006134259259,0.002,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Early mortality,0.01215277778,0.015,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Slow growing breed (HIC),Heat stress (Week 3),2.916666667,0.0175,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Heat stress (Week 4),2.916666667,0.0175,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Heat stress (Week 5),2.916666667,0.035,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Heat stress (Week 6),2.916666667,0.035,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Heat stress (Week 7),2.916666667,0.06,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Heat stress (Week 8),2.916666667,0.06,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Breeder hunger,0.0,0.0,0.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Breeder acute peritonitis,25.27083333,0.0004,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Breeder chronic peritonitis,137.4833333,0.001875,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Foraging and exploration deprivation,0.7425,1.0,7.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Perching deprivation,0.075,0.985,49.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Dustbathing deprivation,0.2083333333,0.35,42.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Sunlight deprivation,42,1.0,1.0,Assume waking hours. In the EU there is a requirement to generally require a minimum of 4 to 8 hours of darkness per day to allow for rest (source).,All animals are affected,Already included in calculations so 1
+Slow growing breed (HIC),Crowding,31.01538462,1.0,1,Assume waking hours. Adjusted by the difference in growth rate between fast- and slow-growing broiler breeds (source),All animals are affected,Already included in calculations so 1
+Slow growing breed (HIC),Chronic hunger,74.58333333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Slow growing breed (HIC),Depopulation and transport - Fractures,0.8180092593,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,0.9408333333,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Slow growing breed (HIC),Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,0.0008544560185,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.052542675,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.01492425,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,0.0008524305556,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.104895,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.029808,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.20271,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.087,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.00609,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.01015,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.0725,1.5,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.10875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.0410785,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.06235,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.04833333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.04059516667,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),17.41666667,0.335,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),13.68333333,0.415,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),18.6625,0.17,1.5,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,20.0875,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,12.625,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,10.64166667,0.009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",10.1625,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",2.375,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",1.833333333,0.00457,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,21.12916667,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,15.58333333,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,10.40833333,0.0009,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",11.17083333,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",5.625,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",2.708333333,0.000475,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),7.875,0.005,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),21.33409722,0.001,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,0.0006134259259,0.002,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,0.01215277778,0.015,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),2.916666667,0.0175,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),2.916666667,0.0175,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),2.916666667,0.035,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),2.916666667,0.035,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),2.916666667,0.06,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),2.916666667,0.06,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,0.0,0.0,0.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,25.27083333,0.0004,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,137.4833333,0.001875,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,0.7425,1.0,7.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,0.075,0.985,49.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,0.2083333333,0.35,42.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,42,1.0,1.0,Assume waking hours. In the EU there is a requirement to generally require a minimum of 4 to 8 hours of darkness per day to allow for rest (source).,All animals are affected,Already included in calculations so 1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,25.5434122,1.0,1.0,"Adjusting waking hours by the difference in growth rate between fast- and slow-growing broiler breeds (source) and the expected stocking density reduction (to 30kg/m2) to be BCC compliant from the expected stocking density in the EU: 34% at stocking densities of 33kg/m2 or less, 40% at stocking densities of 34-39kg/m2 and 26% at stocking densities of 42kg/m2 (source)",All animals are affected,Already included in calculations so 1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,74.58333333,0.007,1.0,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers,https://cp.pain-track.org/broilers
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,0.8180092593,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,0.9408333333,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,0.0008544560185,1.0,1.0,https://cp.pain-track.org/broilers/stunning,Set to 100% by scenario,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.0648675,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.018425,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,0.0008101851852,0.015325,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,0.0008524305556,1.0,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.015325,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.1295,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.0368,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,0.0,0.0,0.0,Set to 0 by scenario.,Set to 0 by scenario.,Set to 0 by scenario.
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.699,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.3,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.021,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,1.0,1.0,https://cp.pain-track.org/broilers/stunning,Set to 100% by scenario,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.035,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.25,1.5,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.8566666667,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.375,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.14165,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.0375,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.016775,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,1.0,1.0,https://cp.pain-track.org/broilers/stunning,Set to 100% by scenario,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.8566666667,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.215,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.1666666667,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.1399833333,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.0375,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.016775,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,0.0008544560185,1.0,1.0,https://cp.pain-track.org/broilers/stunning,Set to 100% by scenario,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.0648675,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.018425,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,0.0008101851852,0.015325,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,0.0008524305556,1.0,1.0,https://cp.pain-track.org/broilers/stunning,Set to 100% by scenario,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.015325,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.1295,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.0368,1.0,https://cp.pain-track.org/broilers/stunning,https://cp.pain-track.org/hens,https://cp.pain-track.org/broilers/stunning

@@ -1,0 +1,5 @@
+parameter,value,unit,what it is
+laying_weeks,62,weeks,"Laying period of one hen: a traditional single cycle, hens laying from about 18 to 80 weeks of age"
+pre_lay_mortality,0.035,share of pullets,"Pullets that die before they start laying (Hy-Line rearing targets and a meta-analysis of nearly 4,000 flocks, as cited by Faunalytics)"
+in_lay_mortality,0.08,share of hens,"Hens that die during the laying period (between cage systems at about 5% and free-range at about 9.5%, same meta-analysis)"
+weeks_per_year,52,weeks,"Weeks in a year"

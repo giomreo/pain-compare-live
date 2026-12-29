@@ -1,0 +1,4 @@
+scenario_name,mortality_rate,mortality_ref,time_at_slaughter_days,slaughter_ref,notes
+Battery caged hen,0.04425,https://welfarefootprint.org/2021/04/21/meta-analysis-mortality/,504,https://www.ciwf.org.uk/media/5235024/The-life-of-laying-hens.pdf,
+Furnished/enriched cage hen,0.0348,https://welfarefootprint.org/2021/04/21/meta-analysis-mortality/,504,https://www.ciwf.org.uk/media/5235024/The-life-of-laying-hens.pdf,
+Aviary hen (cage-free),0.0683,https://welfarefootprint.org/2021/04/21/meta-analysis-mortality/,504,https://www.ciwf.org.uk/media/5235024/The-life-of-laying-hens.pdf,

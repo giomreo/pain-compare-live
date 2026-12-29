@@ -1,0 +1,41 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Farmed silkworm larvae,Disease - Flacherie,AIM staff member,1.0,Annoying pain,0.0
+Farmed silkworm larvae,Disease - Grasserie,AIM staff member,1.0,Annoying pain,0.25
+Farmed silkworm larvae,Disease - Muscardine,AIM staff member,1.0,Annoying pain,0.5
+Farmed silkworm larvae,Disease - Pebrine,AIM staff member,1.0,Annoying pain,1.0
+Farmed silkworm larvae,Pest - Uzi flies,AIM staff member,1.0,Annoying pain,0.0
+Farmed silkworm larvae,Pest - Dermestid beetle,AIM staff member,1.0,Annoying pain,0.0
+Farmed silkworm larvae,Hunger and thirst,AIM staff member,1.0,Annoying pain,0.179629
+Farmed silkworm larvae,Suffocation,AIM staff member,1.0,Annoying pain,0.35
+Farmed silkworm larvae,Cannibalism,AIM staff member,1.0,Annoying pain,0.0
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,AIM staff member,1.0,Annoying pain,0.0
+Farmed silkworm larvae,Disease - Flacherie,AIM staff member,1.0,Hurtful pain,1.0
+Farmed silkworm larvae,Disease - Grasserie,AIM staff member,1.0,Hurtful pain,0.75
+Farmed silkworm larvae,Disease - Muscardine,AIM staff member,1.0,Hurtful pain,0.5
+Farmed silkworm larvae,Disease - Pebrine,AIM staff member,1.0,Hurtful pain,0.0
+Farmed silkworm larvae,Pest - Uzi flies,AIM staff member,1.0,Hurtful pain,0.6
+Farmed silkworm larvae,Pest - Dermestid beetle,AIM staff member,1.0,Hurtful pain,0.6
+Farmed silkworm larvae,Hunger and thirst,AIM staff member,1.0,Hurtful pain,0.565837
+Farmed silkworm larvae,Suffocation,AIM staff member,1.0,Hurtful pain,0.15
+Farmed silkworm larvae,Cannibalism,AIM staff member,1.0,Hurtful pain,0.31
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,AIM staff member,1.0,Hurtful pain,0.0
+Farmed silkworm larvae,Disease - Flacherie,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Disease - Grasserie,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Disease - Muscardine,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Disease - Pebrine,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Pest - Uzi flies,AIM staff member,1.0,Disabling pain,0.4
+Farmed silkworm larvae,Pest - Dermestid beetle,AIM staff member,1.0,Disabling pain,0.4
+Farmed silkworm larvae,Hunger and thirst,AIM staff member,1.0,Disabling pain,0.254534
+Farmed silkworm larvae,Suffocation,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Cannibalism,AIM staff member,1.0,Disabling pain,0.43
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,AIM staff member,1.0,Disabling pain,0.0
+Farmed silkworm larvae,Disease - Flacherie,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Disease - Grasserie,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Disease - Muscardine,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Disease - Pebrine,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Pest - Uzi flies,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Pest - Dermestid beetle,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Hunger and thirst,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Suffocation,AIM staff member,1.0,Excruciating pain,0.0
+Farmed silkworm larvae,Cannibalism,AIM staff member,1.0,Excruciating pain,0.26
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,AIM staff member,1.0,Excruciating pain,1.0

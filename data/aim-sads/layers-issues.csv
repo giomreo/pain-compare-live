@@ -1,0 +1,229 @@
+scenario_name,issue,absolute_time_in_pain_days,prevalence,occurrences,ref_time_in_pain,ref_prevalence,ref_occurrences
+Battery caged hen,Keel bone fractures,175.7729167,0.4,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Skin wound,7.841826389,0.1,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Skin wound (infected),13.00765972,0.00875,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Vent wound,13.34083333,0.055,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Vent wound (infected),15.67416667,0.00475,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Vent wound (fatal),3.528333333,0.0007,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Fatal cannibalistic attack,0.01192361111,0.0001,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Early mortality,0.01215277778,0.04425,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Battery caged hen,Feather removal,0.007762152778,1.0,1050,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Mutilations - Beak trimming,1.736111111e-05,0.8,1.0,Infrared beak trimming takes just 1.5 seconds (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Battery caged hen,Mutilations - Fear,0.0001736111111,0.8,1.0,Chicks are held for 15 seconds or less when their beak is being trimmed (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Battery caged hen,Mutilations - Long term pain,15.0,0.8,1.0,"There is evidence of longer term pain / phantom limb pain for up to 15 days (based on the presence of neuromas, source)",Assume all chickens have long term pain,Already captured in duration
+Battery caged hen,Acute peritonitis,25.27083333,0.019,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Chronic peritonitis,137.4833333,0.05,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Nest building deprivation,0.0625,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Roosting at height deprivation,0.075,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Foraging deprivation,0.3333333333,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Dustbathing deprivation,0.2083333333,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Sunlight deprivation,0.5,1.0,350.0,Across all waking hours - as for movement restriction,Affects all hens,As for movement restriction
+Battery caged hen,Movement restriction,0.5,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Depopulation and transport - Fractures,0.8188946759,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Transport - Heat stress and exhaustion,0.9129166667,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Battery caged hen,Slaughter - CO2 - Stunner,0.0008544560185,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.052542675,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.01492425,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Scalding,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,0.0008524305556,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.104895,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.029808,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.20271,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.087,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.00609,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.01015,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.0725,1.5,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.10875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.0410785,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.06235,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.04833333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.04059516667,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Keel bone fractures,175.7729167,0.65,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Skin wound,7.840993056,0.055,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Skin wound (infected),13.00765972,0.00525,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Vent wound,13.34083333,0.025,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Vent wound (infected),15.67416667,0.00225,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Vent wound (fatal),3.528333333,0.00135,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Fatal cannibalistic attack,0.01192361111,0.00035,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Early mortality,0.01215277778,0.0348,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Furnished/enriched cage hen,Feather removal,0.007762152778,1.0,1050,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Mutilations - Beak trimming,1.736111111e-05,0.8,1.0,Infrared beak trimming takes just 1.5 seconds (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Furnished/enriched cage hen,Mutilations - Fear,0.0001736111111,0.8,1.0,Chicks are held for 15 seconds or less when their beak is being trimmed (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Furnished/enriched cage hen,Mutilations - Long term pain,15.0,0.8,1.0,"There is evidence of longer term pain / phantom limb pain for up to 15 days (based on the presence of neuromas, source)",Assume all chickens have long term pain,Already captured in duration
+Furnished/enriched cage hen,Acute peritonitis,25.27083333,0.01425,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Chronic peritonitis,137.4833333,0.05,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Nest building deprivation,0.0625,0.125,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Roosting at height deprivation,0.07520833333,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Foraging deprivation,0.3333333333,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Dustbathing deprivation,0.2083333333,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Sunlight deprivation,0.5,1.0,350.0,Across all waking hours - as for movement restriction,Affects all hens,As for movement restriction
+Furnished/enriched cage hen,Movement restriction,0.5,1.0,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Depopulation and transport - Fractures,0.8188946759,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,0.9408333333,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,0.0008544560185,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.052542675,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.01492425,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,0.0008524305556,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.104895,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.029808,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.20271,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.087,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.00609,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.01015,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.0725,1.5,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.10875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.0410785,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.06235,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.04833333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.04059516667,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Keel bone fractures,175.7729167,0.65,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Skin wound,7.839395833,0.175,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Skin wound (infected),13.00765972,0.01625,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Vent wound,13.34083333,0.1,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Vent wound (infected),15.67416667,0.00875,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Vent wound (fatal),3.528333333,0.00365,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Fatal cannibalistic attack,0.01192361111,0.0008,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Early mortality,0.01215277778,0.0683,1.0,As in pigs - Early death causes 5-30 minutes of pain/distress just before death.,Mortality rate for this scenario,Already included in calculations so 1
+Aviary hen (cage-free),Feather removal,0.007762152778,1.0,1050,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Mutilations - Beak trimming,1.736111111e-05,0.8,1.0,Infrared beak trimming takes just 1.5 seconds (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Aviary hen (cage-free),Mutilations - Fear,0.0001736111111,0.8,1.0,Chicks are held for 15 seconds or less when their beak is being trimmed (source),80% of chicks in the EU are beak trimmed (source),Only need to be beak trimmed once
+Aviary hen (cage-free),Mutilations - Long term pain,15.0,0.8,1.0,"There is evidence of longer term pain / phantom limb pain for up to 15 days (based on the presence of neuromas, source)",Assume all chickens have long term pain,Already captured in duration
+Aviary hen (cage-free),Acute peritonitis,25.27083333,0.0135,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Chronic peritonitis,137.4833333,0.05,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Nest building deprivation,0.0625,0.05,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Roosting at height deprivation,0.07520833333,0.15,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Foraging deprivation,0.3333333333,0.125,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Dustbathing deprivation,0.2083333333,0.3,350,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Sunlight deprivation,0.5,1.0,350.0,Across all waking hours - as for movement restriction,Affects all hens,As for movement restriction
+Aviary hen (cage-free),Movement restriction,0.0,0.0,350.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Depopulation and transport - Fractures,0.8180092593,0.275,2,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,0.9408333333,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),0.8541666667,0.011,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Depopulation and transport - Fear,0.94375,1.0,1.0,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens,https://cp.pain-track.org/hens
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,0.0008544560185,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),0.0002025462963,0.052542675,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),0.0008101851852,0.01492425,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,0.0008524305556,0.81,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,0.0008101851852,0.01241325,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,0.0002025462963,0.104895,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,0.0008101851852,0.029808,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),0.0006365740741,0.20271,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),0.0006365740741,0.087,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),0.0006365740741,0.00609,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,0.0006365740741,0.01015,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,3.043981481e-05,0.0725,1.5,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,1.929012346e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,0.000162037037,0.10875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),0.0002025462963,0.0410785,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,0.0006365740741,0.29,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),1.736111111e-05,0.2484333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),0.000162037037,0.06235,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,0.0001215277778,0.04833333333,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),0.0002025462963,0.04059516667,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),0.0008101851852,0.010875,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,0.0008101851852,0.00486475,1.0,https://cp.pain-track.org/broilers/stunning,"81% of chickens are slaughtered using CO2 in the EU, and 29% use electric waterbath stunning
+https://cp.pain-track.org/broilers/stunning ",https://cp.pain-track.org/broilers/stunning

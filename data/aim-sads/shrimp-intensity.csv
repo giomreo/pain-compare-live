@@ -1,0 +1,337 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Annoying pain,0.9
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Annoying pain,0.80815
+Farmed shrimp (Extensive farming),High temperature,Rethink Priorities,1.0,Annoying pain,0.9097
+Farmed shrimp (Extensive farming),Low temperature ,Rethink Priorities,1.0,Annoying pain,0.95
+Farmed shrimp (Extensive farming),Low salinity,Rethink Priorities,1.0,Annoying pain,0.994925
+Farmed shrimp (Extensive farming),Non-optimal pH,Rethink Priorities,1.0,Annoying pain,0.908
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Annoying pain,0.4875
+Farmed shrimp (Extensive farming),Water pollutants,Rethink Priorities,1.0,Annoying pain,0.70925
+Farmed shrimp (Extensive farming),High stocking density,Rethink Priorities,1.0,Annoying pain,0.9
+Farmed shrimp (Extensive farming),Lack of substrate,Rethink Priorities,1.0,Annoying pain,0.966
+Farmed shrimp (Extensive farming),Predators,Rethink Priorities,1.0,Annoying pain,0.97197
+Farmed shrimp (Extensive farming),Malnutrition,Rethink Priorities,1.0,Annoying pain,0.9995
+Farmed shrimp (Extensive farming),Hunger,Rethink Priorities,1.0,Annoying pain,0.909999
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Annoying pain,0.099
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Annoying pain,0.89994
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Annoying pain,0.0999
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Annoying pain,0.1995
+Farmed shrimp (Extensive farming),Waterless transport,Rethink Priorities,1.0,Annoying pain,0.6091
+Farmed shrimp (Extensive farming),Water-based transport,Rethink Priorities,1.0,Annoying pain,0.7487
+Farmed shrimp (Extensive farming),Harvest,Rethink Priorities,1.0,Annoying pain,0.1
+Farmed shrimp (Extensive farming),Slaughter,Rethink Priorities,1.0,Annoying pain,0.0
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Hurtful pain,0.099
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Hurtful pain,0.19
+Farmed shrimp (Extensive farming),High temperature,Rethink Priorities,1.0,Hurtful pain,0.09
+Farmed shrimp (Extensive farming),Low temperature ,Rethink Priorities,1.0,Hurtful pain,0.05
+Farmed shrimp (Extensive farming),Low salinity,Rethink Priorities,1.0,Hurtful pain,0.005
+Farmed shrimp (Extensive farming),Non-optimal pH,Rethink Priorities,1.0,Hurtful pain,0.0909
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Hurtful pain,0.507
+Farmed shrimp (Extensive farming),Water pollutants,Rethink Priorities,1.0,Hurtful pain,0.29
+Farmed shrimp (Extensive farming),High stocking density,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Extensive farming),Lack of substrate,Rethink Priorities,1.0,Hurtful pain,0.0339975
+Farmed shrimp (Extensive farming),Predators,Rethink Priorities,1.0,Hurtful pain,0.028
+Farmed shrimp (Extensive farming),Malnutrition,Rethink Priorities,1.0,Hurtful pain,0.0005
+Farmed shrimp (Extensive farming),Hunger,Rethink Priorities,1.0,Hurtful pain,0.09
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Hurtful pain,0.35
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Hurtful pain,0.8
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Hurtful pain,0.5
+Farmed shrimp (Extensive farming),Waterless transport,Rethink Priorities,1.0,Hurtful pain,0.39
+Farmed shrimp (Extensive farming),Water-based transport,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Extensive farming),Harvest,Rethink Priorities,1.0,Hurtful pain,0.69
+Farmed shrimp (Extensive farming),Slaughter,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Disabling pain,0.0009
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Disabling pain,0.0017
+Farmed shrimp (Extensive farming),High temperature,Rethink Priorities,1.0,Disabling pain,0.0002
+Farmed shrimp (Extensive farming),Low temperature ,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Extensive farming),Low salinity,Rethink Priorities,1.0,Disabling pain,5e-05
+Farmed shrimp (Extensive farming),Non-optimal pH,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Disabling pain,0.005
+Farmed shrimp (Extensive farming),Water pollutants,Rethink Priorities,1.0,Disabling pain,0.0005
+Farmed shrimp (Extensive farming),High stocking density,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Extensive farming),Lack of substrate,Rethink Priorities,1.0,Disabling pain,1.25e-06
+Farmed shrimp (Extensive farming),Predators,Rethink Priorities,1.0,Disabling pain,1e-05
+Farmed shrimp (Extensive farming),Malnutrition,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Extensive farming),Hunger,Rethink Priorities,1.0,Disabling pain,5e-07
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Disabling pain,0.55
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Disabling pain,4e-05
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Disabling pain,0.1
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Disabling pain,0.3
+Farmed shrimp (Extensive farming),Waterless transport,Rethink Priorities,1.0,Disabling pain,0.0006
+Farmed shrimp (Extensive farming),Water-based transport,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Extensive farming),Harvest,Rethink Priorities,1.0,Disabling pain,0.2
+Farmed shrimp (Extensive farming),Slaughter,Rethink Priorities,1.0,Disabling pain,0.79
+Farmed shrimp (Extensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Extensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Excruciating pain,0.00015
+Farmed shrimp (Extensive farming),High temperature,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Extensive farming),Low temperature ,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Extensive farming),Low salinity,Rethink Priorities,1.0,Excruciating pain,2.5e-05
+Farmed shrimp (Extensive farming),Non-optimal pH,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Extensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Extensive farming),Water pollutants,Rethink Priorities,1.0,Excruciating pain,0.00025
+Farmed shrimp (Extensive farming),High stocking density,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Extensive farming),Lack of substrate,Rethink Priorities,1.0,Excruciating pain,1.25e-06
+Farmed shrimp (Extensive farming),Predators,Rethink Priorities,1.0,Excruciating pain,2e-05
+Farmed shrimp (Extensive farming),Malnutrition,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Extensive farming),Hunger,Rethink Priorities,1.0,Excruciating pain,5e-07
+Farmed shrimp (Extensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Excruciating pain,0.001
+Farmed shrimp (Extensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Excruciating pain,2e-05
+Farmed shrimp (Extensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Extensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Extensive farming),Waterless transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Extensive farming),Water-based transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Extensive farming),Harvest,Rethink Priorities,1.0,Excruciating pain,0.01
+Farmed shrimp (Extensive farming),Slaughter,Rethink Priorities,1.0,Excruciating pain,0.2
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Annoying pain,0.9
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Annoying pain,0.80815
+Farmed shrimp (Semi-intensive farming),High temperature,Rethink Priorities,1.0,Annoying pain,0.908
+Farmed shrimp (Semi-intensive farming),Low temperature ,Rethink Priorities,1.0,Annoying pain,0.95
+Farmed shrimp (Semi-intensive farming),Low salinity,Rethink Priorities,1.0,Annoying pain,0.994925
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Annoying pain,0.908
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Annoying pain,0.4875
+Farmed shrimp (Semi-intensive farming),Water pollutants,Rethink Priorities,1.0,Annoying pain,0.70925
+Farmed shrimp (Semi-intensive farming),High stocking density,Rethink Priorities,1.0,Annoying pain,0.8999875
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Rethink Priorities,1.0,Annoying pain,0.966
+Farmed shrimp (Semi-intensive farming),Predators,Rethink Priorities,1.0,Annoying pain,0.96991
+Farmed shrimp (Semi-intensive farming),Malnutrition,Rethink Priorities,1.0,Annoying pain,0.9995
+Farmed shrimp (Semi-intensive farming),Hunger,Rethink Priorities,1.0,Annoying pain,0.799996
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Annoying pain,0.099
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Annoying pain,0.89994
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Annoying pain,0.0999
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Annoying pain,0.1995
+Farmed shrimp (Semi-intensive farming),Waterless transport,Rethink Priorities,1.0,Annoying pain,0.6091
+Farmed shrimp (Semi-intensive farming),Water-based transport,Rethink Priorities,1.0,Annoying pain,0.7487
+Farmed shrimp (Semi-intensive farming),Harvest,Rethink Priorities,1.0,Annoying pain,0.1
+Farmed shrimp (Semi-intensive farming),Slaughter,Rethink Priorities,1.0,Annoying pain,0.0
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Hurtful pain,0.099
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Hurtful pain,0.19
+Farmed shrimp (Semi-intensive farming),High temperature,Rethink Priorities,1.0,Hurtful pain,0.09
+Farmed shrimp (Semi-intensive farming),Low temperature ,Rethink Priorities,1.0,Hurtful pain,0.05
+Farmed shrimp (Semi-intensive farming),Low salinity,Rethink Priorities,1.0,Hurtful pain,0.005
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Hurtful pain,0.0909
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Hurtful pain,0.507
+Farmed shrimp (Semi-intensive farming),Water pollutants,Rethink Priorities,1.0,Hurtful pain,0.29
+Farmed shrimp (Semi-intensive farming),High stocking density,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Rethink Priorities,1.0,Hurtful pain,0.0339975
+Farmed shrimp (Semi-intensive farming),Predators,Rethink Priorities,1.0,Hurtful pain,0.03
+Farmed shrimp (Semi-intensive farming),Malnutrition,Rethink Priorities,1.0,Hurtful pain,0.0005
+Farmed shrimp (Semi-intensive farming),Hunger,Rethink Priorities,1.0,Hurtful pain,0.2
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Hurtful pain,0.35
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Hurtful pain,0.8
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Hurtful pain,0.5
+Farmed shrimp (Semi-intensive farming),Waterless transport,Rethink Priorities,1.0,Hurtful pain,0.39
+Farmed shrimp (Semi-intensive farming),Water-based transport,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Semi-intensive farming),Harvest,Rethink Priorities,1.0,Hurtful pain,0.69
+Farmed shrimp (Semi-intensive farming),Slaughter,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Disabling pain,0.0009
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Disabling pain,0.0017
+Farmed shrimp (Semi-intensive farming),High temperature,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Semi-intensive farming),Low temperature ,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Semi-intensive farming),Low salinity,Rethink Priorities,1.0,Disabling pain,5e-05
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Disabling pain,0.005
+Farmed shrimp (Semi-intensive farming),Water pollutants,Rethink Priorities,1.0,Disabling pain,0.0005
+Farmed shrimp (Semi-intensive farming),High stocking density,Rethink Priorities,1.0,Disabling pain,6.25e-06
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Rethink Priorities,1.0,Disabling pain,1.25e-06
+Farmed shrimp (Semi-intensive farming),Predators,Rethink Priorities,1.0,Disabling pain,3e-05
+Farmed shrimp (Semi-intensive farming),Malnutrition,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Semi-intensive farming),Hunger,Rethink Priorities,1.0,Disabling pain,2e-06
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Disabling pain,0.55
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Disabling pain,4e-05
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Disabling pain,0.1
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Disabling pain,0.3
+Farmed shrimp (Semi-intensive farming),Waterless transport,Rethink Priorities,1.0,Disabling pain,0.0006
+Farmed shrimp (Semi-intensive farming),Water-based transport,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Semi-intensive farming),Harvest,Rethink Priorities,1.0,Disabling pain,0.2
+Farmed shrimp (Semi-intensive farming),Slaughter,Rethink Priorities,1.0,Disabling pain,0.79
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Semi-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Excruciating pain,0.00015
+Farmed shrimp (Semi-intensive farming),High temperature,Rethink Priorities,1.0,Excruciating pain,0.001
+Farmed shrimp (Semi-intensive farming),Low temperature ,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Semi-intensive farming),Low salinity,Rethink Priorities,1.0,Excruciating pain,2.5e-05
+Farmed shrimp (Semi-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Semi-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Semi-intensive farming),Water pollutants,Rethink Priorities,1.0,Excruciating pain,0.00025
+Farmed shrimp (Semi-intensive farming),High stocking density,Rethink Priorities,1.0,Excruciating pain,6.25e-06
+Farmed shrimp (Semi-intensive farming),Lack of substrate,Rethink Priorities,1.0,Excruciating pain,1.25e-06
+Farmed shrimp (Semi-intensive farming),Predators,Rethink Priorities,1.0,Excruciating pain,6e-05
+Farmed shrimp (Semi-intensive farming),Malnutrition,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Semi-intensive farming),Hunger,Rethink Priorities,1.0,Excruciating pain,2e-06
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Excruciating pain,0.001
+Farmed shrimp (Semi-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Excruciating pain,2e-05
+Farmed shrimp (Semi-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Semi-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Semi-intensive farming),Waterless transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Semi-intensive farming),Water-based transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Semi-intensive farming),Harvest,Rethink Priorities,1.0,Excruciating pain,0.01
+Farmed shrimp (Semi-intensive farming),Slaughter,Rethink Priorities,1.0,Excruciating pain,0.2
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Annoying pain,0.9
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Annoying pain,0.899
+Farmed shrimp (Intensive farming),High temperature,Rethink Priorities,1.0,Annoying pain,0.848
+Farmed shrimp (Intensive farming),Low temperature ,Rethink Priorities,1.0,Annoying pain,0.99
+Farmed shrimp (Intensive farming),Low salinity,Rethink Priorities,1.0,Annoying pain,0.995
+Farmed shrimp (Intensive farming),Non-optimal pH,Rethink Priorities,1.0,Annoying pain,0.95
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Annoying pain,0.4946
+Farmed shrimp (Intensive farming),Water pollutants,Rethink Priorities,1.0,Annoying pain,0.75
+Farmed shrimp (Intensive farming),High stocking density,Rethink Priorities,1.0,Annoying pain,0.849975
+Farmed shrimp (Intensive farming),Lack of substrate,Rethink Priorities,1.0,Annoying pain,0.966
+Farmed shrimp (Intensive farming),Predators,Rethink Priorities,1.0,Annoying pain,0.96582
+Farmed shrimp (Intensive farming),Malnutrition,Rethink Priorities,1.0,Annoying pain,0.9995
+Farmed shrimp (Intensive farming),Hunger,Rethink Priorities,1.0,Annoying pain,0.799996
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Annoying pain,0.099
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Annoying pain,0.89994
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Annoying pain,0.0999
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Annoying pain,0.1995
+Farmed shrimp (Intensive farming),Waterless transport,Rethink Priorities,1.0,Annoying pain,0.6091
+Farmed shrimp (Intensive farming),Water-based transport,Rethink Priorities,1.0,Annoying pain,0.7487
+Farmed shrimp (Intensive farming),Harvest,Rethink Priorities,1.0,Annoying pain,0.1
+Farmed shrimp (Intensive farming),Slaughter,Rethink Priorities,1.0,Annoying pain,0.0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Hurtful pain,0.0993
+Farmed shrimp (Intensive farming),High temperature,Rethink Priorities,1.0,Hurtful pain,0.15
+Farmed shrimp (Intensive farming),Low temperature ,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Intensive farming),Low salinity,Rethink Priorities,1.0,Hurtful pain,0.005
+Farmed shrimp (Intensive farming),Non-optimal pH,Rethink Priorities,1.0,Hurtful pain,0.05
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Hurtful pain,0.5
+Farmed shrimp (Intensive farming),Water pollutants,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Intensive farming),High stocking density,Rethink Priorities,1.0,Hurtful pain,0.15
+Farmed shrimp (Intensive farming),Lack of substrate,Rethink Priorities,1.0,Hurtful pain,0.0339975
+Farmed shrimp (Intensive farming),Predators,Rethink Priorities,1.0,Hurtful pain,0.034
+Farmed shrimp (Intensive farming),Malnutrition,Rethink Priorities,1.0,Hurtful pain,0.0005
+Farmed shrimp (Intensive farming),Hunger,Rethink Priorities,1.0,Hurtful pain,0.2
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Hurtful pain,0.35
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Hurtful pain,0.8
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Hurtful pain,0.5
+Farmed shrimp (Intensive farming),Waterless transport,Rethink Priorities,1.0,Hurtful pain,0.39
+Farmed shrimp (Intensive farming),Water-based transport,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Intensive farming),Harvest,Rethink Priorities,1.0,Hurtful pain,0.69
+Farmed shrimp (Intensive farming),Slaughter,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Disabling pain,0.0016
+Farmed shrimp (Intensive farming),High temperature,Rethink Priorities,1.0,Disabling pain,0.002
+Farmed shrimp (Intensive farming),Low temperature ,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),Low salinity,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),Non-optimal pH,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Disabling pain,0.005
+Farmed shrimp (Intensive farming),Water pollutants,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),High stocking density,Rethink Priorities,1.0,Disabling pain,1.25e-05
+Farmed shrimp (Intensive farming),Lack of substrate,Rethink Priorities,1.0,Disabling pain,1.25e-06
+Farmed shrimp (Intensive farming),Predators,Rethink Priorities,1.0,Disabling pain,6e-05
+Farmed shrimp (Intensive farming),Malnutrition,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Intensive farming),Hunger,Rethink Priorities,1.0,Disabling pain,2e-06
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Disabling pain,0.55
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Disabling pain,4e-05
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Disabling pain,0.1
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Disabling pain,0.3
+Farmed shrimp (Intensive farming),Waterless transport,Rethink Priorities,1.0,Disabling pain,0.0006
+Farmed shrimp (Intensive farming),Water-based transport,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Intensive farming),Harvest,Rethink Priorities,1.0,Disabling pain,0.2
+Farmed shrimp (Intensive farming),Slaughter,Rethink Priorities,1.0,Disabling pain,0.79
+Farmed shrimp (Intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Intensive farming),High temperature,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),Low temperature ,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),Low salinity,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),Non-optimal pH,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Excruciating pain,0.0004
+Farmed shrimp (Intensive farming),Water pollutants,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),High stocking density,Rethink Priorities,1.0,Excruciating pain,1.25e-05
+Farmed shrimp (Intensive farming),Lack of substrate,Rethink Priorities,1.0,Excruciating pain,1.25e-06
+Farmed shrimp (Intensive farming),Predators,Rethink Priorities,1.0,Excruciating pain,0.00012
+Farmed shrimp (Intensive farming),Malnutrition,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Intensive farming),Hunger,Rethink Priorities,1.0,Excruciating pain,2e-06
+Farmed shrimp (Intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Excruciating pain,0.001
+Farmed shrimp (Intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Excruciating pain,2e-05
+Farmed shrimp (Intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Intensive farming),Waterless transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Intensive farming),Water-based transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Intensive farming),Harvest,Rethink Priorities,1.0,Excruciating pain,0.01
+Farmed shrimp (Intensive farming),Slaughter,Rethink Priorities,1.0,Excruciating pain,0.2
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Annoying pain,0.95
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Annoying pain,0.9
+Farmed shrimp (Super-intensive farming),High temperature,Rethink Priorities,1.0,Annoying pain,0.99
+Farmed shrimp (Super-intensive farming),Low temperature ,Rethink Priorities,1.0,Annoying pain,0.997
+Farmed shrimp (Super-intensive farming),Low salinity,Rethink Priorities,1.0,Annoying pain,0.9995
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Annoying pain,0.95
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Annoying pain,0.4748
+Farmed shrimp (Super-intensive farming),Water pollutants,Rethink Priorities,1.0,Annoying pain,0.75
+Farmed shrimp (Super-intensive farming),High stocking density,Rethink Priorities,1.0,Annoying pain,0.799975
+Farmed shrimp (Super-intensive farming),Lack of substrate,Rethink Priorities,1.0,Annoying pain,0.966
+Farmed shrimp (Super-intensive farming),Predators,Rethink Priorities,1.0,Annoying pain,0.0
+Farmed shrimp (Super-intensive farming),Malnutrition,Rethink Priorities,1.0,Annoying pain,0.9995
+Farmed shrimp (Super-intensive farming),Hunger,Rethink Priorities,1.0,Annoying pain,0.799996
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Annoying pain,0.099
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Annoying pain,0.89994
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Annoying pain,0.0999
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Annoying pain,0.1995
+Farmed shrimp (Super-intensive farming),Waterless transport,Rethink Priorities,1.0,Annoying pain,0.6091
+Farmed shrimp (Super-intensive farming),Water-based transport,Rethink Priorities,1.0,Annoying pain,0.7487
+Farmed shrimp (Super-intensive farming),Harvest,Rethink Priorities,1.0,Annoying pain,0.1
+Farmed shrimp (Super-intensive farming),Slaughter,Rethink Priorities,1.0,Annoying pain,0.0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Hurtful pain,0.05
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Super-intensive farming),High temperature,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Super-intensive farming),Low temperature ,Rethink Priorities,1.0,Hurtful pain,0.003
+Farmed shrimp (Super-intensive farming),Low salinity,Rethink Priorities,1.0,Hurtful pain,0.0005
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Hurtful pain,0.05
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Hurtful pain,0.52
+Farmed shrimp (Super-intensive farming),Water pollutants,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Super-intensive farming),High stocking density,Rethink Priorities,1.0,Hurtful pain,0.2
+Farmed shrimp (Super-intensive farming),Lack of substrate,Rethink Priorities,1.0,Hurtful pain,0.0339975
+Farmed shrimp (Super-intensive farming),Predators,Rethink Priorities,1.0,Hurtful pain,0.0
+Farmed shrimp (Super-intensive farming),Malnutrition,Rethink Priorities,1.0,Hurtful pain,0.0005
+Farmed shrimp (Super-intensive farming),Hunger,Rethink Priorities,1.0,Hurtful pain,0.2
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Hurtful pain,0.35
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Hurtful pain,0.1
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Hurtful pain,0.8
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Hurtful pain,0.5
+Farmed shrimp (Super-intensive farming),Waterless transport,Rethink Priorities,1.0,Hurtful pain,0.39
+Farmed shrimp (Super-intensive farming),Water-based transport,Rethink Priorities,1.0,Hurtful pain,0.25
+Farmed shrimp (Super-intensive farming),Harvest,Rethink Priorities,1.0,Hurtful pain,0.69
+Farmed shrimp (Super-intensive farming),Slaughter,Rethink Priorities,1.0,Hurtful pain,0.01
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),High temperature,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Low temperature ,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Low salinity,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Disabling pain,0.005
+Farmed shrimp (Super-intensive farming),Water pollutants,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),High stocking density,Rethink Priorities,1.0,Disabling pain,1.25e-05
+Farmed shrimp (Super-intensive farming),Lack of substrate,Rethink Priorities,1.0,Disabling pain,1.25e-06
+Farmed shrimp (Super-intensive farming),Predators,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Malnutrition,Rethink Priorities,1.0,Disabling pain,0.0
+Farmed shrimp (Super-intensive farming),Hunger,Rethink Priorities,1.0,Disabling pain,2e-06
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Disabling pain,0.55
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Disabling pain,4e-05
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Disabling pain,0.1
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Disabling pain,0.3
+Farmed shrimp (Super-intensive farming),Waterless transport,Rethink Priorities,1.0,Disabling pain,0.0006
+Farmed shrimp (Super-intensive farming),Water-based transport,Rethink Priorities,1.0,Disabling pain,0.001
+Farmed shrimp (Super-intensive farming),Harvest,Rethink Priorities,1.0,Disabling pain,0.2
+Farmed shrimp (Super-intensive farming),Slaughter,Rethink Priorities,1.0,Disabling pain,0.79
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - First half of production,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Low dissolved oxygen - Second half of production,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),High temperature,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Low temperature ,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Low salinity,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Non-optimal pH,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),High un-ionized ammonia ,Rethink Priorities,1.0,Excruciating pain,0.0002
+Farmed shrimp (Super-intensive farming),Water pollutants,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),High stocking density,Rethink Priorities,1.0,Excruciating pain,1.25e-05
+Farmed shrimp (Super-intensive farming),Lack of substrate,Rethink Priorities,1.0,Excruciating pain,1.25e-06
+Farmed shrimp (Super-intensive farming),Predators,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Malnutrition,Rethink Priorities,1.0,Excruciating pain,0.0
+Farmed shrimp (Super-intensive farming),Hunger,Rethink Priorities,1.0,Excruciating pain,2e-06
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Mutilation,Rethink Priorities,1.0,Excruciating pain,0.001
+Farmed shrimp (Super-intensive farming),Eyestalk ablation - Long-term pain,Rethink Priorities,1.0,Excruciating pain,2e-05
+Farmed shrimp (Super-intensive farming),Acute Hepatopancreatic Necrosis Disease,Rethink Priorities,1.0,Excruciating pain,0.0001
+Farmed shrimp (Super-intensive farming),White Spot Syndrome Virus,Rethink Priorities,1.0,Excruciating pain,0.0005
+Farmed shrimp (Super-intensive farming),Waterless transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Super-intensive farming),Water-based transport,Rethink Priorities,1.0,Excruciating pain,0.0003
+Farmed shrimp (Super-intensive farming),Harvest,Rethink Priorities,1.0,Excruciating pain,0.01
+Farmed shrimp (Super-intensive farming),Slaughter,Rethink Priorities,1.0,Excruciating pain,0.2

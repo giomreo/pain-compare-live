@@ -1,0 +1,857 @@
+scenario_name,issue,metric,value
+Piglets (HIC),Skin wound (Moderate),Annoying pain,17.65467612
+Piglets (HIC),Skin wound (Severe),Annoying pain,2.065949686
+Piglets (HIC),Suckling deprivation,Annoying pain,1.836419753
+Piglets (HIC),Improper conditions for maternal behavior/interaction,Annoying pain,4.9
+Piglets (HIC),Social deprivation,Annoying pain,1.633333333
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,Annoying pain,0.23457875
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,Annoying pain,3.16875
+Piglets (HIC),Scouring (Moderate),Annoying pain,0.4268974359
+Piglets (HIC),Scouring (Severe),Annoying pain,0
+Piglets (HIC),Mutilations - Fear,Annoying pain,0
+Piglets (HIC),Mutilations - Castration (Procedure),Annoying pain,0
+Piglets (HIC),Mutilations - Castration (Acute pain),Annoying pain,0
+Piglets (HIC),Mutilations - Castration (Longer term pain),Annoying pain,0.3854166667
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),Annoying pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),Annoying pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),Annoying pain,15.83333333
+Piglets (HIC),Mutilations - Tail docking (Procedure),Annoying pain,0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),Annoying pain,0
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),Annoying pain,10.13333333
+Piglets (HIC),Tail biting - Biting (Moderate),Annoying pain,0.001815722222
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,Annoying pain,0.03045
+Piglets (HIC),Tail biting - Biting (Severe),Annoying pain,9.475925926e-05
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,Annoying pain,0.00215
+Piglets (HIC),Lameness (Moderate),Annoying pain,1.302110889
+Piglets (HIC),Lameness (Severe),Annoying pain,0.03020765993
+Piglets (HIC),Lameness (Extreme),Annoying pain,0.08289156627
+Piglets (HIC),Respiratory problems,Annoying pain,7.178333333
+Piglets (HIC),Bursitis (Moderate),Annoying pain,35.78266667
+Piglets (HIC),Bursitis (Severe),Annoying pain,2.197666667
+Piglets (HIC),Crowding,Annoying pain,67.04875833
+Piglets (HIC),Early mortality,Annoying pain,0
+Piglets (HIC),Foraging/rooting deprivation,Annoying pain,7.886666667
+Piglets (HIC),Sunlight deprivation,Annoying pain,42.46666667
+Piglets (HIC),Gastric ulcer (Moderate),Annoying pain,3.3264
+Piglets (HIC),Gastric ulcer (Severe),Annoying pain,0
+Piglets (HIC),Heat stress,Annoying pain,0.0119
+Piglets (HIC),Chronic hunger,Annoying pain,0.06596666667
+Piglets (HIC),Rectal prolapse,Annoying pain,0
+Piglets (HIC),Transport - Heat stress,Annoying pain,0.1169573315
+Piglets (HIC),Transport - Death,Annoying pain,1.666666667e-05
+Piglets (HIC),Slaughter - Fear - CO2 stunning,Annoying pain,0
+Piglets (HIC),Slaughter - CO2 stunning,Annoying pain,0.0001642456353
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,Annoying pain,0
+Piglets (HIC),Slaughter - Electric/bolt stunning,Annoying pain,0
+Piglets (HIC),Skin wound (Moderate),Hurtful pain,6.003922687
+Piglets (HIC),Skin wound (Severe),Hurtful pain,1.224180594
+Piglets (HIC),Suckling deprivation,Hurtful pain,2.052469136
+Piglets (HIC),Improper conditions for maternal behavior/interaction,Hurtful pain,2.1
+Piglets (HIC),Social deprivation,Hurtful pain,0.7
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,Hurtful pain,1.037085
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,Hurtful pain,6.825
+Piglets (HIC),Scouring (Moderate),Hurtful pain,0.4268974359
+Piglets (HIC),Scouring (Severe),Hurtful pain,0
+Piglets (HIC),Mutilations - Fear,Hurtful pain,0.0006276316327
+Piglets (HIC),Mutilations - Castration (Procedure),Hurtful pain,0
+Piglets (HIC),Mutilations - Castration (Acute pain),Hurtful pain,0
+Piglets (HIC),Mutilations - Castration (Longer term pain),Hurtful pain,0.3854166667
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),Hurtful pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),Hurtful pain,0.009895833333
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),Hurtful pain,0
+Piglets (HIC),Mutilations - Tail docking (Procedure),Hurtful pain,0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),Hurtful pain,0.059375
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),Hurtful pain,0
+Piglets (HIC),Tail biting - Biting (Moderate),Hurtful pain,0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,Hurtful pain,0.27405
+Piglets (HIC),Tail biting - Biting (Severe),Hurtful pain,0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,Hurtful pain,0
+Piglets (HIC),Lameness (Moderate),Hurtful pain,0.614389111
+Piglets (HIC),Lameness (Severe),Hurtful pain,0.09624579125
+Piglets (HIC),Lameness (Extreme),Hurtful pain,0.2174457831
+Piglets (HIC),Respiratory problems,Hurtful pain,7.178333333
+Piglets (HIC),Bursitis (Moderate),Hurtful pain,0
+Piglets (HIC),Bursitis (Severe),Hurtful pain,2.197666667
+Piglets (HIC),Crowding,Hurtful pain,32.28333333
+Piglets (HIC),Early mortality,Hurtful pain,0
+Piglets (HIC),Foraging/rooting deprivation,Hurtful pain,31.54666667
+Piglets (HIC),Sunlight deprivation,Hurtful pain,0
+Piglets (HIC),Gastric ulcer (Moderate),Hurtful pain,0
+Piglets (HIC),Gastric ulcer (Severe),Hurtful pain,1.589466667
+Piglets (HIC),Heat stress,Hurtful pain,0.05553333333
+Piglets (HIC),Chronic hunger,Hurtful pain,0.5277333333
+Piglets (HIC),Rectal prolapse,Hurtful pain,0.03333333333
+Piglets (HIC),Transport - Heat stress,Hurtful pain,0.2132915679
+Piglets (HIC),Transport - Death,Hurtful pain,3.333333333e-05
+Piglets (HIC),Slaughter - Fear - CO2 stunning,Hurtful pain,0
+Piglets (HIC),Slaughter - CO2 stunning,Hurtful pain,0.0002995298253
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,Hurtful pain,4.557291667e-05
+Piglets (HIC),Slaughter - Electric/bolt stunning,Hurtful pain,0
+Piglets (HIC),Skin wound (Moderate),Disabling pain,0.005511454334
+Piglets (HIC),Skin wound (Severe),Disabling pain,0.0004620278633
+Piglets (HIC),Suckling deprivation,Disabling pain,0
+Piglets (HIC),Improper conditions for maternal behavior/interaction,Disabling pain,0
+Piglets (HIC),Social deprivation,Disabling pain,0
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,Disabling pain,0.65435125
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,Disabling pain,1.38125
+Piglets (HIC),Scouring (Moderate),Disabling pain,0
+Piglets (HIC),Scouring (Severe),Disabling pain,0.02984358974
+Piglets (HIC),Mutilations - Fear,Disabling pain,0.001831859108
+Piglets (HIC),Mutilations - Castration (Procedure),Disabling pain,0
+Piglets (HIC),Mutilations - Castration (Acute pain),Disabling pain,0.03854166667
+Piglets (HIC),Mutilations - Castration (Longer term pain),Disabling pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),Disabling pain,0.0004673032407
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),Disabling pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),Disabling pain,0
+Piglets (HIC),Mutilations - Tail docking (Procedure),Disabling pain,0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),Disabling pain,0.003298611111
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),Disabling pain,0
+Piglets (HIC),Tail biting - Biting (Moderate),Disabling pain,0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,Disabling pain,0
+Piglets (HIC),Tail biting - Biting (Severe),Disabling pain,0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,Disabling pain,0.0286681
+Piglets (HIC),Lameness (Moderate),Disabling pain,0
+Piglets (HIC),Lameness (Severe),Disabling pain,0.04321321549
+Piglets (HIC),Lameness (Extreme),Disabling pain,0.4996626506
+Piglets (HIC),Respiratory problems,Disabling pain,0
+Piglets (HIC),Bursitis (Moderate),Disabling pain,0
+Piglets (HIC),Bursitis (Severe),Disabling pain,0
+Piglets (HIC),Crowding,Disabling pain,0.0006208333333
+Piglets (HIC),Early mortality,Disabling pain,0.00028
+Piglets (HIC),Foraging/rooting deprivation,Disabling pain,0
+Piglets (HIC),Sunlight deprivation,Disabling pain,0
+Piglets (HIC),Gastric ulcer (Moderate),Disabling pain,0
+Piglets (HIC),Gastric ulcer (Severe),Disabling pain,0
+Piglets (HIC),Heat stress,Disabling pain,0.0119
+Piglets (HIC),Chronic hunger,Disabling pain,0.06596666667
+Piglets (HIC),Rectal prolapse,Disabling pain,0.03333333333
+Piglets (HIC),Transport - Heat stress,Disabling pain,0.04475110058
+Piglets (HIC),Transport - Death,Disabling pain,0.0001166666667
+Piglets (HIC),Slaughter - Fear - CO2 stunning,Disabling pain,0.0002633101852
+Piglets (HIC),Slaughter - CO2 stunning,Disabling pain,6.284490976e-05
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,Disabling pain,1.519097222e-05
+Piglets (HIC),Slaughter - Electric/bolt stunning,Disabling pain,0
+Piglets (HIC),Skin wound (Moderate),Excruciating pain,0
+Piglets (HIC),Skin wound (Severe),Excruciating pain,0
+Piglets (HIC),Suckling deprivation,Excruciating pain,0
+Piglets (HIC),Improper conditions for maternal behavior/interaction,Excruciating pain,0
+Piglets (HIC),Social deprivation,Excruciating pain,0
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,Excruciating pain,0.049385
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,Excruciating pain,0
+Piglets (HIC),Scouring (Moderate),Excruciating pain,0
+Piglets (HIC),Scouring (Severe),Excruciating pain,0
+Piglets (HIC),Mutilations - Fear,Excruciating pain,0
+Piglets (HIC),Mutilations - Castration (Procedure),Excruciating pain,0.0004014756944
+Piglets (HIC),Mutilations - Castration (Acute pain),Excruciating pain,0
+Piglets (HIC),Mutilations - Castration (Longer term pain),Excruciating pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),Excruciating pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),Excruciating pain,0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),Excruciating pain,0
+Piglets (HIC),Mutilations - Tail docking (Procedure),Excruciating pain,5.497685185e-05
+Piglets (HIC),Mutilations - Tail docking (Acute pain),Excruciating pain,0
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),Excruciating pain,0
+Piglets (HIC),Tail biting - Biting (Moderate),Excruciating pain,0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,Excruciating pain,0
+Piglets (HIC),Tail biting - Biting (Severe),Excruciating pain,0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,Excruciating pain,0
+Piglets (HIC),Lameness (Moderate),Excruciating pain,0
+Piglets (HIC),Lameness (Severe),Excruciating pain,0
+Piglets (HIC),Lameness (Extreme),Excruciating pain,0
+Piglets (HIC),Respiratory problems,Excruciating pain,0
+Piglets (HIC),Bursitis (Moderate),Excruciating pain,0
+Piglets (HIC),Bursitis (Severe),Excruciating pain,0
+Piglets (HIC),Crowding,Excruciating pain,0.0006208333333
+Piglets (HIC),Early mortality,Excruciating pain,3.111111111e-05
+Piglets (HIC),Foraging/rooting deprivation,Excruciating pain,0
+Piglets (HIC),Sunlight deprivation,Excruciating pain,0
+Piglets (HIC),Gastric ulcer (Moderate),Excruciating pain,0
+Piglets (HIC),Gastric ulcer (Severe),Excruciating pain,0
+Piglets (HIC),Heat stress,Excruciating pain,0
+Piglets (HIC),Chronic hunger,Excruciating pain,0
+Piglets (HIC),Rectal prolapse,Excruciating pain,0
+Piglets (HIC),Transport - Heat stress,Excruciating pain,0
+Piglets (HIC),Transport - Death,Excruciating pain,0
+Piglets (HIC),Slaughter - Fear - CO2 stunning,Excruciating pain,0.0002633101852
+Piglets (HIC),Slaughter - CO2 stunning,Excruciating pain,0
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,Excruciating pain,0
+Piglets (HIC),Slaughter - Electric/bolt stunning,Excruciating pain,6.076388889e-05
+Piglets (mutilations banned),Skin wound (Moderate),Annoying pain,17.65467612
+Piglets (mutilations banned),Skin wound (Severe),Annoying pain,2.065949686
+Piglets (mutilations banned),Suckling deprivation,Annoying pain,1.836419753
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,Annoying pain,4.9
+Piglets (mutilations banned),Social deprivation,Annoying pain,1.633333333
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,Annoying pain,0.23457875
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,Annoying pain,3.16875
+Piglets (mutilations banned),Scouring (Moderate),Annoying pain,0.4268974359
+Piglets (mutilations banned),Scouring (Severe),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Fear,Annoying pain,0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),Annoying pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),Annoying pain,0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),Annoying pain,0.08687094374
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,Annoying pain,1.456841914
+Piglets (mutilations banned),Tail biting - Biting (Severe),Annoying pain,0.0005393778844
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,Annoying pain,0.01223798561
+Piglets (mutilations banned),Lameness (Moderate),Annoying pain,1.302110889
+Piglets (mutilations banned),Lameness (Severe),Annoying pain,0.03020765993
+Piglets (mutilations banned),Lameness (Extreme),Annoying pain,0.08289156627
+Piglets (mutilations banned),Respiratory problems,Annoying pain,7.178333333
+Piglets (mutilations banned),Bursitis (Moderate),Annoying pain,35.78266667
+Piglets (mutilations banned),Bursitis (Severe),Annoying pain,2.197666667
+Piglets (mutilations banned),Crowding,Annoying pain,67.04875833
+Piglets (mutilations banned),Early mortality,Annoying pain,0
+Piglets (mutilations banned),Foraging/rooting deprivation,Annoying pain,7.886666667
+Piglets (mutilations banned),Sunlight deprivation,Annoying pain,42.46666667
+Piglets (mutilations banned),Gastric ulcer (Moderate),Annoying pain,3.3264
+Piglets (mutilations banned),Gastric ulcer (Severe),Annoying pain,0
+Piglets (mutilations banned),Heat stress,Annoying pain,0.0119
+Piglets (mutilations banned),Chronic hunger,Annoying pain,0.06596666667
+Piglets (mutilations banned),Rectal prolapse,Annoying pain,0
+Piglets (mutilations banned),Transport - Heat stress,Annoying pain,0.1169573315
+Piglets (mutilations banned),Transport - Death,Annoying pain,1.666666667e-05
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,Annoying pain,0
+Piglets (mutilations banned),Slaughter - CO2 stunning,Annoying pain,0.0001642456353
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,Annoying pain,0
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,Annoying pain,0
+Piglets (mutilations banned),Skin wound (Moderate),Hurtful pain,6.003922687
+Piglets (mutilations banned),Skin wound (Severe),Hurtful pain,1.224180594
+Piglets (mutilations banned),Suckling deprivation,Hurtful pain,2.052469136
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,Hurtful pain,2.1
+Piglets (mutilations banned),Social deprivation,Hurtful pain,0.7
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,Hurtful pain,1.037085
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,Hurtful pain,6.825
+Piglets (mutilations banned),Scouring (Moderate),Hurtful pain,0.4268974359
+Piglets (mutilations banned),Scouring (Severe),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Fear,Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),Hurtful pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),Hurtful pain,0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),Hurtful pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,Hurtful pain,13.11157722
+Piglets (mutilations banned),Tail biting - Biting (Severe),Hurtful pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,Hurtful pain,0
+Piglets (mutilations banned),Lameness (Moderate),Hurtful pain,0.614389111
+Piglets (mutilations banned),Lameness (Severe),Hurtful pain,0.09624579125
+Piglets (mutilations banned),Lameness (Extreme),Hurtful pain,0.2174457831
+Piglets (mutilations banned),Respiratory problems,Hurtful pain,7.178333333
+Piglets (mutilations banned),Bursitis (Moderate),Hurtful pain,0
+Piglets (mutilations banned),Bursitis (Severe),Hurtful pain,2.197666667
+Piglets (mutilations banned),Crowding,Hurtful pain,32.28333333
+Piglets (mutilations banned),Early mortality,Hurtful pain,0
+Piglets (mutilations banned),Foraging/rooting deprivation,Hurtful pain,31.54666667
+Piglets (mutilations banned),Sunlight deprivation,Hurtful pain,0
+Piglets (mutilations banned),Gastric ulcer (Moderate),Hurtful pain,0
+Piglets (mutilations banned),Gastric ulcer (Severe),Hurtful pain,1.589466667
+Piglets (mutilations banned),Heat stress,Hurtful pain,0.05553333333
+Piglets (mutilations banned),Chronic hunger,Hurtful pain,0.5277333333
+Piglets (mutilations banned),Rectal prolapse,Hurtful pain,0.03333333333
+Piglets (mutilations banned),Transport - Heat stress,Hurtful pain,0.2132915679
+Piglets (mutilations banned),Transport - Death,Hurtful pain,3.333333333e-05
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,Hurtful pain,0
+Piglets (mutilations banned),Slaughter - CO2 stunning,Hurtful pain,0.0002995298253
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,Hurtful pain,4.557291667e-05
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,Hurtful pain,0
+Piglets (mutilations banned),Skin wound (Moderate),Disabling pain,0.005511454334
+Piglets (mutilations banned),Skin wound (Severe),Disabling pain,0.0004620278633
+Piglets (mutilations banned),Suckling deprivation,Disabling pain,0
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,Disabling pain,0
+Piglets (mutilations banned),Social deprivation,Disabling pain,0
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,Disabling pain,0.65435125
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,Disabling pain,1.38125
+Piglets (mutilations banned),Scouring (Moderate),Disabling pain,0
+Piglets (mutilations banned),Scouring (Severe),Disabling pain,0.02984358974
+Piglets (mutilations banned),Mutilations - Fear,Disabling pain,0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),Disabling pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),Disabling pain,0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),Disabling pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,Disabling pain,0
+Piglets (mutilations banned),Tail biting - Biting (Severe),Disabling pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,Disabling pain,0.1631813001
+Piglets (mutilations banned),Lameness (Moderate),Disabling pain,0
+Piglets (mutilations banned),Lameness (Severe),Disabling pain,0.04321321549
+Piglets (mutilations banned),Lameness (Extreme),Disabling pain,0.4996626506
+Piglets (mutilations banned),Respiratory problems,Disabling pain,0
+Piglets (mutilations banned),Bursitis (Moderate),Disabling pain,0
+Piglets (mutilations banned),Bursitis (Severe),Disabling pain,0
+Piglets (mutilations banned),Crowding,Disabling pain,0.0006208333333
+Piglets (mutilations banned),Early mortality,Disabling pain,0.00041671875
+Piglets (mutilations banned),Foraging/rooting deprivation,Disabling pain,0
+Piglets (mutilations banned),Sunlight deprivation,Disabling pain,0
+Piglets (mutilations banned),Gastric ulcer (Moderate),Disabling pain,0
+Piglets (mutilations banned),Gastric ulcer (Severe),Disabling pain,0
+Piglets (mutilations banned),Heat stress,Disabling pain,0.0119
+Piglets (mutilations banned),Chronic hunger,Disabling pain,0.06596666667
+Piglets (mutilations banned),Rectal prolapse,Disabling pain,0.03333333333
+Piglets (mutilations banned),Transport - Heat stress,Disabling pain,0.04475110058
+Piglets (mutilations banned),Transport - Death,Disabling pain,0.0001166666667
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,Disabling pain,0.0002633101852
+Piglets (mutilations banned),Slaughter - CO2 stunning,Disabling pain,6.284490976e-05
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,Disabling pain,1.519097222e-05
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,Disabling pain,0
+Piglets (mutilations banned),Skin wound (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Skin wound (Severe),Excruciating pain,0
+Piglets (mutilations banned),Suckling deprivation,Excruciating pain,0
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,Excruciating pain,0
+Piglets (mutilations banned),Social deprivation,Excruciating pain,0
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,Excruciating pain,0.049385
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,Excruciating pain,0
+Piglets (mutilations banned),Scouring (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Scouring (Severe),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Fear,Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),Excruciating pain,0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),Excruciating pain,0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,Excruciating pain,0
+Piglets (mutilations banned),Tail biting - Biting (Severe),Excruciating pain,0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,Excruciating pain,0
+Piglets (mutilations banned),Lameness (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Lameness (Severe),Excruciating pain,0
+Piglets (mutilations banned),Lameness (Extreme),Excruciating pain,0
+Piglets (mutilations banned),Respiratory problems,Excruciating pain,0
+Piglets (mutilations banned),Bursitis (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Bursitis (Severe),Excruciating pain,0
+Piglets (mutilations banned),Crowding,Excruciating pain,0.0006208333333
+Piglets (mutilations banned),Early mortality,Excruciating pain,4.630208333e-05
+Piglets (mutilations banned),Foraging/rooting deprivation,Excruciating pain,0
+Piglets (mutilations banned),Sunlight deprivation,Excruciating pain,0
+Piglets (mutilations banned),Gastric ulcer (Moderate),Excruciating pain,0
+Piglets (mutilations banned),Gastric ulcer (Severe),Excruciating pain,0
+Piglets (mutilations banned),Heat stress,Excruciating pain,0
+Piglets (mutilations banned),Chronic hunger,Excruciating pain,0
+Piglets (mutilations banned),Rectal prolapse,Excruciating pain,0
+Piglets (mutilations banned),Transport - Heat stress,Excruciating pain,0
+Piglets (mutilations banned),Transport - Death,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,Excruciating pain,0.0002633101852
+Piglets (mutilations banned),Slaughter - CO2 stunning,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,Excruciating pain,6.076388889e-05
+Sows (HIC),Skin wound (Moderate),Annoying pain,61.17445857
+Sows (HIC),Skin wound (Severe),Annoying pain,24.25046732
+Sows (HIC),Suckling deprivation,Annoying pain,1.836419753
+Sows (HIC),Improper conditions for maternal behavior/interaction,Annoying pain,4.9
+Sows (HIC),Social deprivation,Annoying pain,1.633333333
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,Annoying pain,0.23457875
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,Annoying pain,3.16875
+Sows (HIC),Scouring (Moderate),Annoying pain,0.4268974359
+Sows (HIC),Scouring (Severe),Annoying pain,0
+Sows (HIC),Mutilations - Fear,Annoying pain,0
+Sows (HIC),Mutilations - Castration (Procedure),Annoying pain,0
+Sows (HIC),Mutilations - Castration (Acute pain),Annoying pain,0
+Sows (HIC),Mutilations - Castration (Longer term pain),Annoying pain,0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),Annoying pain,0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),Annoying pain,0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),Annoying pain,15.83333333
+Sows (HIC),Mutilations - Tail docking (Procedure),Annoying pain,0
+Sows (HIC),Mutilations - Tail docking (Acute pain),Annoying pain,0
+Sows (HIC),Mutilations - Tail docking (Longer term pain),Annoying pain,10.13333333
+Sows (HIC),Tail biting - Biting (Moderate),Annoying pain,0.001815722222
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,Annoying pain,0.03045
+Sows (HIC),Tail biting - Biting (Severe),Annoying pain,0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,Annoying pain,0
+Sows (HIC),Lameness (Moderate),Annoying pain,1.302110889
+Sows (HIC),Lameness (Severe),Annoying pain,0.03020765993
+Sows (HIC),Lameness (Extreme),Annoying pain,0.08289156627
+Sows (HIC),Respiratory problems,Annoying pain,7.178333333
+Sows (HIC),Bursitis (Moderate),Annoying pain,35.78266667
+Sows (HIC),Bursitis (Severe),Annoying pain,2.197666667
+Sows (HIC),Crowding,Annoying pain,186.8309151
+Sows (HIC),Early mortality,Annoying pain,0
+Sows (HIC),Foraging/rooting deprivation,Annoying pain,7.886666667
+Sows (HIC),Sunlight deprivation,Annoying pain,149.14375
+Sows (HIC),Gastric ulcer (Moderate),Annoying pain,3.3264
+Sows (HIC),Gastric ulcer (Severe),Annoying pain,0
+Sows (HIC),Heat stress,Annoying pain,0.06391875
+Sows (HIC),Chronic hunger,Annoying pain,0.06596666667
+Sows (HIC),Rectal prolapse,Annoying pain,0
+Sows (HIC),Movement restriction (Sow stalls),Annoying pain,71.86666667
+Sows (HIC),Movement restriction (Farrowing crates),Annoying pain,44.8
+Sows (HIC),Nesting deprivation,Annoying pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),Annoying pain,11.66666667
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),Annoying pain,7.186666667
+Sows (HIC),Chronic hunger (Sow),Annoying pain,20.53333333
+Sows (HIC),Pressure sores,Annoying pain,4.721320718
+Sows (HIC),Bursitis (Sow - Moderate),Annoying pain,114.2825
+Sows (HIC),Bursitis (Sow - Severe),Annoying pain,50.41875
+Sows (HIC),Constipation,Annoying pain,31.1801875
+Sows (HIC),Diarrhea,Annoying pain,5.7605625
+Sows (HIC),Lameness (Sow - Moderate),Annoying pain,43.4872085
+Sows (HIC),Lameness (Sow - Severe),Annoying pain,3.787730467
+Sows (HIC),Lameness (Sow - Extreme),Annoying pain,0.3158082329
+Sows (HIC),Mastitis,Annoying pain,0.05716412356
+Sows (HIC),Maternal bond break,Annoying pain,7.345679012
+Sows (HIC),Social deprivation (Sow - time in cages),Annoying pain,20.51466667
+Sows (HIC),Respiratory problems (Sow),Annoying pain,7.103333333
+Sows (HIC),Urinary tract infection,Annoying pain,0
+Sows (HIC),Transport - Heat stress,Annoying pain,0.1169573315
+Sows (HIC),Transport - Death,Annoying pain,1.666666667e-05
+Sows (HIC),Slaughter - Fear - CO2 stunning,Annoying pain,0
+Sows (HIC),Slaughter - CO2 stunning,Annoying pain,0.0001642456353
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,Annoying pain,0
+Sows (HIC),Slaughter - Electric/bolt stunning,Annoying pain,0
+Sows (HIC),Skin wound (Moderate),Hurtful pain,20.80393417
+Sows (HIC),Skin wound (Severe),Hurtful pain,14.36963916
+Sows (HIC),Suckling deprivation,Hurtful pain,2.052469136
+Sows (HIC),Improper conditions for maternal behavior/interaction,Hurtful pain,2.1
+Sows (HIC),Social deprivation,Hurtful pain,0.7
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,Hurtful pain,1.037085
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,Hurtful pain,6.825
+Sows (HIC),Scouring (Moderate),Hurtful pain,0.4268974359
+Sows (HIC),Scouring (Severe),Hurtful pain,0
+Sows (HIC),Mutilations - Fear,Hurtful pain,0.0003175077671
+Sows (HIC),Mutilations - Castration (Procedure),Hurtful pain,0
+Sows (HIC),Mutilations - Castration (Acute pain),Hurtful pain,0
+Sows (HIC),Mutilations - Castration (Longer term pain),Hurtful pain,0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),Hurtful pain,0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),Hurtful pain,0.009895833333
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),Hurtful pain,0
+Sows (HIC),Mutilations - Tail docking (Procedure),Hurtful pain,0
+Sows (HIC),Mutilations - Tail docking (Acute pain),Hurtful pain,0.059375
+Sows (HIC),Mutilations - Tail docking (Longer term pain),Hurtful pain,0
+Sows (HIC),Tail biting - Biting (Moderate),Hurtful pain,0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,Hurtful pain,0.27405
+Sows (HIC),Tail biting - Biting (Severe),Hurtful pain,0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,Hurtful pain,0
+Sows (HIC),Lameness (Moderate),Hurtful pain,0.614389111
+Sows (HIC),Lameness (Severe),Hurtful pain,0.09624579125
+Sows (HIC),Lameness (Extreme),Hurtful pain,0.2174457831
+Sows (HIC),Respiratory problems,Hurtful pain,7.178333333
+Sows (HIC),Bursitis (Moderate),Hurtful pain,0
+Sows (HIC),Bursitis (Severe),Hurtful pain,2.197666667
+Sows (HIC),Crowding,Hurtful pain,89.95729167
+Sows (HIC),Early mortality,Hurtful pain,0
+Sows (HIC),Foraging/rooting deprivation,Hurtful pain,31.54666667
+Sows (HIC),Sunlight deprivation,Hurtful pain,0
+Sows (HIC),Gastric ulcer (Moderate),Hurtful pain,0
+Sows (HIC),Gastric ulcer (Severe),Hurtful pain,1.589466667
+Sows (HIC),Heat stress,Hurtful pain,0.2982875
+Sows (HIC),Chronic hunger,Hurtful pain,0.5277333333
+Sows (HIC),Rectal prolapse,Hurtful pain,0
+Sows (HIC),Movement restriction (Sow stalls),Hurtful pain,0
+Sows (HIC),Movement restriction (Farrowing crates),Hurtful pain,0
+Sows (HIC),Nesting deprivation,Hurtful pain,8.688888889
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),Hurtful pain,46.66666667
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),Hurtful pain,28.74666667
+Sows (HIC),Chronic hunger (Sow),Hurtful pain,164.2666667
+Sows (HIC),Pressure sores,Hurtful pain,2.797623409
+Sows (HIC),Bursitis (Sow - Moderate),Hurtful pain,0
+Sows (HIC),Bursitis (Sow - Severe),Hurtful pain,50.41875
+Sows (HIC),Constipation,Hurtful pain,0
+Sows (HIC),Diarrhea,Hurtful pain,5.7605625
+Sows (HIC),Lameness (Sow - Moderate),Hurtful pain,20.5190415
+Sows (HIC),Lameness (Sow - Severe),Hurtful pain,12.06823424
+Sows (HIC),Lameness (Sow - Extreme),Hurtful pain,0.8284457831
+Sows (HIC),Mastitis,Hurtful pain,0.4273698761
+Sows (HIC),Maternal bond break,Hurtful pain,8.209876543
+Sows (HIC),Social deprivation (Sow - time in cages),Hurtful pain,8.792
+Sows (HIC),Respiratory problems (Sow),Hurtful pain,7.103333333
+Sows (HIC),Urinary tract infection,Hurtful pain,22.54
+Sows (HIC),Transport - Heat stress,Hurtful pain,0.2132915679
+Sows (HIC),Transport - Death,Hurtful pain,3.333333333e-05
+Sows (HIC),Slaughter - Fear - CO2 stunning,Hurtful pain,0
+Sows (HIC),Slaughter - CO2 stunning,Hurtful pain,0.0002995298253
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,Hurtful pain,4.557291667e-05
+Sows (HIC),Slaughter - Electric/bolt stunning,Hurtful pain,0
+Sows (HIC),Skin wound (Moderate),Disabling pain,0.01909750327
+Sows (HIC),Skin wound (Severe),Disabling pain,0.005423361314
+Sows (HIC),Suckling deprivation,Disabling pain,0
+Sows (HIC),Improper conditions for maternal behavior/interaction,Disabling pain,0
+Sows (HIC),Social deprivation,Disabling pain,0
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,Disabling pain,0.65435125
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,Disabling pain,1.38125
+Sows (HIC),Scouring (Moderate),Disabling pain,0
+Sows (HIC),Scouring (Severe),Disabling pain,0
+Sows (HIC),Mutilations - Fear,Disabling pain,0.0009267051958
+Sows (HIC),Mutilations - Castration (Procedure),Disabling pain,0
+Sows (HIC),Mutilations - Castration (Acute pain),Disabling pain,0
+Sows (HIC),Mutilations - Castration (Longer term pain),Disabling pain,0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),Disabling pain,0.0004673032407
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),Disabling pain,0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),Disabling pain,0
+Sows (HIC),Mutilations - Tail docking (Procedure),Disabling pain,0
+Sows (HIC),Mutilations - Tail docking (Acute pain),Disabling pain,0.003298611111
+Sows (HIC),Mutilations - Tail docking (Longer term pain),Disabling pain,0
+Sows (HIC),Tail biting - Biting (Moderate),Disabling pain,0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,Disabling pain,0
+Sows (HIC),Tail biting - Biting (Severe),Disabling pain,0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,Disabling pain,0
+Sows (HIC),Lameness (Moderate),Disabling pain,0
+Sows (HIC),Lameness (Severe),Disabling pain,0.04321321549
+Sows (HIC),Lameness (Extreme),Disabling pain,0.4996626506
+Sows (HIC),Respiratory problems,Disabling pain,0
+Sows (HIC),Bursitis (Moderate),Disabling pain,0
+Sows (HIC),Bursitis (Severe),Disabling pain,0
+Sows (HIC),Crowding,Disabling pain,0.001729947917
+Sows (HIC),Early mortality,Disabling pain,0.00095703125
+Sows (HIC),Foraging/rooting deprivation,Disabling pain,0
+Sows (HIC),Sunlight deprivation,Disabling pain,0
+Sows (HIC),Gastric ulcer (Moderate),Disabling pain,0
+Sows (HIC),Gastric ulcer (Severe),Disabling pain,0
+Sows (HIC),Heat stress,Disabling pain,0.06391875
+Sows (HIC),Chronic hunger,Disabling pain,0.06596666667
+Sows (HIC),Rectal prolapse,Disabling pain,0
+Sows (HIC),Movement restriction (Sow stalls),Disabling pain,0
+Sows (HIC),Movement restriction (Farrowing crates),Disabling pain,0
+Sows (HIC),Nesting deprivation,Disabling pain,13.97777778
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),Disabling pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),Disabling pain,0
+Sows (HIC),Chronic hunger (Sow),Disabling pain,20.53333333
+Sows (HIC),Pressure sores,Disabling pain,0.001055873596
+Sows (HIC),Bursitis (Sow - Moderate),Disabling pain,0
+Sows (HIC),Bursitis (Sow - Severe),Disabling pain,0
+Sows (HIC),Constipation,Disabling pain,0
+Sows (HIC),Diarrhea,Disabling pain,0
+Sows (HIC),Lameness (Sow - Moderate),Disabling pain,0
+Sows (HIC),Lameness (Sow - Severe),Disabling pain,5.418493629
+Sows (HIC),Lameness (Sow - Extreme),Disabling pain,1.903662651
+Sows (HIC),Mastitis,Disabling pain,0.1554660003
+Sows (HIC),Maternal bond break,Disabling pain,0
+Sows (HIC),Social deprivation (Sow - time in cages),Disabling pain,0
+Sows (HIC),Respiratory problems (Sow),Disabling pain,0
+Sows (HIC),Urinary tract infection,Disabling pain,0
+Sows (HIC),Transport - Heat stress,Disabling pain,0.04475110058
+Sows (HIC),Transport - Death,Disabling pain,0.0001166666667
+Sows (HIC),Slaughter - Fear - CO2 stunning,Disabling pain,0.0002633101852
+Sows (HIC),Slaughter - CO2 stunning,Disabling pain,6.284490976e-05
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,Disabling pain,1.519097222e-05
+Sows (HIC),Slaughter - Electric/bolt stunning,Disabling pain,0
+Sows (HIC),Skin wound (Moderate),Excruciating pain,0
+Sows (HIC),Skin wound (Severe),Excruciating pain,0
+Sows (HIC),Suckling deprivation,Excruciating pain,0
+Sows (HIC),Improper conditions for maternal behavior/interaction,Excruciating pain,0
+Sows (HIC),Social deprivation,Excruciating pain,0
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,Excruciating pain,0.049385
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,Excruciating pain,0
+Sows (HIC),Scouring (Moderate),Excruciating pain,0
+Sows (HIC),Scouring (Severe),Excruciating pain,0
+Sows (HIC),Mutilations - Fear,Excruciating pain,0
+Sows (HIC),Mutilations - Castration (Procedure),Excruciating pain,0
+Sows (HIC),Mutilations - Castration (Acute pain),Excruciating pain,0
+Sows (HIC),Mutilations - Castration (Longer term pain),Excruciating pain,0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),Excruciating pain,0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),Excruciating pain,0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),Excruciating pain,0
+Sows (HIC),Mutilations - Tail docking (Procedure),Excruciating pain,5.497685185e-05
+Sows (HIC),Mutilations - Tail docking (Acute pain),Excruciating pain,0
+Sows (HIC),Mutilations - Tail docking (Longer term pain),Excruciating pain,0
+Sows (HIC),Tail biting - Biting (Moderate),Excruciating pain,0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,Excruciating pain,0
+Sows (HIC),Tail biting - Biting (Severe),Excruciating pain,0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,Excruciating pain,0
+Sows (HIC),Lameness (Moderate),Excruciating pain,0
+Sows (HIC),Lameness (Severe),Excruciating pain,0
+Sows (HIC),Lameness (Extreme),Excruciating pain,0
+Sows (HIC),Respiratory problems,Excruciating pain,0
+Sows (HIC),Bursitis (Moderate),Excruciating pain,0
+Sows (HIC),Bursitis (Severe),Excruciating pain,0
+Sows (HIC),Crowding,Excruciating pain,0.001729947917
+Sows (HIC),Early mortality,Excruciating pain,0.0001063368056
+Sows (HIC),Foraging/rooting deprivation,Excruciating pain,0
+Sows (HIC),Sunlight deprivation,Excruciating pain,0
+Sows (HIC),Gastric ulcer (Moderate),Excruciating pain,0
+Sows (HIC),Gastric ulcer (Severe),Excruciating pain,0
+Sows (HIC),Heat stress,Excruciating pain,0
+Sows (HIC),Chronic hunger,Excruciating pain,0
+Sows (HIC),Rectal prolapse,Excruciating pain,0
+Sows (HIC),Movement restriction (Sow stalls),Excruciating pain,0
+Sows (HIC),Movement restriction (Farrowing crates),Excruciating pain,0
+Sows (HIC),Nesting deprivation,Excruciating pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),Excruciating pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),Excruciating pain,0
+Sows (HIC),Chronic hunger (Sow),Excruciating pain,0
+Sows (HIC),Pressure sores,Excruciating pain,0
+Sows (HIC),Bursitis (Sow - Moderate),Excruciating pain,0
+Sows (HIC),Bursitis (Sow - Severe),Excruciating pain,0
+Sows (HIC),Constipation,Excruciating pain,0
+Sows (HIC),Diarrhea,Excruciating pain,0
+Sows (HIC),Lameness (Sow - Moderate),Excruciating pain,0
+Sows (HIC),Lameness (Sow - Severe),Excruciating pain,0
+Sows (HIC),Lameness (Sow - Extreme),Excruciating pain,0
+Sows (HIC),Mastitis,Excruciating pain,0
+Sows (HIC),Maternal bond break,Excruciating pain,0
+Sows (HIC),Social deprivation (Sow - time in cages),Excruciating pain,0
+Sows (HIC),Respiratory problems (Sow),Excruciating pain,0
+Sows (HIC),Urinary tract infection,Excruciating pain,0
+Sows (HIC),Transport - Heat stress,Excruciating pain,0
+Sows (HIC),Transport - Death,Excruciating pain,0
+Sows (HIC),Slaughter - Fear - CO2 stunning,Excruciating pain,0.0002633101852
+Sows (HIC),Slaughter - CO2 stunning,Excruciating pain,0
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,Excruciating pain,0
+Sows (HIC),Slaughter - Electric/bolt stunning,Excruciating pain,6.076388889e-05
+Sows (Crate free),Skin wound (Moderate),Annoying pain,61.17445857
+Sows (Crate free),Skin wound (Severe),Annoying pain,24.25046732
+Sows (Crate free),Suckling deprivation,Annoying pain,1.836419753
+Sows (Crate free),Improper conditions for maternal behavior/interaction,Annoying pain,4.9
+Sows (Crate free),Social deprivation,Annoying pain,1.633333333
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,Annoying pain,0.23457875
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,Annoying pain,3.16875
+Sows (Crate free),Scouring (Moderate),Annoying pain,0.4268974359
+Sows (Crate free),Scouring (Severe),Annoying pain,0
+Sows (Crate free),Mutilations - Fear,Annoying pain,0
+Sows (Crate free),Mutilations - Castration (Procedure),Annoying pain,0
+Sows (Crate free),Mutilations - Castration (Acute pain),Annoying pain,0
+Sows (Crate free),Mutilations - Castration (Longer term pain),Annoying pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),Annoying pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),Annoying pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),Annoying pain,15.83333333
+Sows (Crate free),Mutilations - Tail docking (Procedure),Annoying pain,0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),Annoying pain,0
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),Annoying pain,10.13333333
+Sows (Crate free),Tail biting - Biting (Moderate),Annoying pain,0.001815722222
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,Annoying pain,0.03045
+Sows (Crate free),Tail biting - Biting (Severe),Annoying pain,0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,Annoying pain,0
+Sows (Crate free),Lameness (Moderate),Annoying pain,1.302110889
+Sows (Crate free),Lameness (Severe),Annoying pain,0.03020765993
+Sows (Crate free),Lameness (Extreme),Annoying pain,0.08289156627
+Sows (Crate free),Respiratory problems,Annoying pain,7.178333333
+Sows (Crate free),Bursitis (Moderate),Annoying pain,35.78266667
+Sows (Crate free),Bursitis (Severe),Annoying pain,2.197666667
+Sows (Crate free),Crowding,Annoying pain,287.6290484
+Sows (Crate free),Early mortality,Annoying pain,0
+Sows (Crate free),Foraging/rooting deprivation,Annoying pain,7.886666667
+Sows (Crate free),Sunlight deprivation,Annoying pain,149.14375
+Sows (Crate free),Gastric ulcer (Moderate),Annoying pain,3.3264
+Sows (Crate free),Gastric ulcer (Severe),Annoying pain,0
+Sows (Crate free),Heat stress,Annoying pain,0.06391875
+Sows (Crate free),Chronic hunger,Annoying pain,0.06596666667
+Sows (Crate free),Rectal prolapse,Annoying pain,0
+Sows (Crate free),Movement restriction (Sow stalls),Annoying pain,0
+Sows (Crate free),Movement restriction (Farrowing crates),Annoying pain,0
+Sows (Crate free),Nesting deprivation,Annoying pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),Annoying pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),Annoying pain,7.186666667
+Sows (Crate free),Chronic hunger (Sow),Annoying pain,0
+Sows (Crate free),Pressure sores,Annoying pain,0
+Sows (Crate free),Bursitis (Sow - Moderate),Annoying pain,114.2825
+Sows (Crate free),Bursitis (Sow - Severe),Annoying pain,50.41875
+Sows (Crate free),Constipation,Annoying pain,31.1801875
+Sows (Crate free),Diarrhea,Annoying pain,5.7605625
+Sows (Crate free),Lameness (Sow - Moderate),Annoying pain,43.4872085
+Sows (Crate free),Lameness (Sow - Severe),Annoying pain,3.787730467
+Sows (Crate free),Lameness (Sow - Extreme),Annoying pain,0.3158082329
+Sows (Crate free),Mastitis,Annoying pain,0.05716412356
+Sows (Crate free),Maternal bond break,Annoying pain,7.345679012
+Sows (Crate free),Social deprivation (Sow - time in cages),Annoying pain,0
+Sows (Crate free),Respiratory problems (Sow),Annoying pain,7.103333333
+Sows (Crate free),Urinary tract infection,Annoying pain,0
+Sows (Crate free),Transport - Heat stress,Annoying pain,0.1169573315
+Sows (Crate free),Transport - Death,Annoying pain,1.666666667e-05
+Sows (Crate free),Slaughter - Fear - CO2 stunning,Annoying pain,0
+Sows (Crate free),Slaughter - CO2 stunning,Annoying pain,0.0001642456353
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,Annoying pain,0
+Sows (Crate free),Slaughter - Electric/bolt stunning,Annoying pain,0
+Sows (Crate free),Skin wound (Moderate),Hurtful pain,20.80393417
+Sows (Crate free),Skin wound (Severe),Hurtful pain,14.36963916
+Sows (Crate free),Suckling deprivation,Hurtful pain,2.052469136
+Sows (Crate free),Improper conditions for maternal behavior/interaction,Hurtful pain,2.1
+Sows (Crate free),Social deprivation,Hurtful pain,0.7
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,Hurtful pain,1.037085
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,Hurtful pain,6.825
+Sows (Crate free),Scouring (Moderate),Hurtful pain,0.4268974359
+Sows (Crate free),Scouring (Severe),Hurtful pain,0
+Sows (Crate free),Mutilations - Fear,Hurtful pain,0.0003175077671
+Sows (Crate free),Mutilations - Castration (Procedure),Hurtful pain,0
+Sows (Crate free),Mutilations - Castration (Acute pain),Hurtful pain,0
+Sows (Crate free),Mutilations - Castration (Longer term pain),Hurtful pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),Hurtful pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),Hurtful pain,0.009895833333
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),Hurtful pain,0
+Sows (Crate free),Mutilations - Tail docking (Procedure),Hurtful pain,0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),Hurtful pain,0.059375
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),Hurtful pain,0
+Sows (Crate free),Tail biting - Biting (Moderate),Hurtful pain,0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,Hurtful pain,0.27405
+Sows (Crate free),Tail biting - Biting (Severe),Hurtful pain,0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,Hurtful pain,0
+Sows (Crate free),Lameness (Moderate),Hurtful pain,0.614389111
+Sows (Crate free),Lameness (Severe),Hurtful pain,0.09624579125
+Sows (Crate free),Lameness (Extreme),Hurtful pain,0.2174457831
+Sows (Crate free),Respiratory problems,Hurtful pain,7.178333333
+Sows (Crate free),Bursitis (Moderate),Hurtful pain,0
+Sows (Crate free),Bursitis (Severe),Hurtful pain,2.197666667
+Sows (Crate free),Crowding,Hurtful pain,138.490625
+Sows (Crate free),Early mortality,Hurtful pain,0
+Sows (Crate free),Foraging/rooting deprivation,Hurtful pain,31.54666667
+Sows (Crate free),Sunlight deprivation,Hurtful pain,0
+Sows (Crate free),Gastric ulcer (Moderate),Hurtful pain,0
+Sows (Crate free),Gastric ulcer (Severe),Hurtful pain,1.589466667
+Sows (Crate free),Heat stress,Hurtful pain,0.2982875
+Sows (Crate free),Chronic hunger,Hurtful pain,0.5277333333
+Sows (Crate free),Rectal prolapse,Hurtful pain,0
+Sows (Crate free),Movement restriction (Sow stalls),Hurtful pain,0
+Sows (Crate free),Movement restriction (Farrowing crates),Hurtful pain,0
+Sows (Crate free),Nesting deprivation,Hurtful pain,8.688888889
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),Hurtful pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),Hurtful pain,28.74666667
+Sows (Crate free),Chronic hunger (Sow),Hurtful pain,0
+Sows (Crate free),Pressure sores,Hurtful pain,0
+Sows (Crate free),Bursitis (Sow - Moderate),Hurtful pain,0
+Sows (Crate free),Bursitis (Sow - Severe),Hurtful pain,50.41875
+Sows (Crate free),Constipation,Hurtful pain,0
+Sows (Crate free),Diarrhea,Hurtful pain,5.7605625
+Sows (Crate free),Lameness (Sow - Moderate),Hurtful pain,20.5190415
+Sows (Crate free),Lameness (Sow - Severe),Hurtful pain,12.06823424
+Sows (Crate free),Lameness (Sow - Extreme),Hurtful pain,0.8284457831
+Sows (Crate free),Mastitis,Hurtful pain,0.4273698761
+Sows (Crate free),Maternal bond break,Hurtful pain,8.209876543
+Sows (Crate free),Social deprivation (Sow - time in cages),Hurtful pain,0
+Sows (Crate free),Respiratory problems (Sow),Hurtful pain,7.103333333
+Sows (Crate free),Urinary tract infection,Hurtful pain,0
+Sows (Crate free),Transport - Heat stress,Hurtful pain,0.2132915679
+Sows (Crate free),Transport - Death,Hurtful pain,3.333333333e-05
+Sows (Crate free),Slaughter - Fear - CO2 stunning,Hurtful pain,0
+Sows (Crate free),Slaughter - CO2 stunning,Hurtful pain,0.0002995298253
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,Hurtful pain,4.557291667e-05
+Sows (Crate free),Slaughter - Electric/bolt stunning,Hurtful pain,0
+Sows (Crate free),Skin wound (Moderate),Disabling pain,0.01909750327
+Sows (Crate free),Skin wound (Severe),Disabling pain,0.005423361314
+Sows (Crate free),Suckling deprivation,Disabling pain,0
+Sows (Crate free),Improper conditions for maternal behavior/interaction,Disabling pain,0
+Sows (Crate free),Social deprivation,Disabling pain,0
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,Disabling pain,0.65435125
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,Disabling pain,1.38125
+Sows (Crate free),Scouring (Moderate),Disabling pain,0
+Sows (Crate free),Scouring (Severe),Disabling pain,0
+Sows (Crate free),Mutilations - Fear,Disabling pain,0.0009267051958
+Sows (Crate free),Mutilations - Castration (Procedure),Disabling pain,0
+Sows (Crate free),Mutilations - Castration (Acute pain),Disabling pain,0
+Sows (Crate free),Mutilations - Castration (Longer term pain),Disabling pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),Disabling pain,0.0004673032407
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),Disabling pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),Disabling pain,0
+Sows (Crate free),Mutilations - Tail docking (Procedure),Disabling pain,0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),Disabling pain,0.003298611111
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),Disabling pain,0
+Sows (Crate free),Tail biting - Biting (Moderate),Disabling pain,0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,Disabling pain,0
+Sows (Crate free),Tail biting - Biting (Severe),Disabling pain,0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,Disabling pain,0
+Sows (Crate free),Lameness (Moderate),Disabling pain,0
+Sows (Crate free),Lameness (Severe),Disabling pain,0.04321321549
+Sows (Crate free),Lameness (Extreme),Disabling pain,0.4996626506
+Sows (Crate free),Respiratory problems,Disabling pain,0
+Sows (Crate free),Bursitis (Moderate),Disabling pain,0
+Sows (Crate free),Bursitis (Severe),Disabling pain,0
+Sows (Crate free),Crowding,Disabling pain,0.00266328125
+Sows (Crate free),Early mortality,Disabling pain,0.0008203125
+Sows (Crate free),Foraging/rooting deprivation,Disabling pain,0
+Sows (Crate free),Sunlight deprivation,Disabling pain,0
+Sows (Crate free),Gastric ulcer (Moderate),Disabling pain,0
+Sows (Crate free),Gastric ulcer (Severe),Disabling pain,0
+Sows (Crate free),Heat stress,Disabling pain,0.06391875
+Sows (Crate free),Chronic hunger,Disabling pain,0.06596666667
+Sows (Crate free),Rectal prolapse,Disabling pain,0
+Sows (Crate free),Movement restriction (Sow stalls),Disabling pain,0
+Sows (Crate free),Movement restriction (Farrowing crates),Disabling pain,0
+Sows (Crate free),Nesting deprivation,Disabling pain,13.97777778
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),Disabling pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),Disabling pain,0
+Sows (Crate free),Chronic hunger (Sow),Disabling pain,0
+Sows (Crate free),Pressure sores,Disabling pain,0
+Sows (Crate free),Bursitis (Sow - Moderate),Disabling pain,0
+Sows (Crate free),Bursitis (Sow - Severe),Disabling pain,0
+Sows (Crate free),Constipation,Disabling pain,0
+Sows (Crate free),Diarrhea,Disabling pain,0
+Sows (Crate free),Lameness (Sow - Moderate),Disabling pain,0
+Sows (Crate free),Lameness (Sow - Severe),Disabling pain,5.418493629
+Sows (Crate free),Lameness (Sow - Extreme),Disabling pain,1.903662651
+Sows (Crate free),Mastitis,Disabling pain,0.1554660003
+Sows (Crate free),Maternal bond break,Disabling pain,0
+Sows (Crate free),Social deprivation (Sow - time in cages),Disabling pain,0
+Sows (Crate free),Respiratory problems (Sow),Disabling pain,0
+Sows (Crate free),Urinary tract infection,Disabling pain,0
+Sows (Crate free),Transport - Heat stress,Disabling pain,0.04475110058
+Sows (Crate free),Transport - Death,Disabling pain,0.0001166666667
+Sows (Crate free),Slaughter - Fear - CO2 stunning,Disabling pain,0.0002633101852
+Sows (Crate free),Slaughter - CO2 stunning,Disabling pain,6.284490976e-05
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,Disabling pain,1.519097222e-05
+Sows (Crate free),Slaughter - Electric/bolt stunning,Disabling pain,0
+Sows (Crate free),Skin wound (Moderate),Excruciating pain,0
+Sows (Crate free),Skin wound (Severe),Excruciating pain,0
+Sows (Crate free),Suckling deprivation,Excruciating pain,0
+Sows (Crate free),Improper conditions for maternal behavior/interaction,Excruciating pain,0
+Sows (Crate free),Social deprivation,Excruciating pain,0
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,Excruciating pain,0.049385
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,Excruciating pain,0
+Sows (Crate free),Scouring (Moderate),Excruciating pain,0
+Sows (Crate free),Scouring (Severe),Excruciating pain,0
+Sows (Crate free),Mutilations - Fear,Excruciating pain,0
+Sows (Crate free),Mutilations - Castration (Procedure),Excruciating pain,0
+Sows (Crate free),Mutilations - Castration (Acute pain),Excruciating pain,0
+Sows (Crate free),Mutilations - Castration (Longer term pain),Excruciating pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),Excruciating pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),Excruciating pain,0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),Excruciating pain,0
+Sows (Crate free),Mutilations - Tail docking (Procedure),Excruciating pain,5.497685185e-05
+Sows (Crate free),Mutilations - Tail docking (Acute pain),Excruciating pain,0
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),Excruciating pain,0
+Sows (Crate free),Tail biting - Biting (Moderate),Excruciating pain,0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,Excruciating pain,0
+Sows (Crate free),Tail biting - Biting (Severe),Excruciating pain,0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,Excruciating pain,0
+Sows (Crate free),Lameness (Moderate),Excruciating pain,0
+Sows (Crate free),Lameness (Severe),Excruciating pain,0
+Sows (Crate free),Lameness (Extreme),Excruciating pain,0
+Sows (Crate free),Respiratory problems,Excruciating pain,0
+Sows (Crate free),Bursitis (Moderate),Excruciating pain,0
+Sows (Crate free),Bursitis (Severe),Excruciating pain,0
+Sows (Crate free),Crowding,Excruciating pain,0.00266328125
+Sows (Crate free),Early mortality,Excruciating pain,9.114583333e-05
+Sows (Crate free),Foraging/rooting deprivation,Excruciating pain,0
+Sows (Crate free),Sunlight deprivation,Excruciating pain,0
+Sows (Crate free),Gastric ulcer (Moderate),Excruciating pain,0
+Sows (Crate free),Gastric ulcer (Severe),Excruciating pain,0
+Sows (Crate free),Heat stress,Excruciating pain,0
+Sows (Crate free),Chronic hunger,Excruciating pain,0
+Sows (Crate free),Rectal prolapse,Excruciating pain,0
+Sows (Crate free),Movement restriction (Sow stalls),Excruciating pain,0
+Sows (Crate free),Movement restriction (Farrowing crates),Excruciating pain,0
+Sows (Crate free),Nesting deprivation,Excruciating pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),Excruciating pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),Excruciating pain,0
+Sows (Crate free),Chronic hunger (Sow),Excruciating pain,0
+Sows (Crate free),Pressure sores,Excruciating pain,0
+Sows (Crate free),Bursitis (Sow - Moderate),Excruciating pain,0
+Sows (Crate free),Bursitis (Sow - Severe),Excruciating pain,0
+Sows (Crate free),Constipation,Excruciating pain,0
+Sows (Crate free),Diarrhea,Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Moderate),Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Severe),Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Extreme),Excruciating pain,0
+Sows (Crate free),Mastitis,Excruciating pain,0
+Sows (Crate free),Maternal bond break,Excruciating pain,0
+Sows (Crate free),Social deprivation (Sow - time in cages),Excruciating pain,0
+Sows (Crate free),Respiratory problems (Sow),Excruciating pain,0
+Sows (Crate free),Urinary tract infection,Excruciating pain,0
+Sows (Crate free),Transport - Heat stress,Excruciating pain,0
+Sows (Crate free),Transport - Death,Excruciating pain,0
+Sows (Crate free),Slaughter - Fear - CO2 stunning,Excruciating pain,0.0002633101852
+Sows (Crate free),Slaughter - CO2 stunning,Excruciating pain,0
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,Excruciating pain,0
+Sows (Crate free),Slaughter - Electric/bolt stunning,Excruciating pain,6.076388889e-05

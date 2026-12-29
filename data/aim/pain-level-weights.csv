@@ -1,0 +1,6 @@
+option,annoying,hurtful,disabling,excruciating,what it is
+Average of seven studies (our default),1,3.144175561,9.892484142,31.12441023,"Geometric mean of 7 published studies that asked people to trade time against pain (time trade-off); equal weight for each study. The excruciating value is extrapolated"
+EQ-5D mapping (Netherlands),1,3.86,17.71,75.84,"Ratio of health-survey disutilities 0.07 / 0.27 / 1.24 / 5.309 (EQ-5D-5L, Versteegh et al. 2016); the excruciating value is extrapolated by AIM"
+Seven studies plus community survey,1,6.054725326,38.34957956,396.186833,"Weighted geometric mean in the AIM sheet: the 7 studies plus a survey of 70 animal advocates counted twice"
+Community survey only,1,60,4399,2915387,"Survey of 70 animal advocates and effective-altruism researchers (matching task)"
+Equal weights,1,1,1,1,"Our option: every level counts the same per day"

@@ -1,0 +1,12 @@
+name,value,what_it_is
+days_lived,114.87557592784421,Average number of days a shrimp lives
+days_lived_short_lives,51.18805261466242,"The same, for the draws below half of the longest life"
+days_lived_long_lives,147.7047733026596,"The same, for the draws above half of the longest life"
+share_vannamei_and_others,0.9184185223121442,Share of shrimp that are P. vannamei or another penaeid than P. monodon
+share_monodon,0.0815814776878558,Share of shrimp that are P. monodon
+female_breeders,3.278743331262742e-06,Share of shrimp that are female breeders
+share_moved_without_water,0.015002295120331884,Shrimp sold live (1.5%) plus breeders moved (35% of them)
+reach_slaughter,0.665390471233162,Share of shrimp that live until slaughter
+not_stunned,0.9970093175191562,Share of shrimp not killed with an electric stunner given by the Shrimp Welfare Project
+not_sold_live,0.985,Share of shrimp not sold live
+half,0.5,Each of the two parts counts for half

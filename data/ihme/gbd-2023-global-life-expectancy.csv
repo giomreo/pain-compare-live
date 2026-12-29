@@ -1,0 +1,3 @@
+measure,location,year,sex,age,years,years_lower_95,years_upper_95
+Life expectancy,Global,2023,both,at birth,73.8368144420137,73.61710671780293,74.05529975235447
+Healthy life expectancy (HALE),Global,2023,both,at birth,63.13800998760231,60.15423870693328,65.60547593030871

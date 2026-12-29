@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAIN.compare</title>
+  <meta name="description" content="PAIN.compare: how much pain farmed animals may go through, in Suffering-Adjusted Days (SADs), compared with human disease (DALYs). Work in progress.">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PAIN.compare">
+  <meta property="og:description" content="How much do farmed animals suffer, next to all human disease? An open tool: every file, step and choice is shown.">
+  <meta property="og:url" content="https://giomreo.github.io/pain-compare-live/">
+  <meta property="og:image" content="https://giomreo.github.io/pain-compare-live/img/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/data-layout.css">
+  <link rel="stylesheet" href="css/guide.css">
+</head>
+<body>
+  <!-- TOP BAR: the name and the four tabs. The tabs are wired up in js/app.js. -->
+  <header id="topbar">
+    <a class="brand" href="#story">PAIN<i>.compare</i></a>
+    <nav id="tabs" aria-label="Main pages"></nav>
+    <button id="resetbtn" class="logbtn resetbtn" type="button" hidden title="Put every assumption back to our defaults">Reset</button>
+    <button id="logbtn" class="logbtn" type="button" aria-pressed="false" title="Who made this tool, the rules it follows and its history">Credits</button>
+    <div id="themeswitch" class="themeswitch" role="group" aria-label="Light or dark mode"></div>
+  </header>
+
+  <!-- ONE PANEL PER TAB. Only the chosen tab is shown. -->
+  <!-- TITLE BAND: the page title, its one-line summary and the pages of the tab (filled by js/ui.js). -->
+  <div id="band" hidden><div class="bandin"><h1 id="bandtitle"></h1><div id="bandlead"></div><div id="bandsubs"></div><div id="bandhero"></div></div></div>
+
+  <main>
+    <section id="panel-story" class="panel" role="tabpanel" hidden>
+      <div id="story-open"></div>
+    </section>
+
+    <section id="panel-explainers" class="panel" role="tabpanel" hidden>
+      <nav id="subtabs" class="subtabs" role="tablist" aria-label="How it works"></nav>
+      <article id="explainer-body"></article>
+    </section>
+
+    <section id="panel-log" class="panel" role="tabpanel" hidden>
+      <div id="log-body"></div>
+    </section>
+
+    <section id="panel-results" class="panel" role="tabpanel" hidden>
+      <nav id="res-subtabs" class="subtabs" role="tablist" aria-label="Results"></nav>
+      <div id="res-big" hidden></div>
+      <div id="res-life" hidden></div>
+    </section>
+
+    <section id="panel-dashboard" class="panel" role="tabpanel" hidden>
+      <div id="dash-body" class="dx"></div>
+    </section>
+
+    <section id="panel-agree" class="panel" role="tabpanel" hidden>
+      <div id="agree-body"></div>
+    </section>
+
+    <section id="panel-botec" class="panel" role="tabpanel" hidden>
+      <div id="botec-body"></div>
+    </section>
+
+    <section id="panel-data" class="panel" role="tabpanel" hidden>
+      <div id="data-side">
+        <nav id="data-subtabs" class="subtabs" role="tablist" aria-label="Data: animals and shared inputs"></nav>
+      </div>
+      <div id="data-start" hidden></div>
+      <div id="raw-body"></div>
+      <div id="shared-body"></div>
+      <div id="empty-body"></div>
+    </section>
+  </main>
+
+  <script src="js/stars.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/early-estimates.js"></script>
+  <script src="js/raw-aim.js"></script>
+  <script src="js/rabbit-time.js"></script>
+  <script src="js/rabbit-total.js"></script>
+  <script src="js/step-box.js"></script>
+  <script src="js/table-window.js"></script>
+  <script src="js/species-timeline.js"></script>
+  <script src="js/file-views.js"></script>
+  <script src="js/species-notes.js"></script>
+  <script src="js/welfare-notes.js"></script>
+  <script src="js/count-notes.js"></script>
+  <script src="js/system-notes.js"></script>
+  <script src="js/solid-notes.js"></script>
+  <script src="js/hen-systems.js"></script>
+  <script src="js/country-dalys.js"></script>
+  <script src="js/raw-shrimp.js"></script>
+  <script src="js/plan.js"></script>
+  <script src="js/raw-pipeline.js"></script>
+  <script src="js/raw-chickens.js"></script>
+  <script src="js/raw-weights.js"></script>
+<script src="js/raw-picks.js"></script>
+<script src="js/calc-core.js"></script>
+<script src="js/shrimp-calc.js"></script>
+<script src="js/raw-calc.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/explainer-charts.js"></script>
+  <script src="js/log.js"></script>
+<script src="js/choices.js"></script>
+<script src="js/presets.js"></script>
+<script src="js/results.js"></script>
+<script src="js/agree.js"></script>
+<script src="js/guide-sim.js"></script>
+<script src="js/guide.js"></script>
+<script src="js/world-shapes.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/our-story-content.js"></script>
+<script src="js/intro-sky.js"></script>
+<script src="js/swing.js"></script>
+<script src="js/terms.js"></script>
+<script src="js/access.js"></script>
+<script src="js/notice.js"></script>
+<script src="js/using.js"></script>
+<script src="js/follow.js"></script>
+<script src="js/checks.js"></script>
+<script src="js/story-ours.js"></script>
+  <script src="js/botec.js"></script>
+  <script src="js/app.js"></script>
+<script src="js/pain-colors.js"></script>
+<script src="js/tag-chips.js"></script>
+<script src="js/toc.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/links.js"></script>
+<script src="js/flow.js"></script>
+<script src="js/short.js"></script>
+<script src="js/model.js"></script>
+<script src="js/versions.js"></script>
+<script src="js/data-layout.js"></script>
+</body>
+</html>

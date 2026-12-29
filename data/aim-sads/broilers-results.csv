@@ -1,0 +1,873 @@
+scenario_name,issue,metric,value
+Fast growing breed (HIC),Lameness (Gait score 1),Annoying pain,1.356
+Fast growing breed (HIC),Lameness (Gait score 2),Annoying pain,4.6699875
+Fast growing breed (HIC),Lameness (Gait score 3),Annoying pain,0.7995229167
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Annoying pain,0.079875
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Annoying pain,0.02189166667
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Annoying pain,0.1492479167
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Annoying pain,0.01575
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Annoying pain,0.0005104166667
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Annoying pain,0.002479166667
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Annoying pain,0.01433333333
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Annoying pain,0.0014
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Annoying pain,0.03363333333
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Annoying pain,0.01254166667
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Annoying pain,0.001225
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Annoying pain,0.008370833333
+Fast growing breed (HIC),Ascites (non-fatal),Annoying pain,0.1742708333
+Fast growing breed (HIC),Ascites (fatal),Annoying pain,0.04008229167
+Fast growing breed (HIC),Sudden death syndrome,Annoying pain,0
+Fast growing breed (HIC),Early mortality,Annoying pain,0
+Fast growing breed (HIC),Heat stress (Week 3),Annoying pain,0.02625
+Fast growing breed (HIC),Heat stress (Week 4),Annoying pain,0.0525
+Fast growing breed (HIC),Heat stress (Week 5),Annoying pain,0.0678125
+Fast growing breed (HIC),Heat stress (Week 6),Annoying pain,0.1458333333
+Fast growing breed (HIC),Heat stress (Week 7),Annoying pain,0
+Fast growing breed (HIC),Heat stress (Week 8),Annoying pain,0
+Fast growing breed (HIC),Breeder hunger,Annoying pain,0.1527166667
+Fast growing breed (HIC),Breeder acute peritonitis,Annoying pain,0.001238333333
+Fast growing breed (HIC),Breeder chronic peritonitis,Annoying pain,0.16328125
+Fast growing breed (HIC),Foraging and exploration deprivation,Annoying pain,3.068333333
+Fast growing breed (HIC),Perching deprivation,Annoying pain,1.3125
+Fast growing breed (HIC),Dustbathing deprivation,Annoying pain,2.041666667
+Fast growing breed (HIC),Sunlight deprivation,Annoying pain,11.025
+Fast growing breed (HIC),Crowding,Annoying pain,21.26210625
+Fast growing breed (HIC),Chronic hunger,Annoying pain,0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Annoying pain,0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Annoying pain,0.2934329495
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009395833333
+Fast growing breed (HIC),Depopulation and transport - Fear,Annoying pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Annoying pain,0.000215859375
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.064232422e-06
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.209140625e-06
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Annoying pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Annoying pain,0.000345234375
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0001476851852
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,8.320298032e-07
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,8.810763889e-07
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Fast growing breed (HIC),Lameness (Gait score 1),Hurtful pain,0
+Fast growing breed (HIC),Lameness (Gait score 2),Hurtful pain,4.325775
+Fast growing breed (HIC),Lameness (Gait score 3),Hurtful pain,2.329760417
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Hurtful pain,0.2958333333
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Hurtful pain,0.2408083333
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Hurtful pain,0.1998354167
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Hurtful pain,0.02788333333
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Hurtful pain,0.005614583333
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Hurtful pain,0.008779166667
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Hurtful pain,0.0376
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Hurtful pain,0.04553333333
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Hurtful pain,0.04503333333
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Hurtful pain,0.02797083333
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Hurtful pain,0.020125
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Hurtful pain,0.01834583333
+Fast growing breed (HIC),Ascites (non-fatal),Hurtful pain,0.5847916667
+Fast growing breed (HIC),Ascites (fatal),Hurtful pain,0.14216875
+Fast growing breed (HIC),Sudden death syndrome,Hurtful pain,0
+Fast growing breed (HIC),Early mortality,Hurtful pain,0
+Fast growing breed (HIC),Heat stress (Week 3),Hurtful pain,0.1225
+Fast growing breed (HIC),Heat stress (Week 4),Hurtful pain,0.18375
+Fast growing breed (HIC),Heat stress (Week 5),Hurtful pain,0.3164583333
+Fast growing breed (HIC),Heat stress (Week 6),Hurtful pain,0.5104166667
+Fast growing breed (HIC),Heat stress (Week 7),Hurtful pain,0
+Fast growing breed (HIC),Heat stress (Week 8),Hurtful pain,0
+Fast growing breed (HIC),Breeder hunger,Hurtful pain,1.216425
+Fast growing breed (HIC),Breeder acute peritonitis,Hurtful pain,0.006640833333
+Fast growing breed (HIC),Breeder chronic peritonitis,Hurtful pain,0.0875
+Fast growing breed (HIC),Foraging and exploration deprivation,Hurtful pain,1.227916667
+Fast growing breed (HIC),Perching deprivation,Hurtful pain,1.3125
+Fast growing breed (HIC),Dustbathing deprivation,Hurtful pain,0.875
+Fast growing breed (HIC),Sunlight deprivation,Hurtful pain,0
+Fast growing breed (HIC),Crowding,Hurtful pain,10.2375
+Fast growing breed (HIC),Chronic hunger,Hurtful pain,0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Hurtful pain,0.1148102179
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Hurtful pain,0.5351248448
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.001879166667
+Fast growing breed (HIC),Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Hurtful pain,0.00039365625
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.128464844e-06
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.41828125e-06
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.000345234375
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.593457031e-05
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,1.81125e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,9.032795139e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,2.769097222e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,1.163020833e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,3.69212963e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,1.258680556e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,1.664059606e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,1.762152778e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,4.615162037e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,1.078269676e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,2.525752315e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,1.468460648e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,2.055600164e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,2.202690972e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Fast growing breed (HIC),Lameness (Gait score 1),Disabling pain,0
+Fast growing breed (HIC),Lameness (Gait score 2),Disabling pain,0
+Fast growing breed (HIC),Lameness (Gait score 3),Disabling pain,0.2969229167
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Disabling pain,0.275125
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Disabling pain,0.1751333333
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Disabling pain,0.0204125
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Disabling pain,0.008575
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Disabling pain,0.004083333333
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Disabling pain,0.001575
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Disabling pain,0.0864
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Disabling pain,0.0564
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Disabling pain,0.0046
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Disabling pain,0.0312375
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Disabling pain,0.019775
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Disabling pain,0.004025
+Fast growing breed (HIC),Ascites (non-fatal),Disabling pain,0.1742708333
+Fast growing breed (HIC),Ascites (fatal),Disabling pain,0.06278041667
+Fast growing breed (HIC),Sudden death syndrome,Disabling pain,1.2421875e-05
+Fast growing breed (HIC),Early mortality,Disabling pain,0.0006125
+Fast growing breed (HIC),Heat stress (Week 3),Disabling pain,0.02625
+Fast growing breed (HIC),Heat stress (Week 4),Disabling pain,0.02625
+Fast growing breed (HIC),Heat stress (Week 5),Disabling pain,0.0678125
+Fast growing breed (HIC),Heat stress (Week 6),Disabling pain,0.07291666667
+Fast growing breed (HIC),Heat stress (Week 7),Disabling pain,0
+Fast growing breed (HIC),Heat stress (Week 8),Disabling pain,0
+Fast growing breed (HIC),Breeder hunger,Disabling pain,0.5716666667
+Fast growing breed (HIC),Breeder acute peritonitis,Disabling pain,0.002191666667
+Fast growing breed (HIC),Breeder chronic peritonitis,Disabling pain,0.007
+Fast growing breed (HIC),Foraging and exploration deprivation,Disabling pain,0
+Fast growing breed (HIC),Perching deprivation,Disabling pain,0
+Fast growing breed (HIC),Dustbathing deprivation,Disabling pain,0
+Fast growing breed (HIC),Sunlight deprivation,Disabling pain,0
+Fast growing breed (HIC),Crowding,Disabling pain,0.000196875
+Fast growing breed (HIC),Chronic hunger,Disabling pain,0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Disabling pain,0.3350948747
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Disabling pain,0.112275539
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.006577083333
+Fast growing breed (HIC),Depopulation and transport - Fear,Disabling pain,0.7029166667
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Disabling pain,8.259375e-05
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Disabling pain,7.449626953e-06
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Disabling pain,8.463984375e-06
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Disabling pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Disabling pain,5.028515625e-06
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Disabling pain,5.311523438e-06
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,6.0375e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,3.871197917e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,2.769097222e-05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,2.713715278e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,6.138165509e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,2.051649306e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,1.757180213e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,8.810763889e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,5.824208623e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,6.167534722e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0001384548611
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,3.234809028e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,7.577256944e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,4.405381944e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,6.166800492e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,6.608072917e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,1.97067419e-06
+Fast growing breed (HIC),Lameness (Gait score 1),Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 2),Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 3),Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Excruciating pain,0
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Excruciating pain,0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Excruciating pain,0
+Fast growing breed (HIC),Ascites (non-fatal),Excruciating pain,0
+Fast growing breed (HIC),Ascites (fatal),Excruciating pain,0.0003106597222
+Fast growing breed (HIC),Sudden death syndrome,Excruciating pain,1.380208333e-06
+Fast growing breed (HIC),Early mortality,Excruciating pain,6.805555556e-05
+Fast growing breed (HIC),Heat stress (Week 3),Excruciating pain,0
+Fast growing breed (HIC),Heat stress (Week 4),Excruciating pain,0
+Fast growing breed (HIC),Heat stress (Week 5),Excruciating pain,0
+Fast growing breed (HIC),Heat stress (Week 6),Excruciating pain,0
+Fast growing breed (HIC),Heat stress (Week 7),Excruciating pain,0
+Fast growing breed (HIC),Heat stress (Week 8),Excruciating pain,0
+Fast growing breed (HIC),Breeder hunger,Excruciating pain,0
+Fast growing breed (HIC),Breeder acute peritonitis,Excruciating pain,3.75e-05
+Fast growing breed (HIC),Breeder chronic peritonitis,Excruciating pain,0
+Fast growing breed (HIC),Foraging and exploration deprivation,Excruciating pain,0
+Fast growing breed (HIC),Perching deprivation,Excruciating pain,0
+Fast growing breed (HIC),Dustbathing deprivation,Excruciating pain,0
+Fast growing breed (HIC),Sunlight deprivation,Excruciating pain,0
+Fast growing breed (HIC),Crowding,Excruciating pain,0.000196875
+Fast growing breed (HIC),Chronic hunger,Excruciating pain,0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Excruciating pain,0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Excruciating pain,0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Fast growing breed (HIC),Depopulation and transport - Fear,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Excruciating pain,1.005703125e-05
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Excruciating pain,5.028515625e-06
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,3.230613426e-07
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,3.035129458e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,8.810763889e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,3.94134838e-06
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,1.97067419e-06
+Slow growing breed (HIC),Lameness (Gait score 1),Annoying pain,2.917291667
+Slow growing breed (HIC),Lameness (Gait score 2),Annoying pain,3.071
+Slow growing breed (HIC),Lameness (Gait score 3),Annoying pain,1.2654375
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Annoying pain,0.0269625
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Annoying pain,0.00568125
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Annoying pain,0.0388875
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Annoying pain,0.01369095833
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Annoying pain,0.0005426875
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Annoying pain,0.001618541667
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Annoying pain,0.00224625
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Annoying pain,0.00014625
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Annoying pain,0.00378375
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Annoying pain,0.001185520833
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Annoying pain,7.71875e-05
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Annoying pain,0.0001682291667
+Slow growing breed (HIC),Ascites (non-fatal),Annoying pain,0.0039375
+Slow growing breed (HIC),Ascites (fatal),Annoying pain,0.003485416667
+Slow growing breed (HIC),Sudden death syndrome,Annoying pain,0
+Slow growing breed (HIC),Early mortality,Annoying pain,0
+Slow growing breed (HIC),Heat stress (Week 3),Annoying pain,0.01276041667
+Slow growing breed (HIC),Heat stress (Week 4),Annoying pain,0.01020833333
+Slow growing breed (HIC),Heat stress (Week 5),Annoying pain,0.02041666667
+Slow growing breed (HIC),Heat stress (Week 6),Annoying pain,0.0153125
+Slow growing breed (HIC),Heat stress (Week 7),Annoying pain,0.02625
+Slow growing breed (HIC),Heat stress (Week 8),Annoying pain,0.0175
+Slow growing breed (HIC),Breeder hunger,Annoying pain,0
+Slow growing breed (HIC),Breeder acute peritonitis,Annoying pain,0.001238333333
+Slow growing breed (HIC),Breeder chronic peritonitis,Annoying pain,0.16328125
+Slow growing breed (HIC),Foraging and exploration deprivation,Annoying pain,3.712916667
+Slow growing breed (HIC),Perching deprivation,Annoying pain,1.8099375
+Slow growing breed (HIC),Dustbathing deprivation,Annoying pain,1.071875
+Slow growing breed (HIC),Sunlight deprivation,Annoying pain,14.7
+Slow growing breed (HIC),Crowding,Annoying pain,20.93499692
+Slow growing breed (HIC),Chronic hunger,Annoying pain,0.05220833333
+Slow growing breed (HIC),Depopulation and transport - Fractures,Annoying pain,0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Annoying pain,0.2934329495
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009395833333
+Slow growing breed (HIC),Depopulation and transport - Fear,Annoying pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Annoying pain,0.000215859375
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.064232422e-06
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.209140625e-06
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Annoying pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Annoying pain,0.000345234375
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0001476851852
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,8.320298032e-07
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,8.810763889e-07
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Slow growing breed (HIC),Lameness (Gait score 1),Hurtful pain,0
+Slow growing breed (HIC),Lameness (Gait score 2),Hurtful pain,2.607583333
+Slow growing breed (HIC),Lameness (Gait score 3),Hurtful pain,3.121625
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Hurtful pain,0.0820875
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Hurtful pain,0.06249375
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Hurtful pain,0.0517125
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Hurtful pain,0.02443045833
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Hurtful pain,0.0059695625
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Hurtful pain,0.005731541667
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Hurtful pain,0.00479625
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Hurtful pain,0.00604875
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Hurtful pain,0.00506625
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Hurtful pain,0.002058333333
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Hurtful pain,0.0013003125
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Hurtful pain,0.0008451041667
+Slow growing breed (HIC),Ascites (non-fatal),Hurtful pain,0.0315
+Slow growing breed (HIC),Ascites (fatal),Hurtful pain,0.0123625
+Slow growing breed (HIC),Sudden death syndrome,Hurtful pain,0
+Slow growing breed (HIC),Early mortality,Hurtful pain,0
+Slow growing breed (HIC),Heat stress (Week 3),Hurtful pain,0.03572916667
+Slow growing breed (HIC),Heat stress (Week 4),Hurtful pain,0.03572916667
+Slow growing breed (HIC),Heat stress (Week 5),Hurtful pain,0.07145833333
+Slow growing breed (HIC),Heat stress (Week 6),Hurtful pain,0.07145833333
+Slow growing breed (HIC),Heat stress (Week 7),Hurtful pain,0.1225
+Slow growing breed (HIC),Heat stress (Week 8),Hurtful pain,0.1225
+Slow growing breed (HIC),Breeder hunger,Hurtful pain,0
+Slow growing breed (HIC),Breeder acute peritonitis,Hurtful pain,0.006640833333
+Slow growing breed (HIC),Breeder chronic peritonitis,Hurtful pain,0.0875
+Slow growing breed (HIC),Foraging and exploration deprivation,Hurtful pain,1.484583333
+Slow growing breed (HIC),Perching deprivation,Hurtful pain,1.8099375
+Slow growing breed (HIC),Dustbathing deprivation,Hurtful pain,0.459375
+Slow growing breed (HIC),Sunlight deprivation,Hurtful pain,0
+Slow growing breed (HIC),Crowding,Hurtful pain,10.08
+Slow growing breed (HIC),Chronic hunger,Hurtful pain,0.4176666667
+Slow growing breed (HIC),Depopulation and transport - Fractures,Hurtful pain,0.1148102179
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Hurtful pain,0.5351248448
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.001879166667
+Slow growing breed (HIC),Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Hurtful pain,0.00039365625
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.128464844e-06
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.41828125e-06
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.000345234375
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.593457031e-05
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,1.81125e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,9.032795139e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,2.769097222e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,1.163020833e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,3.69212963e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,1.258680556e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,1.664059606e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,1.762152778e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,4.615162037e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,1.078269676e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,2.525752315e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,1.468460648e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,2.055600164e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,2.202690972e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Slow growing breed (HIC),Lameness (Gait score 1),Disabling pain,0
+Slow growing breed (HIC),Lameness (Gait score 2),Disabling pain,0
+Slow growing breed (HIC),Lameness (Gait score 3),Disabling pain,0.371875
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Disabling pain,0.0717375
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Disabling pain,0.04545
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Disabling pain,0.005175
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Disabling pain,0.008321208333
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Disabling pain,0.0043415
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Disabling pain,0.00102825
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Disabling pain,0.01197375
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Disabling pain,0.00783
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Disabling pain,0.0005175
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Disabling pain,0.002062291667
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Disabling pain,0.001294375
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Disabling pain,0.000273125
+Slow growing breed (HIC),Ascites (non-fatal),Disabling pain,0.0039375
+Slow growing breed (HIC),Ascites (fatal),Disabling pain,0.005459166667
+Slow growing breed (HIC),Sudden death syndrome,Disabling pain,1.104166667e-06
+Slow growing breed (HIC),Early mortality,Disabling pain,0.0001640625
+Slow growing breed (HIC),Heat stress (Week 3),Disabling pain,0.002552083333
+Slow growing breed (HIC),Heat stress (Week 4),Disabling pain,0.005104166667
+Slow growing breed (HIC),Heat stress (Week 5),Disabling pain,0.01020833333
+Slow growing breed (HIC),Heat stress (Week 6),Disabling pain,0.0153125
+Slow growing breed (HIC),Heat stress (Week 7),Disabling pain,0.02625
+Slow growing breed (HIC),Heat stress (Week 8),Disabling pain,0.035
+Slow growing breed (HIC),Breeder hunger,Disabling pain,0
+Slow growing breed (HIC),Breeder acute peritonitis,Disabling pain,0.002191666667
+Slow growing breed (HIC),Breeder chronic peritonitis,Disabling pain,0.007
+Slow growing breed (HIC),Foraging and exploration deprivation,Disabling pain,0
+Slow growing breed (HIC),Perching deprivation,Disabling pain,0
+Slow growing breed (HIC),Dustbathing deprivation,Disabling pain,0
+Slow growing breed (HIC),Sunlight deprivation,Disabling pain,0
+Slow growing breed (HIC),Crowding,Disabling pain,0.0001938461538
+Slow growing breed (HIC),Chronic hunger,Disabling pain,0.05220833333
+Slow growing breed (HIC),Depopulation and transport - Fractures,Disabling pain,0.3350948747
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Disabling pain,0.112275539
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.006577083333
+Slow growing breed (HIC),Depopulation and transport - Fear,Disabling pain,0.7029166667
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Disabling pain,8.259375e-05
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Disabling pain,7.449626953e-06
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Disabling pain,8.463984375e-06
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Disabling pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Disabling pain,5.028515625e-06
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Disabling pain,5.311523438e-06
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,6.0375e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,3.871197917e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,2.769097222e-05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,2.713715278e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,6.138165509e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,2.051649306e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,1.757180213e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,8.810763889e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,5.824208623e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,6.167534722e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0001384548611
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,3.234809028e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,7.577256944e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,4.405381944e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,6.166800492e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,6.608072917e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,1.97067419e-06
+Slow growing breed (HIC),Lameness (Gait score 1),Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 2),Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 3),Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Excruciating pain,0
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Excruciating pain,0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Excruciating pain,0
+Slow growing breed (HIC),Ascites (non-fatal),Excruciating pain,0
+Slow growing breed (HIC),Ascites (fatal),Excruciating pain,2.701388889e-05
+Slow growing breed (HIC),Sudden death syndrome,Excruciating pain,1.226851852e-07
+Slow growing breed (HIC),Early mortality,Excruciating pain,1.822916667e-05
+Slow growing breed (HIC),Heat stress (Week 3),Excruciating pain,0
+Slow growing breed (HIC),Heat stress (Week 4),Excruciating pain,0
+Slow growing breed (HIC),Heat stress (Week 5),Excruciating pain,0
+Slow growing breed (HIC),Heat stress (Week 6),Excruciating pain,0
+Slow growing breed (HIC),Heat stress (Week 7),Excruciating pain,0
+Slow growing breed (HIC),Heat stress (Week 8),Excruciating pain,0
+Slow growing breed (HIC),Breeder hunger,Excruciating pain,0
+Slow growing breed (HIC),Breeder acute peritonitis,Excruciating pain,3.75e-05
+Slow growing breed (HIC),Breeder chronic peritonitis,Excruciating pain,0
+Slow growing breed (HIC),Foraging and exploration deprivation,Excruciating pain,0
+Slow growing breed (HIC),Perching deprivation,Excruciating pain,0
+Slow growing breed (HIC),Dustbathing deprivation,Excruciating pain,0
+Slow growing breed (HIC),Sunlight deprivation,Excruciating pain,0
+Slow growing breed (HIC),Crowding,Excruciating pain,0.0001938461538
+Slow growing breed (HIC),Chronic hunger,Excruciating pain,0
+Slow growing breed (HIC),Depopulation and transport - Fractures,Excruciating pain,0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Excruciating pain,0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Slow growing breed (HIC),Depopulation and transport - Fear,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Excruciating pain,1.005703125e-05
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Excruciating pain,5.028515625e-06
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,3.230613426e-07
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,3.035129458e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,8.810763889e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,3.94134838e-06
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,1.97067419e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Annoying pain,2.917291667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Annoying pain,3.071
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Annoying pain,1.2654375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Annoying pain,0.0269625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Annoying pain,0.00568125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Annoying pain,0.0388875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Annoying pain,0.01369095833
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Annoying pain,0.0005426875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Annoying pain,0.001618541667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Annoying pain,0.00224625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Annoying pain,0.00014625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Annoying pain,0.00378375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Annoying pain,0.001185520833
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Annoying pain,7.71875e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Annoying pain,0.0001682291667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Annoying pain,0.0039375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Annoying pain,0.003485416667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Annoying pain,0.01276041667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Annoying pain,0.01020833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Annoying pain,0.02041666667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Annoying pain,0.0153125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Annoying pain,0.02625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Annoying pain,0.0175
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Annoying pain,0.001238333333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Annoying pain,0.16328125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Annoying pain,3.712916667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Annoying pain,1.8099375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Annoying pain,1.071875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,Annoying pain,14.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,Annoying pain,17.8802289
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Annoying pain,0.05220833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Annoying pain,0.2934329495
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009395833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Annoying pain,0.0002664930556
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.313867188e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.492766204e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Annoying pain,0.0004262152778
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Hurtful pain,2.607583333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Hurtful pain,3.121625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Hurtful pain,0.0820875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Hurtful pain,0.06249375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Hurtful pain,0.0517125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Hurtful pain,0.02443045833
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Hurtful pain,0.0059695625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Hurtful pain,0.005731541667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Hurtful pain,0.00479625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Hurtful pain,0.00604875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Hurtful pain,0.00506625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Hurtful pain,0.002058333333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Hurtful pain,0.0013003125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Hurtful pain,0.0008451041667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Hurtful pain,0.0315
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Hurtful pain,0.0123625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Hurtful pain,0.03572916667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Hurtful pain,0.03572916667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Hurtful pain,0.07145833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Hurtful pain,0.07145833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Hurtful pain,0.1225
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Hurtful pain,0.1225
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Hurtful pain,0.006640833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Hurtful pain,0.0875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Hurtful pain,1.484583333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Hurtful pain,1.8099375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Hurtful pain,0.459375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,Hurtful pain,7.663023661
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Hurtful pain,0.4176666667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Hurtful pain,0.1148102179
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Hurtful pain,0.5351248448
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.001879166667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Hurtful pain,0.0004859953704
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.627734375e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.985532407e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.0004262152778
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.967230903e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,2.236111111e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Disabling pain,0.371875
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Disabling pain,0.0717375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Disabling pain,0.04545
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Disabling pain,0.005175
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Disabling pain,0.008321208333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Disabling pain,0.0043415
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Disabling pain,0.00102825
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Disabling pain,0.01197375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Disabling pain,0.00783
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Disabling pain,0.0005175
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Disabling pain,0.002062291667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Disabling pain,0.001294375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Disabling pain,0.000273125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Disabling pain,0.0039375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Disabling pain,0.005459166667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Disabling pain,1.104166667e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,Disabling pain,0.0001640625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Disabling pain,0.002552083333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Disabling pain,0.005104166667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Disabling pain,0.01020833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Disabling pain,0.0153125
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Disabling pain,0.02625
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Disabling pain,0.035
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Disabling pain,0.002191666667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Disabling pain,0.007
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,Disabling pain,7.982316314e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Disabling pain,0.05220833333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Disabling pain,0.3350948747
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Disabling pain,0.112275539
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.006577083333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Disabling pain,0.7029166667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Disabling pain,0.0001019675926
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Disabling pain,9.197070313e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Disabling pain,1.044936343e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Disabling pain,6.208043981e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Disabling pain,6.557436343e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,7.453703704e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Excruciating pain,2.701388889e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Excruciating pain,1.226851852e-07
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,Excruciating pain,1.822916667e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Excruciating pain,3.75e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,Excruciating pain,7.982316314e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Excruciating pain,1.241608796e-05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Excruciating pain,6.208043981e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0005092592593
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,2.869068287e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,3.038194444e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,0.0003114756944
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,9.548611111e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,4.010416667e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,0.0001273148148
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,4.340277778e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,5.738136574e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,6.076388889e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,0.0001591435185
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,3.718171296e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,8.709490741e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,5.063657407e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,7.088276427e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,7.595486111e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,0.0001334895833
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,9.548611111e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,9.357638889e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,2.116608796e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,7.074652778e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,6.059242112e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,3.038194444e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,2.008347801e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,2.126736111e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0004774305556
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,1.115451389e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,2.612847222e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,1.519097222e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,2.126482928e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,2.278645833e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,6.795428241e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,1.11400463e-06
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,1.046596365e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,3.038194444e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,1.359085648e-05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,6.795428241e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Annoying pain,0.0002664930556
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.313867188e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.492766204e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Annoying pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Annoying pain,0.0004262152778
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Hurtful pain,0.0004859953704
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.627734375e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.985532407e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Hurtful pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.0004262152778
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.967230903e-05
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,2.236111111e-05
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Disabling pain,0.0001019675926
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Disabling pain,9.197070313e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Disabling pain,1.044936343e-05
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Disabling pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Disabling pain,6.208043981e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Disabling pain,6.557436343e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,7.453703704e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Excruciating pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Excruciating pain,1.241608796e-05
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Excruciating pain,6.208043981e-06
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0

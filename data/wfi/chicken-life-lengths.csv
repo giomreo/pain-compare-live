@@ -1,0 +1,5 @@
+animal,days_low,days_high,what_it_is,exact_words,source
+Laying hens,420,560,"60 to 80 weeks: about 20 weeks before laying, then 40 to 60 weeks of laying","the assumed lifespan, considering a pre-laying phase of about 20 weeks, is approximately 60 to 80 weeks for all systems",https://welfarefootprint.org/laying-hens/
+Laying hens (laying only),280,420,"40 to 60 weeks of laying, 50 on average: the time WFI's pain covers","considering an average cycle of 70 weeks, and the onset of lay at 20 weeks",https://welfarefootprint.org/publications/laying-hens-ch09.pdf
+Meat chickens,42,42,"Conventional farm, 2.5 kg at slaughter","corresponding to a slaughter weight of 2.5 kg at 42 days",https://welfarefootprint.org/broilers/
+Meat chickens (reformed farm),56,56,"Slower-growing breed, 2.5 kg at slaughter","the same slaughter weight would be reached in approximately 56 days",https://welfarefootprint.org/broilers/

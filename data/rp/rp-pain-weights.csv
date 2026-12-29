@@ -1,0 +1,5 @@
+pain_level,low,high,distribution,unit
+Annoying,0.002,0.01,uniform,disabling-pain days
+Hurtful,0.02,0.2,uniform,disabling-pain days
+Disabling,1,1,fixed,disabling-pain days
+Excruciating,5,1000,uniform,disabling-pain days

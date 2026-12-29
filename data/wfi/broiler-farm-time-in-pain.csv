@@ -1,0 +1,233 @@
+Animal / Study,Scenario,Harm Nature,Category of Challenge,Challenge,Intensity,Time Unit,"Mean time in pain (spent by 'average' population member, takes harm prevalence into account)",Lower bound,Upper bound,"Mean time in pain (spent by 'affected' individual, does not consider population prevalence)",Lower bound,Upper bound
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 1,Excruciating,seconds,0.00,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 1,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 1,Hurtful,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 1,Annoying,hour,47.91,19.20,76.62,226.00,112.00,340.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 2,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 2,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 2,Hurtful,hour,79.57,27.23,131.91,168.40,72.80,264.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 2,Annoying,hour,85.9,39.56,132.24,181.80,102.23,261.37
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 3,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 3,Disabling,hour,10.1,3.07,17.13,39.70,15.40,64.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 3,Hurtful,hour,79.28,28.68,129.88,311.50,139.93,483.07
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 3,Annoying,hour,27.21,13.98,40.44,106.90,66.20,147.60
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Disabling,hour,11.3,5.91,16.69,186.00,75.46,296.54
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Hurtful,hour,17.68,11.45,23.91,200.00,114.86,285.14
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Annoying,hour,5.01,2.23,7.79,54.00,28.31,79.69
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Disabling,hour,11.3,5.91,16.69,118.40,44.80,192.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Hurtful,hour,17.68,11.45,23.91,162.80,61.60,264.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Annoying,hour,5.01,2.23,7.79,14.80,5.60,24.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Disabling,hour,11.3,5.91,16.69,13.80,10.57,17.03
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Hurtful,hour,17.68,11.45,23.91,135.10,67.25,202.95
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4,Annoying,hour,5.01,2.23,7.79,100.90,33.28,168.52
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.34,0.20,0.48,29.40,15.61,43.19
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,1.01,0.60,1.42,95.60,51.98,139.22
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.45,0.22,0.68,54.00,28.31,79.69
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.34,0.20,0.48,14.00,5.60,22.40
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,1.01,0.60,1.42,19.25,7.70,30.80
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.45,0.22,0.68,1.75,0.70,2.80
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.34,0.20,0.48,5.40,2.80,8.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,1.01,0.60,1.42,30.10,19.59,40.61
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.45,0.22,0.68,8.50,7.00,10.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Disabling,hour,1.55,1.01,2.09,259.20,151.21,367.19
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Hurtful,hour,1.35,0.96,1.74,112.80,79.08,146.52
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Annoying,hour,0.52,0.25,0.79,43.00,23.58,62.42
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Disabling,hour,1.55,1.01,2.09,169.20,97.23,241.17
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Hurtful,hour,1.35,0.96,1.74,136.60,81.57,191.63
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Annoying,hour,0.52,0.25,0.79,4.20,1.40,7.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Disabling,hour,1.55,1.01,2.09,13.80,10.57,17.03
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Hurtful,hour,1.35,0.96,1.74,135.10,67.25,202.95
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5,Annoying,hour,0.52,0.25,0.79,100.90,33.28,168.52
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Disabling,hour,1.32,0.78,1.86,107.10,55.78,158.42
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,1.59,1.10,2.08,95.90,63.87,127.93
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.53,0.29,0.77,43.00,23.58,62.42
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Disabling,hour,1.32,0.78,1.86,67.80,33.63,101.97
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,1.59,1.10,2.08,69.00,33.72,104.28
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.53,0.29,0.77,4.20,1.40,7.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Disabling,hour,1.32,0.78,1.86,13.80,10.57,17.03
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,1.59,1.10,2.08,62.90,42.25,83.55
+Broiler (farm),Conventional,Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.53,0.29,0.77,28.70,8.84,48.56
+Broiler (farm),Conventional,Physical,Ascites (non-fatal),Ascites (non-fatal),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Ascites (non-fatal),Ascites (non-fatal),Disabling,hour,4.18,1.72,6.64,83.65,42.38,124.92
+Broiler (farm),Conventional,Physical,Ascites (non-fatal),Ascites (non-fatal),Hurtful,hour,14.04,7.09,20.99,280.70,172.16,389.24
+Broiler (farm),Conventional,Physical,Ascites (non-fatal),Ascites (non-fatal),Annoying,hour,4.18,1.72,6.64,83.65,42.38,124.92
+Broiler (farm),Conventional,Physical,Ascites (fatal),Ascites (fatal),Excruciating,seconds,0.01,0.00,0.02,0.65,0.29,1.01
+Broiler (farm),Conventional,Physical,Ascites (fatal),Ascites (fatal),Disabling,hour,1.51,0.62,2.40,131.02,81.90,180.14
+Broiler (farm),Conventional,Physical,Ascites (fatal),Ascites (fatal),Hurtful,hour,3.41,1.42,5.40,296.70,187.79,405.61
+Broiler (farm),Conventional,Physical,Ascites (fatal),Ascites (fatal),Annoying,hour,0.96,0.30,1.62,83.65,42.38,124.92
+Broiler (farm),Conventional,Physical,Sudden Death,Sudden Death,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Sudden Death,Sudden Death,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Sudden Death,Sudden Death,Hurtful,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Sudden Death,Sudden Death,Annoying,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Disabling,hour,0.63,0.35,0.91,10.50,8.40,12.60
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Hurtful,hour,2.94,1.64,4.24,49.00,39.20,58.80
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Annoying,hour,0.63,0.35,0.91,10.50,8.40,12.60
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Disabling,hour,1.26,0.70,1.82,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Hurtful,hour,4.41,2.47,6.35,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Annoying,hour,0.63,0.35,0.91,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Disabling,hour,1.63,0.96,2.30,10.50,8.40,12.60
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Hurtful,hour,7.6,4.47,10.73,49.00,39.20,58.80
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Annoying,hour,1.63,0.96,2.30,10.50,8.40,12.60
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Disabling,hour,3.5,2.08,4.92,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Hurtful,hour,12.25,7.28,17.22,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Heat Stress,Heat Stress,Annoying,hour,1.75,1.04,2.46,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Hunger,Hunger,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Hunger,Hunger,Disabling,hour,13.72,12.27,15.17,1960.00,1829.96,2090.04
+Broiler (farm),Conventional,Physical,Hunger,Hunger,Hurtful,hour,29.19,25.82,32.56,4170.60,3835.83,4505.37
+Broiler (farm),Conventional,Physical,Hunger,Hunger,Annoying,hour,3.67,3.22,4.12,523.60,476.78,570.42
+Broiler (farm),Conventional,Physical,Acute Peritonitis,Acute Peritonitis,Excruciating,seconds,0,0.00,0.00,2.25,1.50,3.00
+Broiler (farm),Conventional,Physical,Acute Peritonitis,Acute Peritonitis,Disabling,hour,0.05,0.02,0.08,131.50,64.08,198.92
+Broiler (farm),Conventional,Physical,Acute Peritonitis,Acute Peritonitis,Hurtful,hour,0.16,0.05,0.27,398.45,163.25,633.65
+Broiler (farm),Conventional,Physical,Acute Peritonitis,Acute Peritonitis,Annoying,hour,0.03,0.01,0.05,74.30,39.24,109.36
+Broiler (farm),Conventional,Physical,Chronic Peritonitis,Chronic Peritonitis,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Physical,Chronic Peritonitis,Chronic Peritonitis,Disabling,hour,0.17,0.06,0.28,89.60,50.42,128.78
+Broiler (farm),Conventional,Physical,Chronic Peritonitis,Chronic Peritonitis,Hurtful,hour,2.1,0.77,3.43,1120.00,635.41,1604.59
+Broiler (farm),Conventional,Physical,Chronic Peritonitis,Chronic Peritonitis,Annoying,hour,3.92,0.95,6.89,2090.00,879.89,3300.11
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Foraging and Exploration,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Foraging and Exploration,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Foraging and Exploration,Hurtful,hour,21.91,17.13,26.69,4.21,2.10,6.32
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Foraging and Exploration,Annoying,hour,54.78,42.83,66.73,10.53,5.26,15.79
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Perching,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Perching,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Perching,Hurtful,hour,31.5,30.64,32.36,0.90,0.75,1.05
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Perching,Annoying,hour,31.5,30.64,32.36,0.90,0.75,1.05
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 1,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 1,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 1,Hurtful,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 1,Annoying,hour,105.02,38.25,171.79,209.00,98.00,320.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 2,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 2,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 2,Hurtful,hour,63.34,20.27,106.41,150.80,61.60,240.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 2,Annoying,hour,74.59,37.65,111.53,177.60,108.93,246.27
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 3,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 3,Disabling,hour,9.19,2.98,15.40,35.00,14.00,56.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 3,Hurtful,hour,77.12,29.55,124.69,293.80,146.02,441.58
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 3,Annoying,hour,31.26,16.09,46.43,119.10,92.13,146.07
+Broiler (farm),Reformed (BCC),Physical,Ascites (non-fatal),Ascites (non-fatal),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Ascites (non-fatal),Ascites (non-fatal),Disabling,hour,0.63,0.24,1.02,18.90,9.80,28.00
+Broiler (farm),Reformed (BCC),Physical,Ascites (non-fatal),Ascites (non-fatal),Hurtful,hour,2.11,0.93,3.29,151.20,78.40,224.00
+Broiler (farm),Reformed (BCC),Physical,Ascites (non-fatal),Ascites (non-fatal),Annoying,hour,0.63,0.24,1.02,18.90,9.80,28.00
+Broiler (farm),Reformed (BCC),Physical,Ascites (fatal),Ascites (fatal),Excruciating,seconds,0,0.00,0.00,0.65,0.29,1.01
+Broiler (farm),Reformed (BCC),Physical,Ascites (fatal),Ascites (fatal),Disabling,hour,0.13,0.04,0.22,131.02,81.90,180.14
+Broiler (farm),Reformed (BCC),Physical,Ascites (fatal),Ascites (fatal),Hurtful,hour,0.3,0.09,0.51,296.70,187.79,405.61
+Broiler (farm),Reformed (BCC),Physical,Ascites (fatal),Ascites (fatal),Annoying,hour,0.08,0.01,0.15,83.65,42.38,124.92
+Broiler (farm),Reformed (BCC),Physical,Sudden Death,Sudden Death,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Sudden Death,Sudden Death,Disabling,hour,0,0.00,0.00,0.01,0.01,0.01
+Broiler (farm),Reformed (BCC),Physical,Sudden Death,Sudden Death,Hurtful,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Sudden Death,Sudden Death,Annoying,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.06,0.03,0.09,3.50,2.80,4.20
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,0.86,0.46,1.26,49.00,39.20,58.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.31,0.17,0.45,17.50,14.00,21.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.12,0.06,0.18,7.00,5.60,8.40
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,0.86,0.46,1.26,49.00,39.20,58.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.25,0.14,0.36,14.00,11.20,16.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.25,0.14,0.36,7.00,5.60,8.40
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,1.72,0.92,2.52,49.00,39.20,58.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.49,0.26,0.72,14.00,11.20,16.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.37,0.20,0.54,10.50,8.40,12.60
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,1.72,0.92,2.52,49.00,39.20,58.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.37,0.20,0.54,10.50,8.40,12.60
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.63,0.35,0.91,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,2.94,1.64,4.24,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.63,0.35,0.91,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Disabling,hour,0.84,0.47,1.21,14.00,11.20,16.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Hurtful,hour,2.94,1.64,4.24,49.00,39.20,58.80
+Broiler (farm),Reformed (BCC),Physical,Heat Stress,Heat Stress,Annoying,hour,0.42,0.23,0.61,7.00,5.60,8.40
+Broiler (farm),Reformed (BCC),Physical,Acute Peritonitis,Acute Peritonitis,Excruciating,seconds,0,0.00,0.00,2.25,1.50,3.00
+Broiler (farm),Reformed (BCC),Physical,Acute Peritonitis,Acute Peritonitis,Disabling,hour,0.05,0.02,0.08,131.50,64.08,198.92
+Broiler (farm),Reformed (BCC),Physical,Acute Peritonitis,Acute Peritonitis,Hurtful,hour,0.16,0.05,0.27,398.45,163.25,633.65
+Broiler (farm),Reformed (BCC),Physical,Acute Peritonitis,Acute Peritonitis,Annoying,hour,0.03,0.01,0.05,74.30,39.24,109.36
+Broiler (farm),Reformed (BCC),Physical,Chronic Peritonitis,Chronic Peritonitis,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Chronic Peritonitis,Chronic Peritonitis,Disabling,hour,0.17,0.06,0.28,89.60,50.42,128.78
+Broiler (farm),Reformed (BCC),Physical,Chronic Peritonitis,Chronic Peritonitis,Hurtful,hour,2.1,0.77,3.43,1120.00,635.41,1604.59
+Broiler (farm),Reformed (BCC),Physical,Chronic Peritonitis,Chronic Peritonitis,Annoying,hour,3.92,0.95,6.89,2090.00,879.89,3300.11
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Disabling,hour,1.49,0.81,2.17,191.30,85.07,297.53
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Hurtful,hour,2.39,1.62,3.16,218.90,145.44,292.36
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Annoying,hour,0.87,0.51,1.23,71.90,58.83,84.97
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Disabling,hour,1.49,0.81,2.17,121.20,50.40,192.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Hurtful,hour,2.39,1.62,3.16,166.65,69.30,264.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Annoying,hour,0.87,0.51,1.23,15.15,6.30,24.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Disabling,hour,1.49,0.81,2.17,13.80,10.57,17.03
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Hurtful,hour,2.39,1.62,3.16,137.90,72.84,202.96
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4,Annoying,hour,0.87,0.51,1.23,103.70,38.88,168.52
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.33,0.17,0.49,43.70,17.78,69.62
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,0.87,0.62,1.12,128.30,102.14,154.46
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.38,0.27,0.49,71.90,58.83,84.97
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.33,0.17,0.49,22.80,5.60,40.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,0.87,0.62,1.12,31.35,7.70,55.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.38,0.27,0.49,2.85,0.70,5.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Disabling,hour,0.33,0.17,0.49,5.40,2.80,8.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Hurtful,hour,0.87,0.62,1.12,30.10,19.59,40.61
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 4 (culled),Annoying,hour,0.38,0.27,0.49,8.50,7.00,10.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Disabling,hour,0.26,0.15,0.37,319.30,153.16,485.44
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Hurtful,hour,0.2,0.14,0.26,127.90,102.39,153.41
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Annoying,hour,0.08,0.04,0.12,59.90,44.20,75.60
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Disabling,hour,0.26,0.15,0.37,208.80,98.05,319.55
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Hurtful,hour,0.2,0.14,0.26,161.30,86.71,235.89
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Annoying,hour,0.08,0.04,0.12,3.90,2.80,5.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Disabling,hour,0.26,0.15,0.37,13.80,10.57,17.03
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Hurtful,hour,0.2,0.14,0.26,135.10,67.25,202.95
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5,Annoying,hour,0.08,0.04,0.12,100.90,33.28,168.52
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Disabling,hour,0.09,0.06,0.12,104.20,63.27,145.13
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,0.11,0.09,0.13,104.00,85.82,122.18
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.04,0.03,0.05,59.90,44.20,75.60
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Disabling,hour,0.09,0.06,0.12,65.40,38.14,92.66
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,0.11,0.09,0.13,65.70,44.67,86.73
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.04,0.03,0.05,3.90,2.80,5.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Disabling,hour,0.09,0.06,0.12,13.80,10.57,17.03
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Hurtful,hour,0.11,0.09,0.13,42.70,36.84,48.56
+Broiler (farm),Reformed (BCC),Physical,Lameness,Gait Score 5 (culled),Annoying,hour,0.04,0.03,0.05,8.50,7.00,10.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Foraging and Exploration,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Foraging and Exploration,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Foraging and Exploration,Hurtful,hour,31.96,26.44,37.48,5.09,2.81,7.37
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Foraging and Exploration,Annoying,hour,85.4,70.92,99.88,12.73,7.03,18.42
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Perching,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Perching,Disabling,hour,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Perching,Hurtful,hour,43.44,41.66,45.22,0.90,0.64,1.16
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Perching,Annoying,hour,43.44,41.66,45.22,0.90,0.64,1.16
+Broiler (farm),Reformed (BCC),Physical,Hunger,Hunger,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (farm),Reformed (BCC),Physical,Hunger,Hunger,Disabling,hour,1.25,1.06,1.44,179.00,156.40,201.60
+Broiler (farm),Reformed (BCC),Physical,Hunger,Hunger,Hurtful,hour,10.02,8.50,11.54,1432.00,1251.20,1612.80
+Broiler (farm),Reformed (BCC),Physical,Hunger,Hunger,Annoying,hour,1.25,1.06,1.44,179.00,156.40,201.60
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Dustbathing,Excruciating,seconds,0,0.00,0.00,0,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Dustbathing,Disabling,hour,0,0.00,0.00,0,0.00,0.00
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Dustbathing,Hurtful,hour,21,19.02,22.98,0.75,0.38,1.13
+Broiler (farm),Conventional,Psychological,Behavior Deprivation,Dustbathing,Annoying,hour,49,44.37,53.63,1.75,0.88,2.63
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Dustbathing,Excruciating,seconds,0,0.00,0.00,0,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Dustbathing,Disabling,hour,0,0.00,0.00,0,0.00,0.00
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Dustbathing,Hurtful,hour,11.03,6.39,15.67,0.75,0.38,1.13
+Broiler (farm),Reformed (BCC),Psychological,Behavior Deprivation,Dustbathing,Annoying,hour,25.73,14.91,36.55,1.75,0.88,2.63

@@ -1,0 +1,229 @@
+Animal / Study,Scenario,Harm Nature,Category of Challenge,Challenge,Intensity,Time Unit,"Mean time in pain (spent by 'average' population member, takes harm prevalence into account)",Lower bound,Upper bound,"Mean time in pain (spent by 'affected' individual, does not consider population prevalence)",Lower bound,Upper bound
+Laying Hens,Conventional cage,Physical,Fractures,Keel bone fractures,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Fractures,Keel bone fractures,Disabling,hour,63.13,43.65,82.61,158.95,143.26,174.64
+Laying Hens,Conventional cage,Physical,Fractures,Keel bone fractures,Hurtful,hour,899.2,529.83,1268.57,2248,1616.81,2879.19
+Laying Hens,Conventional cage,Physical,Fractures,Keel bone fractures,Annoying,hour,670.88,397.33,944.43,1811.6,1311.14,2312.06
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound,Disabling,hour,0.01,0.01,0.01,0.07,0.03,0.11
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound,Hurtful,hour,9.55,4.31,14.79,95.49,52.67,138.31
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound,Annoying,hour,28.08,12.21,43.95,280.82,149.79,411.85
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound (infected),Disabling,hour,0,0,0,0.04,0.02,0.06
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound (infected),Hurtful,hour,1.02,0.55,1.49,116.14,92.94,139.34
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Skin wound (infected),Annoying,hour,1.71,0.91,2.51,196,156.8,235.2
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound,Disabling,hour,2.1,1.46,2.74,38.18,32.62,43.74
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound,Hurtful,hour,11.66,7.87,15.45,212,172.67,251.33
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound,Annoying,hour,3.85,2.56,5.14,70,56,84
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (infected),Disabling,hour,0.43,0.22,0.64,91.38,68.47,114.29
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (infected),Hurtful,hour,1.19,0.57,1.81,251.2,172.73,329.67
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (infected),Annoying,hour,0.16,0.07,0.25,33.6,22.4,44.8
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (fatal),Excruciating,hour,0.0025,0.0025,0.0025,2.25,1.5,3
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (fatal),Disabling,hour,0.04,0.02,0.06,52.98,45.69,60.27
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (fatal),Hurtful,hour,0.02,0.01,0.03,28.85,25.41,32.29
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Vent wound (fatal),Annoying,hour,0,0,0,0.6,0.4,0.8
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Fatal canibalistic attack,Excruciating,hour,0,0,0,0.07,0.05,0.09
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Fatal canibalistic attack,Disabling,hour,0,0,0,0.12,0.08,0.16
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Fatal canibalistic attack,Hurtful,hour,0,0,0,0.09,0.06,0.12
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Fatal canibalistic attack,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Feather removal,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Feather removal,Disabling,hour,0.79,0.56,1.02,0.79,0.56,1.02
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Feather removal,Hurtful,hour,13.87,9.86,17.88,13.87,9.86,17.88
+Laying Hens,Conventional cage,Physical,Injurious Pecking,Feather removal,Annoying,hour,180.91,128.57,233.25,180.91,128.57,233.25
+Laying Hens,Conventional cage,Physical,Peritonitis,Acute peritonitis (fatal),Excruciating,hour,0.04,0.02,0.06,2.25,1.5,3
+Laying Hens,Conventional cage,Physical,Peritonitis,Acute peritonitis (fatal),Disabling,hour,2.5,0.81,4.19,131.5,64.08,198.92
+Laying Hens,Conventional cage,Physical,Peritonitis,Acute peritonitis (fatal),Hurtful,hour,7.57,1.91,13.23,398.45,163.25,633.65
+Laying Hens,Conventional cage,Physical,Peritonitis,Acute peritonitis (fatal),Annoying,hour,1.41,0.5,2.32,74.3,39.24,109.36
+Laying Hens,Conventional cage,Physical,Peritonitis,Chronic peritonitis,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Peritonitis,Chronic peritonitis,Disabling,hour,4.48,1.89,7.07,89.6,50.42,128.78
+Laying Hens,Conventional cage,Physical,Peritonitis,Chronic peritonitis,Hurtful,hour,56,23.85,88.15,1120,635.41,1604.59
+Laying Hens,Conventional cage,Physical,Peritonitis,Chronic peritonitis,Annoying,hour,104.5,30.94,178.06,2090,879.89,3300.11
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Nest building,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Nest building,Disabling,hour,323.75,285.94,361.56,323.75,285.94,361.56
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Nest building,Hurtful,hour,201.25,177.71,224.79,201.25,177.71,224.79
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Nest building,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Hurtful,hour,332.5,293.64,371.36,332.5,293.64,371.36
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Annoying,hour,297.5,262.84,332.16,297.5,262.84,332.16
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Hurtful,hour,2240,1972.72,2507.28,2240,1972.72,2507.28
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Annoying,hour,560,493.18,626.82,560,493.18,626.82
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Dustbathing,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Dustbathing,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Dustbathing,Hurtful,hour,262.5,231.18,293.82,262.5,231.18,293.82
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Dustbathing,Annoying,hour,612.5,539.41,685.59,612.5,539.41,685.59
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Movement Restriction,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Movement Restriction,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Movement Restriction,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Behavioral Deprivation,Movement Restriction,Annoying,hour,4200,3701.14,4698.86,4200,3701.14,4698.86
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Fractures,Excruciating,hour,0.00275,0.00275,0.00275,0.01,0.01,0.01
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Fractures,Disabling,hour,10.81,5.36,16.26,39.3,20.7,57.9
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Fractures,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Fractures,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress,Disabling,hour,6.41,3.65,9.17,6.41,3.65,9.17
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress,Hurtful,hour,10.29,6,14.58,10.29,6,14.58
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress,Annoying,hour,5.88,3.55,8.21,5.88,3.55,8.21
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Disabling,hour,0.1,0.02,0.18,9,4.05,13.95
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Hurtful,hour,0.1,0.02,0.18,9.5,4.54,14.46
+Laying Hens,Conventional cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Annoying,hour,0.02,0,0.04,2,0.8,3.2
+Laying Hens,Conventional cage,Psychological,Depopulation and Transport,Fear,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Conventional cage,Psychological,Depopulation and Transport,Fear,Disabling,hour,16.87,10.34,23.4,16.87,10.34,23.4
+Laying Hens,Conventional cage,Psychological,Depopulation and Transport,Fear,Hurtful,hour,5.78,3.54,8.02,5.78,3.54,8.02
+Laying Hens,Conventional cage,Psychological,Depopulation and Transport,Fear,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Fractures,Keel bone fractures,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Fractures,Keel bone fractures,Disabling,hour,79.48,59.44,99.52,158.95,143.26,174.64
+Laying Hens,Furnished cage,Physical,Fractures,Keel bone fractures,Hurtful,hour,1124,708.92,1539.08,2248,1616.81,2879.19
+Laying Hens,Furnished cage,Physical,Fractures,Keel bone fractures,Annoying,hour,905.8,574.57,1237.03,1811.6,1311.14,2312.06
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound,Disabling,hour,0.01,0.01,0.01,0.07,0.03,0.11
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound,Hurtful,hour,5.25,1.65,8.85,95.49,52.67,138.31
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound,Annoying,hour,15.44,4.64,26.24,280.82,149.79,411.85
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound (infected),Disabling,hour,0,0,0,0.04,0.02,0.06
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound (infected),Hurtful,hour,0.61,0.26,0.96,116.14,92.94,139.34
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Skin wound (infected),Annoying,hour,1.03,0.44,1.62,196,156.8,235.2
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound,Disabling,hour,0.95,0.59,1.31,38.18,32.62,43.74
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound,Hurtful,hour,5.3,3.19,7.41,212,172.67,251.33
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound,Annoying,hour,1.75,1.04,2.46,70,56,84
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (infected),Disabling,hour,0.21,0.1,0.32,91.38,68.47,114.29
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (infected),Hurtful,hour,0.57,0.25,0.89,251.2,172.73,329.67
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (infected),Annoying,hour,0.08,0.04,0.12,33.6,22.4,44.8
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (fatal),Excruciating,hour,0.003,0.003,0.003,2.25,1.5,3
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (fatal),Disabling,hour,0.06,0.03,0.09,52.98,45.69,60.27
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (fatal),Hurtful,hour,0.03,0.01,0.05,28.85,25.41,32.29
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Vent wound (fatal),Annoying,hour,0,0,0,0.6,0.4,0.8
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Fatal canibalistic attack,Excruciating,hour,0,0,0,0.07,0.05,0.09
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Fatal canibalistic attack,Disabling,hour,0,0,0,0.12,0.08,0.16
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Fatal canibalistic attack,Hurtful,hour,0,0,0,0.09,0.06,0.12
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Fatal canibalistic attack,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Feather removal,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Feather removal,Disabling,hour,0.79,0.56,1.02,0.79,0.56,1.02
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Feather removal,Hurtful,hour,13.87,9.86,17.88,13.87,9.86,17.88
+Laying Hens,Furnished cage,Physical,Injurious Pecking,Feather removal,Annoying,hour,180.91,128.57,233.25,180.91,128.57,233.25
+Laying Hens,Furnished cage,Physical,Peritonitis,Acute peritonitis (fatal),Excruciating,hour,0.035,0.015,0.055,2.25,1.5,3
+Laying Hens,Furnished cage,Physical,Peritonitis,Acute peritonitis (fatal),Disabling,hour,1.87,0.6,3.14,131.5,64.08,198.92
+Laying Hens,Furnished cage,Physical,Peritonitis,Acute peritonitis (fatal),Hurtful,hour,5.68,1.44,9.92,398.45,163.25,633.65
+Laying Hens,Furnished cage,Physical,Peritonitis,Acute peritonitis (fatal),Annoying,hour,1.06,0.38,1.74,74.3,39.24,109.36
+Laying Hens,Furnished cage,Physical,Peritonitis,Chronic peritonitis,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Peritonitis,Chronic peritonitis,Disabling,hour,4.48,1.89,7.07,89.6,50.42,128.78
+Laying Hens,Furnished cage,Physical,Peritonitis,Chronic peritonitis,Hurtful,hour,56,23.85,88.15,1120,635.41,1604.59
+Laying Hens,Furnished cage,Physical,Peritonitis,Chronic peritonitis,Annoying,hour,103.67,30.26,177.08,2090,879.89,3300.11
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Nest building,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Nest building,Disabling,hour,40.47,20.15,60.79,323.75,285.95,361.55
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Nest building,Hurtful,hour,25.16,12.53,37.79,201.25,177.71,224.79
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Nest building,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Hurtful,hour,131.25,115.81,146.69,131.25,115.81,146.69
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Annoying,hour,498.75,440.63,556.87,498.75,440.63,556.87
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Hurtful,hour,1680,1479.54,1880.46,1680,1479.54,1880.46
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Foraging and Exploration,Annoying,hour,1120,986.36,1253.64,1120,986.36,1253.64
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Dustbathing,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Dustbathing,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Dustbathing,Hurtful,hour,87.5,77.06,97.94,87.5,77.06,97.94
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Dustbathing,Annoying,hour,787.5,693.53,881.47,787.5,693.53,881.47
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Movement Restriction,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Movement Restriction,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Movement Restriction,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Behavioral Deprivation,Movement Restriction,Annoying,hour,2520,2226.1,2813.9,2520,2226.1,2813.9
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Fractures,Excruciating,hour,0.0007125,0.0007125,0.0007125,0.0075,0.0075,0.0075
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Fractures,Disabling,hour,2.8,1.22,4.38,29.47,17.2,41.74
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Fractures,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Fractures,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress,Disabling,hour,6.41,3.65,9.17,6.41,3.65,9.17
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress,Hurtful,hour,10.29,6,14.58,10.29,6,14.58
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress,Annoying,hour,5.88,3.55,8.21,5.88,3.55,8.21
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Disabling,hour,0.1,0.02,0.18,9,4.05,13.95
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Hurtful,hour,0.1,0.02,0.18,9.5,4.54,14.46
+Laying Hens,Furnished cage,Physical,Depopulation and Transport,Heat Stress (Fatal),Annoying,hour,0.02,0,0.04,2,0.8,3.2
+Laying Hens,Furnished cage,Psychological,Depopulation and Transport,Fear,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Furnished cage,Psychological,Depopulation and Transport,Fear,Disabling,hour,16.87,10.34,23.4,16.87,10.34,23.4
+Laying Hens,Furnished cage,Psychological,Depopulation and Transport,Fear,Hurtful,hour,5.78,3.54,8.02,5.78,3.54,8.02
+Laying Hens,Furnished cage,Psychological,Depopulation and Transport,Fear,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Fractures,Keel bone fractures,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Fractures,Keel bone fractures,Disabling,hour,103.32,69.47,137.17,158.95,143.26,174.64
+Laying Hens,Cage-free,Physical,Fractures,Keel bone fractures,Hurtful,hour,1444.82,823.27,2066.37,2248,1616.81,2879.19
+Laying Hens,Cage-free,Physical,Fractures,Keel bone fractures,Annoying,hour,1177.54,677.48,1677.6,1811.6,1311.14,2312.06
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound,Disabling,hour,0.01,0,0.02,0.07,0.03,0.11
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound,Hurtful,hour,16.71,6.07,27.35,95.49,52.67,138.31
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound,Annoying,hour,49.14,17.11,81.17,280.82,149.79,411.85
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound (infected),Disabling,hour,0,0,0,0.04,0.02,0.06
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound (infected),Hurtful,hour,1.89,0.88,2.9,116.14,92.94,139.34
+Laying Hens,Cage-free,Physical,Injurious Pecking,Skin wound (infected),Annoying,hour,3.19,1.48,4.9,196,156.8,235.2
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound,Disabling,hour,3.42,2.31,4.53,34.18,29.3,39.06
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound,Hurtful,hour,19.76,12.75,26.77,212,172.67,251.33
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound,Annoying,hour,7,4.51,9.49,70,56,84
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (infected),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (infected),Disabling,hour,0.8,0.41,1.19,91.38,68.47,114.29
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (infected),Hurtful,hour,2.2,1.03,3.37,251.2,172.73,329.67
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (infected),Annoying,hour,0.29,0.13,0.45,33.6,22.4,44.8
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (fatal),Excruciating,hour,0.01,0,0.02,2.25,1.5,3
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (fatal),Disabling,hour,0.21,0.11,0.31,52.98,45.69,60.27
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (fatal),Hurtful,hour,0.11,0.06,0.16,28.85,25.41,32.29
+Laying Hens,Cage-free,Physical,Injurious Pecking,Vent wound (fatal),Annoying,hour,0,0,0,0.6,0.4,0.8
+Laying Hens,Cage-free,Physical,Injurious Pecking,Fatal canibalistic attack,Excruciating,hour,0,0,0,0.07,0.05,0.09
+Laying Hens,Cage-free,Physical,Injurious Pecking,Fatal canibalistic attack,Disabling,hour,0,0,0,0.12,0.08,0.16
+Laying Hens,Cage-free,Physical,Injurious Pecking,Fatal canibalistic attack,Hurtful,hour,0,0,0,0.09,0.06,0.12
+Laying Hens,Cage-free,Physical,Injurious Pecking,Fatal canibalistic attack,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Feather removal,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Injurious Pecking,Feather removal,Disabling,hour,0.79,0.56,1.02,0.79,0.56,1.02
+Laying Hens,Cage-free,Physical,Injurious Pecking,Feather removal,Hurtful,hour,13.87,9.86,17.88,13.87,9.86,17.88
+Laying Hens,Cage-free,Physical,Injurious Pecking,Feather removal,Annoying,hour,180.91,128.57,233.25,180.91,128.57,233.25
+Laying Hens,Cage-free,Physical,Peritonitis,Acute peritonitis (fatal),Excruciating,hour,0.03,0.01,0.05,2.25,1.5,3
+Laying Hens,Cage-free,Physical,Peritonitis,Acute peritonitis (fatal),Disabling,hour,1.78,0.5,3.06,131.5,64.08,198.92
+Laying Hens,Cage-free,Physical,Peritonitis,Acute peritonitis (fatal),Hurtful,hour,5.38,1.14,9.62,398.45,163.25,633.65
+Laying Hens,Cage-free,Physical,Peritonitis,Acute peritonitis (fatal),Annoying,hour,1,0.31,1.69,74.3,39.24,109.36
+Laying Hens,Cage-free,Physical,Peritonitis,Chronic peritonitis,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Peritonitis,Chronic peritonitis,Disabling,hour,4.48,1.89,7.07,89.6,50.42,128.78
+Laying Hens,Cage-free,Physical,Peritonitis,Chronic peritonitis,Hurtful,hour,56,23.85,88.15,1120,635.41,1604.59
+Laying Hens,Cage-free,Physical,Peritonitis,Chronic peritonitis,Annoying,hour,104.5,30.94,178.06,2090,879.89,3300.11
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Nest building,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Nest building,Disabling,hour,16.19,10.24,22.14,323.75,285.95,361.55
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Nest building,Hurtful,hour,10.06,6.36,13.76,201.25,177.71,224.79
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Nest building,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Hurtful,hour,19.69,11.72,27.66,131.25,115.81,146.69
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Roosting at Elevated Area,Annoying,hour,74.81,44.54,105.08,498.75,440.63,556.87
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Foraging and Exploration,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Foraging and Exploration,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Foraging and Exploration,Hurtful,hour,140,88.38,191.62,1120,986.36,1253.64
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Foraging and Exploration,Annoying,hour,210,132.57,287.43,1680,1479.54,1880.46
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Dustbathing,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Dustbathing,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Dustbathing,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Dustbathing,Annoying,hour,26.25,15.6,36.9,875,770.59,979.41
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Movement Restriction,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Movement Restriction,Disabling,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Movement Restriction,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Behavioral Deprivation,Movement Restriction,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Fractures,Excruciating,hour,0.0004,0.0004,0.0004,0.0050,0.0050,0.0050
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Fractures,Disabling,hour,1.67,0.71,2.63,19.63,12.97,26.29
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Fractures,Hurtful,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Fractures,Annoying,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress,Disabling,hour,6.41,3.65,9.17,6.41,3.65,9.17
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress,Hurtful,hour,6.24,3.16,9.32,10.29,6,14.58
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress,Annoying,hour,5.88,3.55,8.21,5.88,3.55,8.21
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress (Fatal),Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress (Fatal),Disabling,hour,0.1,0.02,0.18,9,4.05,13.95
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress (Fatal),Hurtful,hour,0.1,0.02,0.18,9.5,4.54,14.46
+Laying Hens,Cage-free,Physical,Depopulation and Transport,Heat Stress (Fatal),Annoying,hour,0.02,0,0.04,2,0.8,3.2
+Laying Hens,Cage-free,Psychological,Depopulation and Transport,Fear,Excruciating,hour,0,0,0,0,0,0
+Laying Hens,Cage-free,Psychological,Depopulation and Transport,Fear,Disabling,hour,16.87,10.34,23.4,16.87,10.34,23.4
+Laying Hens,Cage-free,Psychological,Depopulation and Transport,Fear,Hurtful,hour,5.1,2.9,7.3,5.78,3.54,8.02
+Laying Hens,Cage-free,Psychological,Depopulation and Transport,Fear,Annoying,hour,0,0,0,0,0,0

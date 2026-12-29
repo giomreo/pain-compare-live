@@ -1,0 +1,873 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Fast growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Annoying pain,0.5
+Fast growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Annoying pain,0.5191319246
+Fast growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Annoying pain,0.2333551626
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1227272727
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.05
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4039231385
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.3016759777
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.05
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.1931818182
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1036144578
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.0135483871
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4039231385
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.174796748
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.02978723404
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.2722960152
+Fast growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Annoying pain,0.18671875
+Fast growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1633730563
+Fast growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Fast growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Fast growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Fast growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Fast growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Annoying pain,0.07868714496
+Fast growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Fast growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Fast growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.7137042062
+Fast growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Fast growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Fast growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Fast growing breed (HIC),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Fast growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Fast growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Hurtful pain,0.4808680754
+Fast growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Hurtful pain,0.6799825366
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4545454545
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5408326661
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.5340782123
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.6840909091
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.2718072289
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4406451613
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5408326661
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.3898373984
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.4893617021
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.5967741935
+Fast growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.6265625
+Fast growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.5794714382
+Fast growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Fast growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Fast growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Fast growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Fast growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.626762045
+Fast growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Fast growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Fast growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.2856173677
+Fast growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Fast growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.15
+Fast growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Fast growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.2551876379690949
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.38022813688212925
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Disabling pain,0.08666230081
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.4227272727
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.4
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05524419536
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1642458101
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1227272727
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.6245783133
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.5458064516
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05524419536
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4353658537
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4808510638
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1309297913
+Fast growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Disabling pain,0.18671875
+Fast growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.2558892748
+Fast growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Disabling pain,0.9
+Fast growing breed (HIC),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Fast growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Fast growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Fast growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Fast growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Fast growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Disabling pain,0.29455081
+Fast growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Fast growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Fast growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Fast growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.7448123620309051
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631178707
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666666666667
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Fast growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.001266230701
+Fast growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Excruciating pain,0.1
+Fast growing breed (HIC),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Fast growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Fast growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Fast growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Fast growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333333333
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Fast growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Slow growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Annoying pain,0.5
+Slow growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Annoying pain,0.5408038977
+Slow growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Annoying pain,0.2659075687
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1491391827
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.05
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4060297572
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.2947929479
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.05
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.1931818182
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1181226583
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.01042780749
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4039231385
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.2234240955
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.02888888889
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.1307692308
+Slow growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1633730563
+Slow growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Annoying pain,0.25
+Slow growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Slow growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Slow growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Slow growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Slow growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Slow growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Slow growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.714365881
+Slow growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Slow growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Slow growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Slow growing breed (HIC),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Slow growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Hurtful pain,0.4591961023
+Slow growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Hurtful pain,0.6559499888
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4540551753
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5399373532
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.5260352604
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.6840909091
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.2522184973
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4312834225
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5408326661
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.3879149571
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.4866666667
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.6569230769
+Slow growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.8
+Slow growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.5794714382
+Slow growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Slow growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Slow growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.285634119
+Slow growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Slow growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.15
+Slow growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Slow growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.8
+Slow growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.2551876379690949
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.38022813688212925
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Disabling pain,0.07814244251
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.396805642
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.4
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05403288958
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1791717917
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1227272727
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.6296588444
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.5582887701
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05524419536
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.3886609474
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4844444444
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.2123076923
+Slow growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Slow growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.2558892748
+Slow growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Disabling pain,0.9
+Slow growing breed (HIC),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Slow growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Disabling pain,0.05
+Slow growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Slow growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Slow growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Slow growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Slow growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Disabling pain,0.2
+Slow growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Slow growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Slow growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Slow growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Disabling pain,0.1
+Slow growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.7448123620309051
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631178707
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666666666667
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Slow growing breed (HIC),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Ascites (non-fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Ascites (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.001266230701
+Slow growing breed (HIC),Sudden death syndrome,Welfare Footprint Institute,1.0,Excruciating pain,0.1
+Slow growing breed (HIC),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Slow growing breed (HIC),Heat stress (Week 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Heat stress (Week 4),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Heat stress (Week 5),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Heat stress (Week 6),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Heat stress (Week 7),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Heat stress (Week 8),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Breeder hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Slow growing breed (HIC),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Perching deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Slow growing breed (HIC),Chronic hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Slow growing breed (HIC),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333333333
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Slow growing breed (HIC),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Annoying pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Annoying pain,0.5408038977
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Annoying pain,0.2659075687
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1491391827
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4060297572
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.2947929479
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.1931818182
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Annoying pain,0.1181226583
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.01042780749
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Annoying pain,0.4039231385
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Annoying pain,0.2234240955
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.02888888889
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Annoying pain,0.1307692308
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1633730563
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Welfare Footprint Institute,1.0,Annoying pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Welfare Footprint Institute,1.0,Annoying pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Welfare Footprint Institute,1.0,Annoying pain,0.15
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.714365881
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,AIM staff member,1.0,Annoying pain,0.69999375
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Hurtful pain,0.4591961023
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Hurtful pain,0.6559499888
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4540551753
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5399373532
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.5260352604
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.55
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.6840909091
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.2522184973
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.4312834225
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Hurtful pain,0.5408326661
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.3879149571
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.4866666667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Hurtful pain,0.6569230769
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.8
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.5794714382
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.285634119
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.15
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,AIM staff member,1.0,Hurtful pain,0.3
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Welfare Footprint Institute,1.0,Hurtful pain,0.8
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.2551876379690949
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.38022813688212925
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Disabling pain,0.07814244251
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.396805642
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.4
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05403288958
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1791717917
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.1227272727
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Disabling pain,0.6296588444
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.5582887701
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Disabling pain,0.05524419536
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Disabling pain,0.3886609474
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.4844444444
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Disabling pain,0.2123076923
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.2558892748
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Welfare Footprint Institute,1.0,Disabling pain,0.9
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Welfare Footprint Institute,1.0,Disabling pain,0.05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Welfare Footprint Institute,1.0,Disabling pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Welfare Footprint Institute,1.0,Disabling pain,0.15
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Welfare Footprint Institute,1.0,Disabling pain,0.2
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,AIM staff member,1.0,Disabling pain,3.125e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Welfare Footprint Institute,1.0,Disabling pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.7448123620309051
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631178707
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666666666667
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 1),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 2),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 4) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 4, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Pain of lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score ) - Hunger caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Lameness (Gait score 5) - Thirst caused by lameness,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Pain of lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Hunger caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),"Lameness (Gait score 5, culled) - Thirst caused by lameness",Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (non-fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Ascites (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.001266230701
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sudden death syndrome,Welfare Footprint Institute,1.0,Excruciating pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 3),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 4),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 5),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 6),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 7),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Heat stress (Week 8),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Breeder chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Foraging and exploration deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Perching deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,AIM staff member,1.0,Excruciating pain,3.125e-06
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Chronic hunger,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333333333
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.38022813688212925
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631178707
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666666666667
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333333333
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Electric waterbath stunning,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.31188621740602773
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775143921436
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.11933626820182866
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Broiler - Controlled atmosphere stunning with CO2,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0

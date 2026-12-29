@@ -1,0 +1,261 @@
+Animal / Study,Scenario,Harm Nature,Category of Challenge,Challenge,Intensity,Time Unit,"Mean time in pain (spent by 'average' population member, takes harm prevalence into account)",Lower bound,Upper bound,"Mean time in pain (spent by 'affected' individual, does not consider population prevalence)",Lower bound,Upper bound
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: healthy birds,Excruciating,seconds,0.00,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: healthy birds,Disabling,seconds,11.53,4.00,19.06,16.50,6.00,27.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: healthy birds,Hurtful,seconds,26.91,9.34,44.48,38.50,14.00,63.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: healthy birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: lame birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: lame birds,Disabling,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: lame birds,Hurtful,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: lame birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: injured birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: injured birds,Disabling,seconds,0.81,0.09,1.53,38.50,14.00,63.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: injured birds,Hurtful,seconds,0.35,0.04,0.66,16.50,6.00,27.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Leg Compression: injured birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Inversion,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Inversion,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Inversion,Hurtful,seconds,11,4.00,18.00,11.00,4.00,18.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Inversion,Annoying,seconds,44,16.00,72.00,44.00,16.00,72.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Wing Fractures,Excruciating,seconds,0.1,0.03,0.17,2.75,1.00,4.50
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Wing Fractures,Disabling,seconds,1.83,0.55,3.11,52.25,19.00,85.50
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Wing Fractures,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Shackling,Wing Fractures,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Pre-stun shocks,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Pre-stun shocks,Disabling,seconds,0.61,0.25,0.97,1.63,1.00,2.26
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Pre-stun shocks,Hurtful,seconds,0.38,0.13,0.63,1.00,0.50,1.50
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Pre-stun shocks,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Electronarcosis,Excruciating,seconds,0.75,0.50,1.00,0.75,0.50,1.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Electronarcosis,Disabling,seconds,0.75,0.50,1.00,0.75,0.50,1.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Electronarcosis,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Waterbath,Electronarcosis,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Proper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Proper Incision,Disabling,seconds,0.72,0.16,1.28,12.25,3.50,21.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Proper Incision,Hurtful,seconds,0.21,0.05,0.37,3.50,1.00,6.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Proper Incision,Annoying,seconds,0.1,0.02,0.18,1.75,0.50,3.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Improper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Improper Incision,Disabling,seconds,0.69,0.09,1.29,49.00,14.00,84.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Improper Incision,Hurtful,seconds,0.2,0.03,0.37,14.00,4.00,24.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Neck cutting,Improper Incision,Annoying,seconds,0.1,0.01,0.19,7.00,2.00,12.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Scalding,Scalding,Excruciating,seconds,0.21,0.00,0.42,70.00,20.00,120.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Scalding,Scalding,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Scalding,Scalding,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Physical,Scalding,Scalding,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Shackling,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Shackling,Fear,Disabling,seconds,41.25,15.00,67.50,41.25,15.00,67.50
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Shackling,Fear,Hurtful,seconds,13.75,5.00,22.50,13.75,5.00,22.50
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Shackling,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Waterbath,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Waterbath,Fear,Disabling,seconds,1.12,0.74,1.50,1.12,0.74,1.50
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Waterbath,Fear,Hurtful,seconds,0.38,0.25,0.51,0.38,0.25,0.51
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Waterbath,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Stun to neck,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Stun to neck,Fear,Disabling,seconds,0.55,0.12,0.98,7.88,2.25,13.51
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Stun to neck,Fear,Hurtful,seconds,0.18,0.04,0.32,2.63,0.75,4.51
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Stun to neck,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Disabling,seconds,0.77,0.17,1.37,13.13,3.75,22.51
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Hurtful,seconds,0.26,0.06,0.46,4.38,1.25,7.51
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Disabling,seconds,0.73,0.09,1.37,52.50,15.00,90.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Hurtful,seconds,0.25,0.04,0.46,17.50,5.00,30.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Scalding,Fear,Excruciating,seconds,0.11,0.00,0.22,35.00,10.00,60.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Scalding,Fear,Disabling,seconds,0.11,0.00,0.22,35.00,10.00,60.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Scalding,Fear,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: proper,Psychological,Scalding,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: healthy birds,Excruciating,seconds,0.00,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: healthy birds,Disabling,seconds,11.53,4.00,19.06,16.50,6.00,27.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: healthy birds,Hurtful,seconds,26.91,9.34,44.48,38.50,14.00,63.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: healthy birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: lame birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: lame birds,Disabling,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: lame birds,Hurtful,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: lame birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: injured birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: injured birds,Disabling,seconds,0.81,0.09,1.53,38.50,14.00,63.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: injured birds,Hurtful,seconds,0.35,0.04,0.66,16.50,6.00,27.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Leg Compression: injured birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Inversion,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Inversion,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Inversion,Hurtful,seconds,11,4.00,18.00,11.00,4.00,18.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Inversion,Annoying,seconds,44,16.00,72.00,44.00,16.00,72.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Wing Fractures,Excruciating,seconds,0.1,0.03,0.17,2.75,1.00,4.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Wing Fractures,Disabling,seconds,1.83,0.55,3.11,52.25,19.00,85.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Wing Fractures,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Shackling,Wing Fractures,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Pre-stun shocks,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Pre-stun shocks,Disabling,seconds,0.61,0.25,0.97,1.63,1.00,2.26
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Pre-stun shocks,Hurtful,seconds,0.38,0.13,0.63,1.00,0.50,1.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Pre-stun shocks,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Fatal Electrocution,Excruciating,seconds,1.7,0.85,2.55,1.80,0.90,2.70
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Fatal Electrocution,Disabling,seconds,0.19,0.10,0.28,0.20,0.10,0.30
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Fatal Electrocution,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Waterbath,Fatal Electrocution,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Proper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Proper Incision,Disabling,seconds,0.57,0.06,1.08,12.25,3.50,21.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Proper Incision,Hurtful,seconds,0.16,0.02,0.30,3.50,1.00,6.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Proper Incision,Annoying,seconds,0.08,0.01,0.15,1.75,0.50,3.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Improper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Improper Incision,Disabling,seconds,0.59,0.04,1.14,49.00,14.00,84.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Improper Incision,Hurtful,seconds,0.17,0.01,0.33,14.00,4.00,24.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Neck cutting,Improper Incision,Annoying,seconds,0.08,0.00,0.16,7.00,2.00,12.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Scalding,Scalding,Excruciating,seconds,0.21,0.00,0.42,70.00,20.00,120.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Scalding,Scalding,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Scalding,Scalding,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Physical,Scalding,Scalding,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Shackling,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Shackling,Fear,Disabling,seconds,41.25,15.00,67.50,41.25,15.00,67.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Shackling,Fear,Hurtful,seconds,13.75,5.00,22.50,13.75,5.00,22.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Shackling,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Disabling,seconds,1.06,0.70,1.42,1.12,0.74,1.50
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Hurtful,seconds,0.35,0.23,0.47,0.38,0.25,0.51
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Disabling,seconds,0.58,0.05,1.11,10.50,3.00,18.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Hurtful,seconds,0.19,0.01,0.37,3.50,1.00,6.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Waterbath,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Stun to neck,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Stun to neck,Fear,Disabling,seconds,0.43,0.03,0.83,7.88,2.25,13.51
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Stun to neck,Fear,Hurtful,seconds,0.14,0.01,0.27,2.63,0.75,4.51
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Stun to neck,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Disabling,seconds,0.61,0.07,1.15,13.13,3.75,22.51
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Hurtful,seconds,0.2,0.02,0.38,4.38,1.25,7.51
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Disabling,seconds,0.63,0.05,1.21,52.50,15.00,90.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Hurtful,seconds,0.21,0.02,0.40,17.50,5.00,30.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Scalding,Fear,Excruciating,seconds,0.11,0.00,0.22,35.00,10.00,60.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Scalding,Fear,Disabling,seconds,0.11,0.00,0.22,35.00,10.00,60.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Scalding,Fear,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrical Waterbath: stun-kill,Psychological,Scalding,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Stunner,CO2 exposure,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Stunner,CO2 exposure,Disabling,seconds,8.81,5.41,12.21,8.81,5.41,12.21
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Stunner,CO2 exposure,Hurtful,seconds,41.99,35.73,48.25,41.99,35.73,48.25
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Stunner,CO2 exposure,Annoying,seconds,22.85,18.77,26.93,22.85,18.77,26.93
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Proper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Proper Incision,Disabling,seconds,0,0.00,0.00,12.25,3.50,21.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Proper Incision,Hurtful,seconds,0,0.00,0.00,3.50,1.00,6.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Proper Incision,Annoying,seconds,0,0.00,0.00,1.75,0.50,3.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Improper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Improper Incision,Disabling,seconds,0,0.00,0.00,49.00,14.00,84.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Improper Incision,Hurtful,seconds,0,0.00,0.00,14.00,4.00,24.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Neck cutting,Improper Incision,Annoying,seconds,0,0.00,0.00,7.00,2.00,12.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Scalding,Scalding,Excruciating,seconds,0.01,0.00,0.02,70.00,20.00,120.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Scalding,Scalding,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Scalding,Scalding,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Physical,Scalding,Scalding,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Stunner,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Stunner,Fear,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Stunner,Fear,Hurtful,seconds,37,30.66,43.34,36.65,30.32,42.98
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Stunner,Fear,Annoying,seconds,36.65,30.32,42.98,37.00,30.66,43.34
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Scalding,Fear,Excruciating,seconds,0.01,0.01,0.01,35.00,10.00,60.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Scalding,Fear,Disabling,seconds,0.01,0.01,0.01,35.00,10.00,60.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Scalding,Fear,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: proper,Psychological,Scalding,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Stunner,CO2 exposure,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Stunner,CO2 exposure,Disabling,seconds,8.81,5.41,12.21,8.81,5.41,12.21
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Stunner,CO2 exposure,Hurtful,seconds,41.99,35.73,48.25,41.99,35.73,48.25
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Stunner,CO2 exposure,Annoying,seconds,22.85,18.77,26.93,22.85,18.77,26.93
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Proper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Proper Incision,Disabling,seconds,1.59,0.10,3.08,12.25,3.50,21.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Proper Incision,Hurtful,seconds,0.45,0.03,0.87,3.50,1.00,6.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Proper Incision,Annoying,seconds,0.23,0.02,0.44,1.75,0.50,3.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Improper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Improper Incision,Disabling,seconds,4.01,0.06,7.96,49.00,14.00,84.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Improper Incision,Hurtful,seconds,1.15,0.02,2.28,14.00,4.00,24.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Neck cutting,Improper Incision,Annoying,seconds,0.57,0.01,1.13,7.00,2.00,12.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Scalding,Scalding,Excruciating,seconds,2.13,0.02,4.24,70.00,20.00,120.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Scalding,Scalding,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Scalding,Scalding,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Physical,Scalding,Scalding,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Stunner,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Stunner,Fear,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Stunner,Fear,Hurtful,seconds,37,30.66,43.34,36.65,30.32,42.98
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Stunner,Fear,Annoying,seconds,36.65,30.32,42.98,37.00,30.66,43.34
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Disabling,seconds,0.57,0.04,1.10,4.38,1.25,7.51
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Hurtful,seconds,1.7,0.11,3.29,13.13,3.75,22.51
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Disabling,seconds,0.64,0.02,1.26,17.50,5.00,30.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Hurtful,seconds,1.93,0.08,3.78,52.50,15.00,90.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Scalding,Fear,Excruciating,seconds,1.07,0.01,2.13,35.00,10.00,60.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Scalding,Fear,Disabling,seconds,1.07,0.01,2.13,35.00,10.00,60.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Scalding,Fear,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Multi-stage CO2: poor,Psychological,Scalding,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Waterbath: low carcass damage,Physical,Shackling,Leg Compression: healthy birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Waterbath: low carcass damage,Physical,Shackling,Leg Compression: healthy birds,Disabling,seconds,11.53,4.00,19.06,16.50,6.00,27.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: healthy birds,Hurtful,seconds,26.91,9.34,44.48,38.50,14.00,63.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: healthy birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: lame birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: lame birds,Disabling,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: lame birds,Hurtful,seconds,8.25,2.29,14.21,27.50,10.00,45.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: lame birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: injured birds,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: injured birds,Disabling,seconds,0.81,0.09,1.53,38.50,14.00,63.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: injured birds,Hurtful,seconds,0.35,0.04,0.66,16.50,6.00,27.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Leg Compression: injured birds,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Inversion,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Inversion,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Inversion,Hurtful,seconds,11,4.00,18.00,11.00,4.00,18.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Inversion,Annoying,seconds,44,16.00,72.00,44.00,16.00,72.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Wing Fractures,Excruciating,seconds,0.1,0.03,0.17,2.75,1.00,4.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Wing Fractures,Disabling,seconds,1.83,0.55,3.11,52.25,19.00,85.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Wing Fractures,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Shackling,Wing Fractures,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Pre-stun shocks,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Pre-stun shocks,Disabling,seconds,0.61,0.25,0.97,1.63,1.00,2.26
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Pre-stun shocks,Hurtful,seconds,0.38,0.13,0.63,1.00,0.50,1.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Pre-stun shocks,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Electronarcosis,Excruciating,seconds,0.47,0.25,0.69,0.75,0.50,1.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Electronarcosis,Disabling,seconds,0.47,0.25,0.69,0.75,0.50,1.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Electronarcosis,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Electronarcosis,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Immobilization,Excruciating,seconds,2.63,0.16,5.10,7.00,2.00,12.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Immobilization,Disabling,seconds,2.63,0.16,5.10,7.00,2.00,12.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Immobilization,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Waterbath,Immobilization,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Proper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Proper Incision,Disabling,seconds,3.91,0.37,7.45,12.25,3.50,21.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Proper Incision,Hurtful,seconds,1.12,0.11,2.13,3.50,1.00,6.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Proper Incision,Annoying,seconds,0.56,0.05,1.07,1.75,0.50,3.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Improper Incision,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Improper Incision,Disabling,seconds,4.24,0.28,8.20,49.00,14.00,84.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Improper Incision,Hurtful,seconds,1.21,0.08,2.34,14.00,4.00,24.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Neck cutting,Improper Incision,Annoying,seconds,0.61,0.04,1.18,7.00,2.00,12.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Scalding,Scalding,Excruciating,seconds,2.13,0.02,4.24,70.00,20.00,120.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Scalding,Scalding,Disabling,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Scalding,Scalding,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Physical,Scalding,Scalding,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Shackling,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Shackling,Fear,Disabling,seconds,41.25,15.00,67.50,41.25,15.00,67.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Shackling,Fear,Hurtful,seconds,13.75,5.00,22.50,13.75,5.00,22.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Shackling,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Disabling,seconds,0.7,0.38,1.02,1.12,0.74,1.50
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Hurtful,seconds,0.23,0.12,0.34,0.38,0.25,0.51
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Disabling,seconds,3.94,0.23,7.65,10.50,3.00,18.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Hurtful,seconds,1.31,0.07,2.55,3.50,1.00,6.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Waterbath,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Stun to neck,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Stun to neck,Fear,Disabling,seconds,2.95,0.17,5.73,7.88,2.25,13.51
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Stun to neck,Fear,Hurtful,seconds,0.98,0.05,1.91,2.63,0.75,4.51
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Stun to neck,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Disabling,seconds,4.13,0.34,7.92,13.13,3.75,22.51
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Hurtful,seconds,1.38,0.12,2.64,4.38,1.25,7.51
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Excruciating,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Disabling,seconds,4.54,0.30,8.78,52.50,15.00,90.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Hurtful,seconds,1.51,0.10,2.92,17.50,5.00,30.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Neck cutting,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Scalding,Fear,Excruciating,seconds,64.2,0.60,127.80,35.00,10.00,60.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Scalding,Fear,Disabling,seconds,64.2,0.60,127.80,35.00,10.00,60.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Scalding,Fear,Hurtful,seconds,0,0.00,0.00,0.00,0.00,0.00
+Broiler (slaughter),Electrial Waterbath: low carcass damage,Psychological,Scalding,Fear,Annoying,seconds,0,0.00,0.00,0.00,0.00,0.00

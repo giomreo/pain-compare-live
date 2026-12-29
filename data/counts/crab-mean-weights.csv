@@ -1,0 +1,9 @@
+species,fao_code,lowest_g,highest_g,weights_from,tonnes_2022,lowest_million_2022,highest_million_2022
+Chinese mitten crab,ERS,80,200,this species,815340,4100,10000
+Green mud crab,YAR,50,739,same genus,154661,210,3100
+Portunus swimcrabs,CRS,100,112,same genus,109036,970,1100
+Indo-Pacific swamp crab,MUD,50,750,this species,96398,130,1900
+Orange mud crab,YLW,50,739,same genus,31776,43,630
+Marine crabs not named,CRA,75,217,same order,27048,120,360
+Mud crabs not named (Scylla),YUX,60,500,this species group,2881,6,48
+All true crabs,,,,,1245513,5600,17000

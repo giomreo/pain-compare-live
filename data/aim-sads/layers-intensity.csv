@@ -1,0 +1,601 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Battery caged hen,Keel bone fractures,Welfare Footprint Institute,1.0,Annoying pain,0.4294366548
+Battery caged hen,Skin wound,Welfare Footprint Institute,1.0,Annoying pain,0.7460528168
+Battery caged hen,Skin wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.6278352018
+Battery caged hen,Vent wound,Welfare Footprint Institute,1.0,Annoying pain,0.2186270223
+Battery caged hen,Vent wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.08931894306
+Battery caged hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.007085498347
+Battery caged hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Early mortality,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Feather removal,Welfare Footprint Institute,1.0,Annoying pain,0.9250726907
+Battery caged hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Annoying pain,0.75
+Battery caged hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Annoying pain,0
+Battery caged hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Annoying pain,1.0
+Battery caged hen,Acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Battery caged hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Battery caged hen,Nest building deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.4722222222
+Battery caged hen,Foraging deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.2
+Battery caged hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Battery caged hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Battery caged hen,Movement restriction,Welfare Footprint Institute,1.0,Annoying pain,1.0
+Battery caged hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.2455499772
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.09756097561
+Battery caged hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.3118862174
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Battery caged hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Battery caged hen,Keel bone fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.5328845219
+Battery caged hen,Skin wound,Welfare Footprint Institute,1.0,Hurtful pain,0.2537142796
+Battery caged hen,Skin wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.3720243895
+Battery caged hen,Vent wound,Welfare Footprint Institute,1.0,Hurtful pain,0.6621275533
+Battery caged hen,Vent wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.6677654314
+Battery caged hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.3406943788
+Battery caged hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Hurtful pain,0.3127548049
+Battery caged hen,Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Battery caged hen,Feather removal,Welfare Footprint Institute,1.0,Hurtful pain,0.07090136435
+Battery caged hen,Mutilations - Beak trimming,AIM staff member,1.0,Hurtful pain,0.0
+Battery caged hen,Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Battery caged hen,Mutilations - Long term pain,AIM staff member,1.0,Hurtful pain,0.0
+Battery caged hen,Acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Battery caged hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Battery caged hen,Nest building deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.3833333333
+Battery caged hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.5277777778
+Battery caged hen,Foraging deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.8
+Battery caged hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.15
+Battery caged hen,Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Battery caged hen,Movement restriction,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.4618895482
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.4634146341
+Battery caged hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Battery caged hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775144
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Battery caged hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.3802281369
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Battery caged hen,Keel bone fractures,Welfare Footprint Institute,1.0,Disabling pain,0.03767882329
+Battery caged hen,Skin wound,Welfare Footprint Institute,1.0,Disabling pain,0.0002329035098
+Battery caged hen,Skin wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.0001404087229
+Battery caged hen,Vent wound,Welfare Footprint Institute,1.0,Disabling pain,0.1192454244
+Battery caged hen,Vent wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.2429156255
+Battery caged hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.625649504
+Battery caged hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Disabling pain,0.4251601631
+Battery caged hen,Early mortality,Welfare Footprint Institute,1.0,Disabling pain,0.9
+Battery caged hen,Feather removal,Welfare Footprint Institute,1.0,Disabling pain,0.004025944979
+Battery caged hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Battery caged hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Battery caged hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Battery caged hen,Nest building deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.6166666667
+Battery caged hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Foraging deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Movement restriction,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.9998233278
+Battery caged hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.2925604747
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.4390243902
+Battery caged hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Battery caged hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.1193362682
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Battery caged hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666667
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Battery caged hen,Keel bone fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Skin wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Skin wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Vent wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Vent wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0265706188
+Battery caged hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Excruciating pain,0.262085032
+Battery caged hen,Early mortality,Welfare Footprint Institute,1.0,Excruciating pain,0.1
+Battery caged hen,Feather removal,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0
+Battery caged hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Battery caged hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Nest building deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Foraging deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Movement restriction,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0001766722024
+Battery caged hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Furnished/enriched cage hen,Keel bone fractures,Welfare Footprint Institute,1.0,Annoying pain,0.4294366548
+Furnished/enriched cage hen,Skin wound,Welfare Footprint Institute,1.0,Annoying pain,0.7460789671
+Furnished/enriched cage hen,Skin wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.6278352018
+Furnished/enriched cage hen,Vent wound,Welfare Footprint Institute,1.0,Annoying pain,0.2186270223
+Furnished/enriched cage hen,Vent wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.08931894306
+Furnished/enriched cage hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.007085498347
+Furnished/enriched cage hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Early mortality,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Feather removal,Welfare Footprint Institute,1.0,Annoying pain,0.9250726907
+Furnished/enriched cage hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Annoying pain,0.75
+Furnished/enriched cage hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Annoying pain,0
+Furnished/enriched cage hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Annoying pain,1.0
+Furnished/enriched cage hen,Acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Furnished/enriched cage hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Furnished/enriched cage hen,Nest building deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.7922437673
+Furnished/enriched cage hen,Foraging deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.4
+Furnished/enriched cage hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.45
+Furnished/enriched cage hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.35
+Furnished/enriched cage hen,Movement restriction,Welfare Footprint Institute,1.0,Annoying pain,0.6
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.2604074402
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.09756097561
+Furnished/enriched cage hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.3118862174
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Furnished/enriched cage hen,Keel bone fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.5328845219
+Furnished/enriched cage hen,Skin wound,Welfare Footprint Institute,1.0,Hurtful pain,0.2536881046
+Furnished/enriched cage hen,Skin wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.3720243895
+Furnished/enriched cage hen,Vent wound,Welfare Footprint Institute,1.0,Hurtful pain,0.6621275533
+Furnished/enriched cage hen,Vent wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.6677654314
+Furnished/enriched cage hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.3406943788
+Furnished/enriched cage hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Hurtful pain,0.3127548049
+Furnished/enriched cage hen,Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Feather removal,Welfare Footprint Institute,1.0,Hurtful pain,0.07090136435
+Furnished/enriched cage hen,Mutilations - Beak trimming,AIM staff member,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Furnished/enriched cage hen,Mutilations - Long term pain,AIM staff member,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Furnished/enriched cage hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Furnished/enriched cage hen,Nest building deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.3833333333
+Furnished/enriched cage hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.2077562327
+Furnished/enriched cage hen,Foraging deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.6
+Furnished/enriched cage hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.05
+Furnished/enriched cage hen,Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Movement restriction,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.4557130204
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.4634146341
+Furnished/enriched cage hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775144
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.3802281369
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Furnished/enriched cage hen,Keel bone fractures,Welfare Footprint Institute,1.0,Disabling pain,0.03767882329
+Furnished/enriched cage hen,Skin wound,Welfare Footprint Institute,1.0,Disabling pain,0.0002329282625
+Furnished/enriched cage hen,Skin wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.0001404087229
+Furnished/enriched cage hen,Vent wound,Welfare Footprint Institute,1.0,Disabling pain,0.1192454244
+Furnished/enriched cage hen,Vent wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.2429156255
+Furnished/enriched cage hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.625649504
+Furnished/enriched cage hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Disabling pain,0.4251601631
+Furnished/enriched cage hen,Early mortality,Welfare Footprint Institute,1.0,Disabling pain,0.9
+Furnished/enriched cage hen,Feather removal,Welfare Footprint Institute,1.0,Disabling pain,0.004025944979
+Furnished/enriched cage hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Furnished/enriched cage hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Furnished/enriched cage hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Furnished/enriched cage hen,Nest building deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.6166666667
+Furnished/enriched cage hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Foraging deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Movement restriction,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.9998233278
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.2838795394
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.4390243902
+Furnished/enriched cage hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.1193362682
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666667
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Furnished/enriched cage hen,Keel bone fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Skin wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Skin wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Vent wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Vent wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Vent wound (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0265706188
+Furnished/enriched cage hen,Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Excruciating pain,0.262085032
+Furnished/enriched cage hen,Early mortality,Welfare Footprint Institute,1.0,Excruciating pain,0.1
+Furnished/enriched cage hen,Feather removal,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Mutilations - Beak trimming,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Mutilations - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0
+Furnished/enriched cage hen,Mutilations - Long term pain,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Furnished/enriched cage hen,Chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Nest building deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Roosting at height deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Foraging deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Sunlight deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Movement restriction,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0001766722024
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Aviary hen (cage-free),Keel bone fractures,Welfare Footprint Institute,1.0,Annoying pain,0.4294366548
+Aviary hen (cage-free),Skin wound,Welfare Footprint Institute,1.0,Annoying pain,0.7462309755
+Aviary hen (cage-free),Skin wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.6278352018
+Aviary hen (cage-free),Vent wound,Welfare Footprint Institute,1.0,Annoying pain,0.2186270223
+Aviary hen (cage-free),Vent wound (infected),Welfare Footprint Institute,1.0,Annoying pain,0.08931894306
+Aviary hen (cage-free),Vent wound (fatal),Welfare Footprint Institute,1.0,Annoying pain,0.007085498347
+Aviary hen (cage-free),Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Feather removal,Welfare Footprint Institute,1.0,Annoying pain,0.9250726907
+Aviary hen (cage-free),Mutilations - Beak trimming,AIM staff member,1.0,Annoying pain,0.75
+Aviary hen (cage-free),Mutilations - Fear,AIM staff member,1.0,Annoying pain,0
+Aviary hen (cage-free),Mutilations - Long term pain,AIM staff member,1.0,Annoying pain,1.0
+Aviary hen (cage-free),Acute peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.122506183
+Aviary hen (cage-free),Chronic peritonitis,Welfare Footprint Institute,1.0,Annoying pain,0.6334101103
+Aviary hen (cage-free),Nest building deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Roosting at height deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.7922437673
+Aviary hen (cage-free),Foraging deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.6
+Aviary hen (cage-free),Dustbathing deprivation,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Aviary hen (cage-free),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Aviary hen (cage-free),Movement restriction,Welfare Footprint Institute,1.0,Annoying pain,0.6
+Aviary hen (cage-free),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Annoying pain,0.2604074402
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Annoying pain,0.09756097561
+Aviary hen (cage-free),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Annoying pain,0.3118862174
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.5
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Annoying pain,0.8
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.1
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Annoying pain,0.0
+Aviary hen (cage-free),Keel bone fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.5328845219
+Aviary hen (cage-free),Skin wound,Welfare Footprint Institute,1.0,Hurtful pain,0.2535803407
+Aviary hen (cage-free),Skin wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.3720243895
+Aviary hen (cage-free),Vent wound,Welfare Footprint Institute,1.0,Hurtful pain,0.6621275533
+Aviary hen (cage-free),Vent wound (infected),Welfare Footprint Institute,1.0,Hurtful pain,0.6677654314
+Aviary hen (cage-free),Vent wound (fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.3406943788
+Aviary hen (cage-free),Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Hurtful pain,0.3127548049
+Aviary hen (cage-free),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Feather removal,Welfare Footprint Institute,1.0,Hurtful pain,0.07090136435
+Aviary hen (cage-free),Mutilations - Beak trimming,AIM staff member,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Aviary hen (cage-free),Mutilations - Long term pain,AIM staff member,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Acute peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.6569661995
+Aviary hen (cage-free),Chronic peritonitis,Welfare Footprint Institute,1.0,Hurtful pain,0.339435083
+Aviary hen (cage-free),Nest building deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.3833333333
+Aviary hen (cage-free),Roosting at height deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.2077562327
+Aviary hen (cage-free),Foraging deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.4
+Aviary hen (cage-free),Dustbathing deprivation,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Movement restriction,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Hurtful pain,0.4557130204
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Hurtful pain,0.4634146341
+Aviary hen (cage-free),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.255187638
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Hurtful pain,0.5687775144
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Hurtful pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.7
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Hurtful pain,0.5
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Hurtful pain,0.3
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Hurtful pain,0.3802281369
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.2
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Hurtful pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Hurtful pain,0.0
+Aviary hen (cage-free),Keel bone fractures,Welfare Footprint Institute,1.0,Disabling pain,0.03767882329
+Aviary hen (cage-free),Skin wound,Welfare Footprint Institute,1.0,Disabling pain,0.000188683758
+Aviary hen (cage-free),Skin wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.0001404087229
+Aviary hen (cage-free),Vent wound,Welfare Footprint Institute,1.0,Disabling pain,0.1192454244
+Aviary hen (cage-free),Vent wound (infected),Welfare Footprint Institute,1.0,Disabling pain,0.2429156255
+Aviary hen (cage-free),Vent wound (fatal),Welfare Footprint Institute,1.0,Disabling pain,0.625649504
+Aviary hen (cage-free),Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Disabling pain,0.4251601631
+Aviary hen (cage-free),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Aviary hen (cage-free),Feather removal,Welfare Footprint Institute,1.0,Disabling pain,0.004025944979
+Aviary hen (cage-free),Mutilations - Beak trimming,AIM staff member,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Mutilations - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Aviary hen (cage-free),Mutilations - Long term pain,AIM staff member,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Acute peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.2168178071
+Aviary hen (cage-free),Chronic peritonitis,Welfare Footprint Institute,1.0,Disabling pain,0.02715480664
+Aviary hen (cage-free),Nest building deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.6166666667
+Aviary hen (cage-free),Roosting at height deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Foraging deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Dustbathing deprivation,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Movement restriction,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Disabling pain,0.9998868074
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Disabling pain,0.2838795394
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Disabling pain,0.4390243902
+Aviary hen (cage-free),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.744812362
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Disabling pain,0.1193362682
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Disabling pain,0.25
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.3
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Disabling pain,0.5
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Disabling pain,0.95
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Disabling pain,0.6197718631
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Disabling pain,0.3666666667
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.7
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Disabling pain,0.75
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Disabling pain,0.5
+Aviary hen (cage-free),Keel bone fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Skin wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Skin wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Vent wound,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Vent wound (infected),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Vent wound (fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0265706188
+Aviary hen (cage-free),Fatal cannibalistic attack,Welfare Footprint Institute,1.0,Excruciating pain,0.262085032
+Aviary hen (cage-free),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Aviary hen (cage-free),Feather removal,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Mutilations - Beak trimming,AIM staff member,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Mutilations - Fear,AIM staff member,1.0,Excruciating pain,0
+Aviary hen (cage-free),Mutilations - Long term pain,AIM staff member,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Acute peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.003709810387
+Aviary hen (cage-free),Chronic peritonitis,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Nest building deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Roosting at height deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Foraging deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Dustbathing deprivation,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Movement restriction,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.0001131925972
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Depopulation and transport - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Welfare Footprint Institute,1.0,Excruciating pain,0.05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Welfare Footprint Institute,1.0,Excruciating pain,0.6333333333
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Welfare Footprint Institute,1.0,Excruciating pain,0.5
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,1.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Welfare Footprint Institute,1.0,Excruciating pain,0.0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Welfare Footprint Institute,1.0,Excruciating pain,0.5

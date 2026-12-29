@@ -1,0 +1,4 @@
+scenario_name,issue,field,input,a,b,how,sheet_formula
+Battery caged hen,Early mortality,p,mortality,0.9999999999999999,6.938893903907228e-18,sheet formula,=Scenarios!B2
+Furnished/enriched cage hen,Early mortality,p,mortality,1.0,0.0,sheet formula,=Scenarios!B3
+Aviary hen (cage-free),Early mortality,p,mortality,1.0,0.0,sheet formula,=Scenarios!B4

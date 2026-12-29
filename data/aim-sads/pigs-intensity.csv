@@ -1,0 +1,857 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Piglets (HIC),Skin wound (Moderate),AIM staff member,1.0,Annoying pain,0.7460528168
+Piglets (HIC),Skin wound (Severe),AIM staff member,1.0,Annoying pain,0.6278352018
+Piglets (HIC),Suckling deprivation,AIM staff member,1.0,Annoying pain,0.4722222222
+Piglets (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Annoying pain,0.35
+Piglets (HIC),Social deprivation,AIM staff member,1.0,Annoying pain,0.35
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Annoying pain,0.11875
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Annoying pain,0.2785714286
+Piglets (HIC),Scouring (Moderate),AIM staff member,1.0,Annoying pain,0.5
+Piglets (HIC),Scouring (Severe),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Fear,AIM staff member,1.0,Annoying pain,0
+Piglets (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Annoying pain,0.5
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Annoying pain,0.1
+Piglets (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Annoying pain,0.06976744186
+Piglets (HIC),Lameness (Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Piglets (HIC),Lameness (Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Piglets (HIC),Lameness (Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Piglets (HIC),Respiratory problems,AIM staff member,1.0,Annoying pain,0.5
+Piglets (HIC),Bursitis (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Bursitis (Severe),AIM staff member,1.0,Annoying pain,0.5
+Piglets (HIC),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Piglets (HIC),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Annoying pain,0.2
+Piglets (HIC),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Piglets (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Heat stress,AIM staff member,1.0,Annoying pain,0.15
+Piglets (HIC),Chronic hunger,AIM staff member,1.0,Annoying pain,0.1
+Piglets (HIC),Rectal prolapse,AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Transport - Heat stress,AIM staff member,1.0,Annoying pain,0.3118862174
+Piglets (HIC),Transport - Death,AIM staff member,1.0,Annoying pain,0.1
+Piglets (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Annoying pain,0
+Piglets (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Annoying pain,0.3118862174
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0
+Piglets (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0.0
+Piglets (HIC),Skin wound (Moderate),AIM staff member,1.0,Hurtful pain,0.2537142796
+Piglets (HIC),Skin wound (Severe),AIM staff member,1.0,Hurtful pain,0.3720243895
+Piglets (HIC),Suckling deprivation,AIM staff member,1.0,Hurtful pain,0.5277777778
+Piglets (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Hurtful pain,0.15
+Piglets (HIC),Social deprivation,AIM staff member,1.0,Hurtful pain,0.15
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Hurtful pain,0.525
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Hurtful pain,0.6
+Piglets (HIC),Scouring (Moderate),AIM staff member,1.0,Hurtful pain,0.5
+Piglets (HIC),Scouring (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Piglets (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Hurtful pain,0.5
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Hurtful pain,1.0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Hurtful pain,0.9473684211
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Hurtful pain,0.9
+Piglets (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Lameness (Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Piglets (HIC),Lameness (Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Piglets (HIC),Lameness (Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Piglets (HIC),Respiratory problems,AIM staff member,1.0,Hurtful pain,0.5
+Piglets (HIC),Bursitis (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Bursitis (Severe),AIM staff member,1.0,Hurtful pain,0.5
+Piglets (HIC),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Piglets (HIC),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Hurtful pain,0.8
+Piglets (HIC),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Hurtful pain,1.0
+Piglets (HIC),Heat stress,AIM staff member,1.0,Hurtful pain,0.7
+Piglets (HIC),Chronic hunger,AIM staff member,1.0,Hurtful pain,0.8
+Piglets (HIC),Rectal prolapse,AIM staff member,1.0,Hurtful pain,0.5
+Piglets (HIC),Transport - Heat stress,AIM staff member,1.0,Hurtful pain,0.5687775144
+Piglets (HIC),Transport - Death,AIM staff member,1.0,Hurtful pain,0.2
+Piglets (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Hurtful pain,0
+Piglets (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Hurtful pain,0.5687775144
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.75
+Piglets (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (HIC),Skin wound (Moderate),AIM staff member,1.0,Disabling pain,0.0002329035098
+Piglets (HIC),Skin wound (Severe),AIM staff member,1.0,Disabling pain,0.0001404087229
+Piglets (HIC),Suckling deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Disabling pain,0
+Piglets (HIC),Social deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Disabling pain,0.33125
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Disabling pain,0.1214285714
+Piglets (HIC),Scouring (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Scouring (Severe),AIM staff member,1.0,Disabling pain,1.0
+Piglets (HIC),Mutilations - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Piglets (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Disabling pain,1.0
+Piglets (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Disabling pain,1.0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Disabling pain,0.05263157895
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Disabling pain,0.9302790698
+Piglets (HIC),Lameness (Moderate),AIM staff member,1.0,Disabling pain,0
+Piglets (HIC),Lameness (Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Piglets (HIC),Lameness (Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Piglets (HIC),Respiratory problems,AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Bursitis (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Bursitis (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Piglets (HIC),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Piglets (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (HIC),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Heat stress,AIM staff member,1.0,Disabling pain,0.15
+Piglets (HIC),Chronic hunger,AIM staff member,1.0,Disabling pain,0.1
+Piglets (HIC),Rectal prolapse,AIM staff member,1.0,Disabling pain,0.5
+Piglets (HIC),Transport - Heat stress,AIM staff member,1.0,Disabling pain,0.1193362682
+Piglets (HIC),Transport - Death,AIM staff member,1.0,Disabling pain,0.7
+Piglets (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Disabling pain,0.5
+Piglets (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Disabling pain,0.1193362682
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.25
+Piglets (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.0
+Piglets (HIC),Skin wound (Moderate),AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Skin wound (Severe),AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Suckling deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Social deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Excruciating pain,0.025
+Piglets (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Scouring (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Scouring (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Fear,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Excruciating pain,1.0
+Piglets (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Excruciating pain,1.0
+Piglets (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Lameness (Moderate),AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Lameness (Severe),AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Lameness (Extreme),AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Respiratory problems,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Bursitis (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Bursitis (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Piglets (HIC),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Piglets (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Heat stress,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Chronic hunger,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Rectal prolapse,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (HIC),Transport - Heat stress,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Transport - Death,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Excruciating pain,0.5
+Piglets (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,0
+Piglets (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,1.0
+Piglets (mutilations banned),Skin wound (Moderate),AIM staff member,1.0,Annoying pain,0.7460528168
+Piglets (mutilations banned),Skin wound (Severe),AIM staff member,1.0,Annoying pain,0.6278352018
+Piglets (mutilations banned),Suckling deprivation,AIM staff member,1.0,Annoying pain,0.4722222222
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Annoying pain,0.35
+Piglets (mutilations banned),Social deprivation,AIM staff member,1.0,Annoying pain,0.35
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Annoying pain,0.11875
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Annoying pain,0.2785714286
+Piglets (mutilations banned),Scouring (Moderate),AIM staff member,1.0,Annoying pain,0.5
+Piglets (mutilations banned),Scouring (Severe),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Fear,AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Annoying pain,0.1
+Piglets (mutilations banned),Tail biting - Biting (Severe),AIM staff member,1.0,Annoying pain,1.0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Annoying pain,0.06976744186
+Piglets (mutilations banned),Lameness (Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Piglets (mutilations banned),Lameness (Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Piglets (mutilations banned),Lameness (Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Piglets (mutilations banned),Respiratory problems,AIM staff member,1.0,Annoying pain,0.5
+Piglets (mutilations banned),Bursitis (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (mutilations banned),Bursitis (Severe),AIM staff member,1.0,Annoying pain,0.5
+Piglets (mutilations banned),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Piglets (mutilations banned),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Foraging/rooting deprivation,AIM staff member,1.0,Annoying pain,0.2
+Piglets (mutilations banned),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Piglets (mutilations banned),Gastric ulcer (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Piglets (mutilations banned),Gastric ulcer (Severe),AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Heat stress,AIM staff member,1.0,Annoying pain,0.15
+Piglets (mutilations banned),Chronic hunger,AIM staff member,1.0,Annoying pain,0.1
+Piglets (mutilations banned),Rectal prolapse,AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Transport - Heat stress,AIM staff member,1.0,Annoying pain,0.3118862174
+Piglets (mutilations banned),Transport - Death,AIM staff member,1.0,Annoying pain,0.1
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Annoying pain,0
+Piglets (mutilations banned),Slaughter - CO2 stunning,AIM staff member,1.0,Annoying pain,0.3118862174
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0.0
+Piglets (mutilations banned),Skin wound (Moderate),AIM staff member,1.0,Hurtful pain,0.2537142796
+Piglets (mutilations banned),Skin wound (Severe),AIM staff member,1.0,Hurtful pain,0.3720243895
+Piglets (mutilations banned),Suckling deprivation,AIM staff member,1.0,Hurtful pain,0.5277777778
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Hurtful pain,0.15
+Piglets (mutilations banned),Social deprivation,AIM staff member,1.0,Hurtful pain,0.15
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Hurtful pain,0.525
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Hurtful pain,0.6
+Piglets (mutilations banned),Scouring (Moderate),AIM staff member,1.0,Hurtful pain,0.5
+Piglets (mutilations banned),Scouring (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Hurtful pain,0.9
+Piglets (mutilations banned),Tail biting - Biting (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Lameness (Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Piglets (mutilations banned),Lameness (Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Piglets (mutilations banned),Lameness (Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Piglets (mutilations banned),Respiratory problems,AIM staff member,1.0,Hurtful pain,0.5
+Piglets (mutilations banned),Bursitis (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Bursitis (Severe),AIM staff member,1.0,Hurtful pain,0.5
+Piglets (mutilations banned),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Piglets (mutilations banned),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Foraging/rooting deprivation,AIM staff member,1.0,Hurtful pain,0.8
+Piglets (mutilations banned),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Severe),AIM staff member,1.0,Hurtful pain,1.0
+Piglets (mutilations banned),Heat stress,AIM staff member,1.0,Hurtful pain,0.7
+Piglets (mutilations banned),Chronic hunger,AIM staff member,1.0,Hurtful pain,0.8
+Piglets (mutilations banned),Rectal prolapse,AIM staff member,1.0,Hurtful pain,0.5
+Piglets (mutilations banned),Transport - Heat stress,AIM staff member,1.0,Hurtful pain,0.5687775144
+Piglets (mutilations banned),Transport - Death,AIM staff member,1.0,Hurtful pain,0.2
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Hurtful pain,0
+Piglets (mutilations banned),Slaughter - CO2 stunning,AIM staff member,1.0,Hurtful pain,0.5687775144
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.75
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.0
+Piglets (mutilations banned),Skin wound (Moderate),AIM staff member,1.0,Disabling pain,0.0002329035098
+Piglets (mutilations banned),Skin wound (Severe),AIM staff member,1.0,Disabling pain,0.0001404087229
+Piglets (mutilations banned),Suckling deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Disabling pain,0
+Piglets (mutilations banned),Social deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Disabling pain,0.33125
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Disabling pain,0.1214285714
+Piglets (mutilations banned),Scouring (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Scouring (Severe),AIM staff member,1.0,Disabling pain,1.0
+Piglets (mutilations banned),Mutilations - Fear,AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Disabling pain,0.9302790698
+Piglets (mutilations banned),Lameness (Moderate),AIM staff member,1.0,Disabling pain,0
+Piglets (mutilations banned),Lameness (Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Piglets (mutilations banned),Lameness (Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Piglets (mutilations banned),Respiratory problems,AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Bursitis (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Bursitis (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Piglets (mutilations banned),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Piglets (mutilations banned),Foraging/rooting deprivation,AIM staff member,1.0,Disabling pain,0
+Piglets (mutilations banned),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Severe),AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Heat stress,AIM staff member,1.0,Disabling pain,0.15
+Piglets (mutilations banned),Chronic hunger,AIM staff member,1.0,Disabling pain,0.1
+Piglets (mutilations banned),Rectal prolapse,AIM staff member,1.0,Disabling pain,0.5
+Piglets (mutilations banned),Transport - Heat stress,AIM staff member,1.0,Disabling pain,0.1193362682
+Piglets (mutilations banned),Transport - Death,AIM staff member,1.0,Disabling pain,0.7
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Disabling pain,0.5
+Piglets (mutilations banned),Slaughter - CO2 stunning,AIM staff member,1.0,Disabling pain,0.1193362682
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.25
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.0
+Piglets (mutilations banned),Skin wound (Moderate),AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Skin wound (Severe),AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Suckling deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Social deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Excruciating pain,0.025
+Piglets (mutilations banned),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Scouring (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Scouring (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Fear,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Tail biting - Biting (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Lameness (Moderate),AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Lameness (Severe),AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Lameness (Extreme),AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Respiratory problems,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Bursitis (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Bursitis (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Piglets (mutilations banned),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Piglets (mutilations banned),Foraging/rooting deprivation,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Gastric ulcer (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Heat stress,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Chronic hunger,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Rectal prolapse,AIM staff member,1.0,Excruciating pain,0.0
+Piglets (mutilations banned),Transport - Heat stress,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Transport - Death,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Excruciating pain,0.5
+Piglets (mutilations banned),Slaughter - CO2 stunning,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,0
+Piglets (mutilations banned),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,1.0
+Sows (HIC),Skin wound (Moderate),AIM staff member,1.0,Annoying pain,0.7460528168
+Sows (HIC),Skin wound (Severe),AIM staff member,1.0,Annoying pain,0.6278352018
+Sows (HIC),Suckling deprivation,AIM staff member,1.0,Annoying pain,0.4722222222
+Sows (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Annoying pain,0.35
+Sows (HIC),Social deprivation,AIM staff member,1.0,Annoying pain,0.35
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Annoying pain,0.11875
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Annoying pain,0.2785714286
+Sows (HIC),Scouring (Moderate),AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Scouring (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Fear,AIM staff member,1.0,Annoying pain,0
+Sows (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Annoying pain,0.1
+Sows (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Lameness (Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Sows (HIC),Lameness (Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Sows (HIC),Lameness (Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Sows (HIC),Respiratory problems,AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Bursitis (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Bursitis (Severe),AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Sows (HIC),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Annoying pain,0.2
+Sows (HIC),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Sows (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Heat stress,AIM staff member,1.0,Annoying pain,0.15
+Sows (HIC),Chronic hunger,AIM staff member,1.0,Annoying pain,0.1
+Sows (HIC),Rectal prolapse,AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Movement restriction (Sow stalls),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Movement restriction (Farrowing crates),AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Nesting deprivation,AIM staff member,1.0,Annoying pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Annoying pain,0.2
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Annoying pain,0.2
+Sows (HIC),Chronic hunger (Sow),AIM staff member,1.0,Annoying pain,0.1
+Sows (HIC),Pressure sores,AIM staff member,1.0,Annoying pain,0.6278352018
+Sows (HIC),Bursitis (Sow - Moderate),AIM staff member,1.0,Annoying pain,1
+Sows (HIC),Bursitis (Sow - Severe),AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Constipation,AIM staff member,1.0,Annoying pain,1.0
+Sows (HIC),Diarrhea,AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Lameness (Sow - Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Sows (HIC),Lameness (Sow - Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Sows (HIC),Lameness (Sow - Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Sows (HIC),Mastitis,AIM staff member,1.0,Annoying pain,0.08931894306
+Sows (HIC),Maternal bond break,AIM staff member,1.0,Annoying pain,0.4722222222
+Sows (HIC),Social deprivation (Sow - time in cages),AIM staff member,1.0,Annoying pain,0.35
+Sows (HIC),Respiratory problems (Sow),AIM staff member,1.0,Annoying pain,0.5
+Sows (HIC),Urinary tract infection,AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Transport - Heat stress,AIM staff member,1.0,Annoying pain,0.3118862174
+Sows (HIC),Transport - Death,AIM staff member,1.0,Annoying pain,0.1
+Sows (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Annoying pain,0
+Sows (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Annoying pain,0.3118862174
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0
+Sows (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0.0
+Sows (HIC),Skin wound (Moderate),AIM staff member,1.0,Hurtful pain,0.2537142796
+Sows (HIC),Skin wound (Severe),AIM staff member,1.0,Hurtful pain,0.3720243895
+Sows (HIC),Suckling deprivation,AIM staff member,1.0,Hurtful pain,0.5277777778
+Sows (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Hurtful pain,0.15
+Sows (HIC),Social deprivation,AIM staff member,1.0,Hurtful pain,0.15
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Hurtful pain,0.525
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Hurtful pain,0.6
+Sows (HIC),Scouring (Moderate),AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Scouring (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Sows (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Hurtful pain,1.0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Hurtful pain,0.9473684211
+Sows (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Hurtful pain,0.9
+Sows (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Lameness (Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Sows (HIC),Lameness (Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Sows (HIC),Lameness (Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Sows (HIC),Respiratory problems,AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Bursitis (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Bursitis (Severe),AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Sows (HIC),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Hurtful pain,0.8
+Sows (HIC),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Hurtful pain,1.0
+Sows (HIC),Heat stress,AIM staff member,1.0,Hurtful pain,0.7
+Sows (HIC),Chronic hunger,AIM staff member,1.0,Hurtful pain,0.8
+Sows (HIC),Rectal prolapse,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Movement restriction (Sow stalls),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Movement restriction (Farrowing crates),AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Nesting deprivation,AIM staff member,1.0,Hurtful pain,0.3833333333
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Hurtful pain,0.8
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Hurtful pain,0.8
+Sows (HIC),Chronic hunger (Sow),AIM staff member,1.0,Hurtful pain,0.8
+Sows (HIC),Pressure sores,AIM staff member,1.0,Hurtful pain,0.3720243895
+Sows (HIC),Bursitis (Sow - Moderate),AIM staff member,1.0,Hurtful pain,0
+Sows (HIC),Bursitis (Sow - Severe),AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Constipation,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Diarrhea,AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Lameness (Sow - Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Sows (HIC),Lameness (Sow - Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Sows (HIC),Lameness (Sow - Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Sows (HIC),Mastitis,AIM staff member,1.0,Hurtful pain,0.6677654314
+Sows (HIC),Maternal bond break,AIM staff member,1.0,Hurtful pain,0.5277777778
+Sows (HIC),Social deprivation (Sow - time in cages),AIM staff member,1.0,Hurtful pain,0.15
+Sows (HIC),Respiratory problems (Sow),AIM staff member,1.0,Hurtful pain,0.5
+Sows (HIC),Urinary tract infection,AIM staff member,1.0,Hurtful pain,1.0
+Sows (HIC),Transport - Heat stress,AIM staff member,1.0,Hurtful pain,0.5687775144
+Sows (HIC),Transport - Death,AIM staff member,1.0,Hurtful pain,0.2
+Sows (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Hurtful pain,0
+Sows (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Hurtful pain,0.5687775144
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.75
+Sows (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.0
+Sows (HIC),Skin wound (Moderate),AIM staff member,1.0,Disabling pain,0.0002329035098
+Sows (HIC),Skin wound (Severe),AIM staff member,1.0,Disabling pain,0.0001404087229
+Sows (HIC),Suckling deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Social deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Disabling pain,0.33125
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Disabling pain,0.1214285714
+Sows (HIC),Scouring (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Scouring (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Sows (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Disabling pain,1.0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Disabling pain,0.05263157895
+Sows (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Lameness (Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Lameness (Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Sows (HIC),Lameness (Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Sows (HIC),Respiratory problems,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Bursitis (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Bursitis (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Sows (HIC),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Sows (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Heat stress,AIM staff member,1.0,Disabling pain,0.15
+Sows (HIC),Chronic hunger,AIM staff member,1.0,Disabling pain,0.1
+Sows (HIC),Rectal prolapse,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Movement restriction (Sow stalls),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Movement restriction (Farrowing crates),AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Nesting deprivation,AIM staff member,1.0,Disabling pain,0.6166666667
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Chronic hunger (Sow),AIM staff member,1.0,Disabling pain,0.1
+Sows (HIC),Pressure sores,AIM staff member,1.0,Disabling pain,0.0001404087229
+Sows (HIC),Bursitis (Sow - Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Bursitis (Sow - Severe),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Constipation,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Diarrhea,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Lameness (Sow - Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Lameness (Sow - Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Sows (HIC),Lameness (Sow - Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Sows (HIC),Mastitis,AIM staff member,1.0,Disabling pain,0.2429156255
+Sows (HIC),Maternal bond break,AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Social deprivation (Sow - time in cages),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Respiratory problems (Sow),AIM staff member,1.0,Disabling pain,0
+Sows (HIC),Urinary tract infection,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Transport - Heat stress,AIM staff member,1.0,Disabling pain,0.1193362682
+Sows (HIC),Transport - Death,AIM staff member,1.0,Disabling pain,0.7
+Sows (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Disabling pain,0.5
+Sows (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Disabling pain,0.1193362682
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.25
+Sows (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.0
+Sows (HIC),Skin wound (Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Skin wound (Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Suckling deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Social deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Excruciating pain,0.025
+Sows (HIC),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Scouring (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Scouring (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Fear,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Mutilations - Castration (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Castration (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Excruciating pain,1.0
+Sows (HIC),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Tail biting - Biting (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Tail biting - Biting (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Lameness (Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Lameness (Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Lameness (Extreme),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Respiratory problems,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Bursitis (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Bursitis (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Sows (HIC),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Sows (HIC),Foraging/rooting deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Gastric ulcer (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Gastric ulcer (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Heat stress,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Chronic hunger,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Rectal prolapse,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Movement restriction (Sow stalls),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Movement restriction (Farrowing crates),AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Nesting deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Chronic hunger (Sow),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Pressure sores,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Bursitis (Sow - Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Bursitis (Sow - Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Constipation,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Diarrhea,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Lameness (Sow - Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Lameness (Sow - Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Lameness (Sow - Extreme),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Mastitis,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Maternal bond break,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Social deprivation (Sow - time in cages),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Respiratory problems (Sow),AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Urinary tract infection,AIM staff member,1.0,Excruciating pain,0.0
+Sows (HIC),Transport - Heat stress,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Transport - Death,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Excruciating pain,0.5
+Sows (HIC),Slaughter - CO2 stunning,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,0
+Sows (HIC),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,1.0
+Sows (Crate free),Skin wound (Moderate),AIM staff member,1.0,Annoying pain,0.7460528168
+Sows (Crate free),Skin wound (Severe),AIM staff member,1.0,Annoying pain,0.6278352018
+Sows (Crate free),Suckling deprivation,AIM staff member,1.0,Annoying pain,0.4722222222
+Sows (Crate free),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Annoying pain,0.35
+Sows (Crate free),Social deprivation,AIM staff member,1.0,Annoying pain,0.35
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Annoying pain,0.11875
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Annoying pain,0.2785714286
+Sows (Crate free),Scouring (Moderate),AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Scouring (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Fear,AIM staff member,1.0,Annoying pain,0
+Sows (Crate free),Mutilations - Castration (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Castration (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Tail biting - Biting (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Annoying pain,0.1
+Sows (Crate free),Tail biting - Biting (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Lameness (Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Sows (Crate free),Lameness (Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Sows (Crate free),Lameness (Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Sows (Crate free),Respiratory problems,AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Bursitis (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Bursitis (Severe),AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Crowding,AIM staff member,1.0,Annoying pain,0.6749875
+Sows (Crate free),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Foraging/rooting deprivation,AIM staff member,1.0,Annoying pain,0.2
+Sows (Crate free),Sunlight deprivation,AIM staff member,1.0,Annoying pain,0.35
+Sows (Crate free),Gastric ulcer (Moderate),AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Gastric ulcer (Severe),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Heat stress,AIM staff member,1.0,Annoying pain,0.15
+Sows (Crate free),Chronic hunger,AIM staff member,1.0,Annoying pain,0.1
+Sows (Crate free),Rectal prolapse,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Movement restriction (Sow stalls),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Movement restriction (Farrowing crates),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Nesting deprivation,AIM staff member,1.0,Annoying pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Annoying pain,0.2
+Sows (Crate free),Chronic hunger (Sow),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Pressure sores,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Bursitis (Sow - Moderate),AIM staff member,1.0,Annoying pain,1
+Sows (Crate free),Bursitis (Sow - Severe),AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Constipation,AIM staff member,1.0,Annoying pain,1.0
+Sows (Crate free),Diarrhea,AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Lameness (Sow - Moderate),AIM staff member,1.0,Annoying pain,0.5095659623
+Sows (Crate free),Lameness (Sow - Severe),AIM staff member,1.0,Annoying pain,0.1780412177
+Sows (Crate free),Lameness (Sow - Extreme),AIM staff member,1.0,Annoying pain,0.1036144578
+Sows (Crate free),Mastitis,AIM staff member,1.0,Annoying pain,0.08931894306
+Sows (Crate free),Maternal bond break,AIM staff member,1.0,Annoying pain,0.4722222222
+Sows (Crate free),Social deprivation (Sow - time in cages),AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Respiratory problems (Sow),AIM staff member,1.0,Annoying pain,0.5
+Sows (Crate free),Urinary tract infection,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Transport - Heat stress,AIM staff member,1.0,Annoying pain,0.3118862174
+Sows (Crate free),Transport - Death,AIM staff member,1.0,Annoying pain,0.1
+Sows (Crate free),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Annoying pain,0
+Sows (Crate free),Slaughter - CO2 stunning,AIM staff member,1.0,Annoying pain,0.3118862174
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0
+Sows (Crate free),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Annoying pain,0.0
+Sows (Crate free),Skin wound (Moderate),AIM staff member,1.0,Hurtful pain,0.2537142796
+Sows (Crate free),Skin wound (Severe),AIM staff member,1.0,Hurtful pain,0.3720243895
+Sows (Crate free),Suckling deprivation,AIM staff member,1.0,Hurtful pain,0.5277777778
+Sows (Crate free),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Hurtful pain,0.15
+Sows (Crate free),Social deprivation,AIM staff member,1.0,Hurtful pain,0.15
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Hurtful pain,0.525
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Hurtful pain,0.6
+Sows (Crate free),Scouring (Moderate),AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Scouring (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Sows (Crate free),Mutilations - Castration (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Castration (Acute pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Hurtful pain,1.0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Hurtful pain,0.9473684211
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Tail biting - Biting (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Hurtful pain,0.9
+Sows (Crate free),Tail biting - Biting (Severe),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Lameness (Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Sows (Crate free),Lameness (Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Sows (Crate free),Lameness (Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Sows (Crate free),Respiratory problems,AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Bursitis (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Bursitis (Severe),AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Crowding,AIM staff member,1.0,Hurtful pain,0.325
+Sows (Crate free),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Foraging/rooting deprivation,AIM staff member,1.0,Hurtful pain,0.8
+Sows (Crate free),Sunlight deprivation,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Gastric ulcer (Moderate),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Gastric ulcer (Severe),AIM staff member,1.0,Hurtful pain,1.0
+Sows (Crate free),Heat stress,AIM staff member,1.0,Hurtful pain,0.7
+Sows (Crate free),Chronic hunger,AIM staff member,1.0,Hurtful pain,0.8
+Sows (Crate free),Rectal prolapse,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Movement restriction (Sow stalls),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Movement restriction (Farrowing crates),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Nesting deprivation,AIM staff member,1.0,Hurtful pain,0.3833333333
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Hurtful pain,0.8
+Sows (Crate free),Chronic hunger (Sow),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Pressure sores,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Bursitis (Sow - Moderate),AIM staff member,1.0,Hurtful pain,0
+Sows (Crate free),Bursitis (Sow - Severe),AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Constipation,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Diarrhea,AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Lameness (Sow - Moderate),AIM staff member,1.0,Hurtful pain,0.2404340377
+Sows (Crate free),Lameness (Sow - Severe),AIM staff member,1.0,Hurtful pain,0.5672639956
+Sows (Crate free),Lameness (Sow - Extreme),AIM staff member,1.0,Hurtful pain,0.2718072289
+Sows (Crate free),Mastitis,AIM staff member,1.0,Hurtful pain,0.6677654314
+Sows (Crate free),Maternal bond break,AIM staff member,1.0,Hurtful pain,0.5277777778
+Sows (Crate free),Social deprivation (Sow - time in cages),AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Respiratory problems (Sow),AIM staff member,1.0,Hurtful pain,0.5
+Sows (Crate free),Urinary tract infection,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Transport - Heat stress,AIM staff member,1.0,Hurtful pain,0.5687775144
+Sows (Crate free),Transport - Death,AIM staff member,1.0,Hurtful pain,0.2
+Sows (Crate free),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Hurtful pain,0
+Sows (Crate free),Slaughter - CO2 stunning,AIM staff member,1.0,Hurtful pain,0.5687775144
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.75
+Sows (Crate free),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Hurtful pain,0.0
+Sows (Crate free),Skin wound (Moderate),AIM staff member,1.0,Disabling pain,0.0002329035098
+Sows (Crate free),Skin wound (Severe),AIM staff member,1.0,Disabling pain,0.0001404087229
+Sows (Crate free),Suckling deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Social deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Disabling pain,0.33125
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Disabling pain,0.1214285714
+Sows (Crate free),Scouring (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Scouring (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Sows (Crate free),Mutilations - Castration (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Castration (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Disabling pain,1.0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Disabling pain,0.05263157895
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Tail biting - Biting (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Tail biting - Biting (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Lameness (Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Lameness (Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Sows (Crate free),Lameness (Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Sows (Crate free),Respiratory problems,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Bursitis (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Bursitis (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Crowding,AIM staff member,1.0,Disabling pain,6.25e-06
+Sows (Crate free),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Sows (Crate free),Foraging/rooting deprivation,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Sunlight deprivation,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Gastric ulcer (Moderate),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Gastric ulcer (Severe),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Heat stress,AIM staff member,1.0,Disabling pain,0.15
+Sows (Crate free),Chronic hunger,AIM staff member,1.0,Disabling pain,0.1
+Sows (Crate free),Rectal prolapse,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Movement restriction (Sow stalls),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Movement restriction (Farrowing crates),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Nesting deprivation,AIM staff member,1.0,Disabling pain,0.6166666667
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Chronic hunger (Sow),AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Pressure sores,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Bursitis (Sow - Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Bursitis (Sow - Severe),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Constipation,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Diarrhea,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Lameness (Sow - Moderate),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Lameness (Sow - Severe),AIM staff member,1.0,Disabling pain,0.2546947868
+Sows (Crate free),Lameness (Sow - Extreme),AIM staff member,1.0,Disabling pain,0.6245783133
+Sows (Crate free),Mastitis,AIM staff member,1.0,Disabling pain,0.2429156255
+Sows (Crate free),Maternal bond break,AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Social deprivation (Sow - time in cages),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Respiratory problems (Sow),AIM staff member,1.0,Disabling pain,0
+Sows (Crate free),Urinary tract infection,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Transport - Heat stress,AIM staff member,1.0,Disabling pain,0.1193362682
+Sows (Crate free),Transport - Death,AIM staff member,1.0,Disabling pain,0.7
+Sows (Crate free),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Disabling pain,0.5
+Sows (Crate free),Slaughter - CO2 stunning,AIM staff member,1.0,Disabling pain,0.1193362682
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.25
+Sows (Crate free),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Disabling pain,0.0
+Sows (Crate free),Skin wound (Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Skin wound (Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Suckling deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Improper conditions for maternal behavior/interaction,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Social deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Post Weaning Multi-Systemic Syndrome,AIM staff member,1.0,Excruciating pain,0.025
+Sows (Crate free),Porcine Reproductive and Respiratory Syndrome,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Scouring (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Scouring (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Fear,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Mutilations - Castration (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Castration (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Castration (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Procedure),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Tooth clipping (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Procedure),AIM staff member,1.0,Excruciating pain,1.0
+Sows (Crate free),Mutilations - Tail docking (Acute pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Mutilations - Tail docking (Longer term pain),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Tail biting - Biting (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from moderate tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Tail biting - Biting (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Tail biting - Longer term pain from severe tail biting,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Lameness (Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Lameness (Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Lameness (Extreme),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Respiratory problems,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Bursitis (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Bursitis (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Crowding,AIM staff member,1.0,Excruciating pain,6.25e-06
+Sows (Crate free),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Sows (Crate free),Foraging/rooting deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Sunlight deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Gastric ulcer (Moderate),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Gastric ulcer (Severe),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Heat stress,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Chronic hunger,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Rectal prolapse,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Movement restriction (Sow stalls),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Movement restriction (Farrowing crates),AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Nesting deprivation,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time in cages),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Foraging/rooting deprivation (Sow - time out of cages),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Chronic hunger (Sow),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Pressure sores,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Bursitis (Sow - Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Bursitis (Sow - Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Constipation,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Diarrhea,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Moderate),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Severe),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Lameness (Sow - Extreme),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Mastitis,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Maternal bond break,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Social deprivation (Sow - time in cages),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Respiratory problems (Sow),AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Urinary tract infection,AIM staff member,1.0,Excruciating pain,0.0
+Sows (Crate free),Transport - Heat stress,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Transport - Death,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Slaughter - Fear - CO2 stunning,AIM staff member,1.0,Excruciating pain,0.5
+Sows (Crate free),Slaughter - CO2 stunning,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Slaughter - Fear - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,0
+Sows (Crate free),Slaughter - Electric/bolt stunning,AIM staff member,1.0,Excruciating pain,1.0

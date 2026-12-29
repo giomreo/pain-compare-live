@@ -1,0 +1,41 @@
+scenario_name,issue,metric,value
+Farmed silkworm larvae,Disease - Flacherie,Annoying pain,0
+Farmed silkworm larvae,Disease - Grasserie,Annoying pain,0.118575
+Farmed silkworm larvae,Disease - Muscardine,Annoying pain,0.003565
+Farmed silkworm larvae,Disease - Pebrine,Annoying pain,0.008525
+Farmed silkworm larvae,Pest - Uzi flies,Annoying pain,0
+Farmed silkworm larvae,Pest - Dermestid beetle,Annoying pain,0
+Farmed silkworm larvae,Hunger and thirst,Annoying pain,0.501703797
+Farmed silkworm larvae,Suffocation,Annoying pain,0.0013125
+Farmed silkworm larvae,Cannibalism,Annoying pain,0
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,Annoying pain,0
+Farmed silkworm larvae,Disease - Flacherie,Hurtful pain,0.79515
+Farmed silkworm larvae,Disease - Grasserie,Hurtful pain,0.355725
+Farmed silkworm larvae,Disease - Muscardine,Hurtful pain,0.003565
+Farmed silkworm larvae,Disease - Pebrine,Hurtful pain,0
+Farmed silkworm larvae,Pest - Uzi flies,Hurtful pain,1.152116
+Farmed silkworm larvae,Pest - Dermestid beetle,Hurtful pain,0.07318875
+Farmed silkworm larvae,Hunger and thirst,Hurtful pain,1.580382741
+Farmed silkworm larvae,Suffocation,Hurtful pain,0.0005625
+Farmed silkworm larvae,Cannibalism,Hurtful pain,0.0008589583333
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,Hurtful pain,0
+Farmed silkworm larvae,Disease - Flacherie,Disabling pain,0
+Farmed silkworm larvae,Disease - Grasserie,Disabling pain,0
+Farmed silkworm larvae,Disease - Muscardine,Disabling pain,0
+Farmed silkworm larvae,Disease - Pebrine,Disabling pain,0
+Farmed silkworm larvae,Pest - Uzi flies,Disabling pain,0.7680773333
+Farmed silkworm larvae,Pest - Dermestid beetle,Disabling pain,0.0487925
+Farmed silkworm larvae,Hunger and thirst,Disabling pain,0.710913462
+Farmed silkworm larvae,Suffocation,Disabling pain,0
+Farmed silkworm larvae,Cannibalism,Disabling pain,0.001191458333
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,Disabling pain,0
+Farmed silkworm larvae,Disease - Flacherie,Excruciating pain,0
+Farmed silkworm larvae,Disease - Grasserie,Excruciating pain,0
+Farmed silkworm larvae,Disease - Muscardine,Excruciating pain,0
+Farmed silkworm larvae,Disease - Pebrine,Excruciating pain,0
+Farmed silkworm larvae,Pest - Uzi flies,Excruciating pain,0
+Farmed silkworm larvae,Pest - Dermestid beetle,Excruciating pain,0
+Farmed silkworm larvae,Hunger and thirst,Excruciating pain,0
+Farmed silkworm larvae,Suffocation,Excruciating pain,0
+Farmed silkworm larvae,Cannibalism,Excruciating pain,0.0007204166667
+Farmed silkworm larvae,Slaughter - Boiling of cocoon,Excruciating pain,0.001762152778

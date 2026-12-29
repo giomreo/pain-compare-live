@@ -1,0 +1,10 @@
+scenario_name,issue,field,input,a,b,how,sheet_formula
+Fast growing breed (HIC),Early mortality,p,mortality,1.0,0.0,sheet formula,=Scenarios!B2
+Fast growing breed (HIC),Sunlight deprivation,t,time,0.75,0.0,sheet formula,"=((24-AVERAGE(4,8))/24)*Scenarios!D2"
+Fast growing breed (HIC),Crowding,t,time,0.75,0.0,sheet formula,=C33
+Slow growing breed (HIC),Early mortality,p,mortality,0.9999999999999999,1.734723475976807e-18,sheet formula,=Scenarios!B3
+Slow growing breed (HIC),Sunlight deprivation,t,time,0.75,0.0,sheet formula,"=((24-AVERAGE(4,8))/24)*Scenarios!D3"
+Slow growing breed (HIC),Crowding,t,time,0.5538461538461554,-8.881784197001252e-14,sheet formula,"=C97*AVERAGE(46,50)/65"
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Early mortality,p,mortality,0.9999999999999999,1.734723475976807e-18,sheet formula,=Scenarios!B4
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Sunlight deprivation,t,time,0.75,0.0,sheet formula,"=((24-AVERAGE(4,8))/24)*Scenarios!D4"
+Better Chicken Commitment compliant (breed+stocking density+slaughter),Crowding,t,time,0.45613236078989416,4.973799150320701e-14,sheet formula,"=(C161*AVERAGE(46,50)/65)*(34%*30/33+40%*30/AVERAGE(34,39)+26%*30/42)"

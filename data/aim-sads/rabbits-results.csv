@@ -1,0 +1,145 @@
+scenario_name,issue,metric,value
+Caged rabbit,Movement restriction,Annoying pain,53.33333333
+Caged rabbit,Movement restriction,Hurtful pain,0
+Caged rabbit,Movement restriction,Disabling pain,0
+Caged rabbit,Movement restriction,Excruciating pain,0
+Caged rabbit,Hopping deprivation,Annoying pain,0
+Caged rabbit,Hopping deprivation,Hurtful pain,10.6857
+Caged rabbit,Hopping deprivation,Disabling pain,17.2143
+Caged rabbit,Hopping deprivation,Excruciating pain,0
+Caged rabbit,Rearing up onto back feet deprivation,Annoying pain,5.58
+Caged rabbit,Rearing up onto back feet deprivation,Hurtful pain,22.32
+Caged rabbit,Rearing up onto back feet deprivation,Disabling pain,0
+Caged rabbit,Rearing up onto back feet deprivation,Excruciating pain,0
+Caged rabbit,Resting deprivation,Annoying pain,9.6768
+Caged rabbit,Resting deprivation,Hurtful pain,19.1232
+Caged rabbit,Resting deprivation,Disabling pain,0
+Caged rabbit,Resting deprivation,Excruciating pain,0
+Caged rabbit,Gnawing deprivation,Annoying pain,22.656
+Caged rabbit,Gnawing deprivation,Hurtful pain,25.344
+Caged rabbit,Gnawing deprivation,Disabling pain,0
+Caged rabbit,Gnawing deprivation,Excruciating pain,0
+Caged rabbit,Positive social interaction deprivation,Annoying pain,12.236
+Caged rabbit,Positive social interaction deprivation,Hurtful pain,5.244
+Caged rabbit,Positive social interaction deprivation,Disabling pain,0
+Caged rabbit,Positive social interaction deprivation,Excruciating pain,0
+Caged rabbit,Sunlight deprivation,Annoying pain,18.66666667
+Caged rabbit,Sunlight deprivation,Hurtful pain,0
+Caged rabbit,Sunlight deprivation,Disabling pain,0
+Caged rabbit,Sunlight deprivation,Excruciating pain,0
+Caged rabbit,Prolonged hunger,Annoying pain,0.092672
+Caged rabbit,Prolonged hunger,Hurtful pain,1.019392
+Caged rabbit,Prolonged hunger,Disabling pain,0.741376
+Caged rabbit,Prolonged hunger,Excruciating pain,0
+Caged rabbit,Prolonged thirst,Annoying pain,0.518868
+Caged rabbit,Prolonged thirst,Hurtful pain,0.69012
+Caged rabbit,Prolonged thirst,Disabling pain,0.069012
+Caged rabbit,Prolonged thirst,Excruciating pain,0
+Caged rabbit,Heat stress,Annoying pain,0.1459733333
+Caged rabbit,Heat stress,Hurtful pain,0.76636
+Caged rabbit,Heat stress,Disabling pain,0.1824666667
+Caged rabbit,Heat stress,Excruciating pain,0
+Caged rabbit,Cold stress,Annoying pain,0.19344
+Caged rabbit,Cold stress,Hurtful pain,0.62496
+Caged rabbit,Cold stress,Disabling pain,0.0744
+Caged rabbit,Cold stress,Excruciating pain,0
+Caged rabbit,Pododermatitis,Annoying pain,0.0672
+Caged rabbit,Pododermatitis,Hurtful pain,0.084
+Caged rabbit,Pododermatitis,Disabling pain,0.0168
+Caged rabbit,Pododermatitis,Excruciating pain,0
+Caged rabbit,Locomotory disorders,Annoying pain,0.0147276
+Caged rabbit,Locomotory disorders,Hurtful pain,0.054546
+Caged rabbit,Locomotory disorders,Disabling pain,0.0507276
+Caged rabbit,Locomotory disorders,Excruciating pain,0
+Caged rabbit,Skin lesions and wounds,Annoying pain,0.4595685352
+Caged rabbit,Skin lesions and wounds,Hurtful pain,0.1562879963
+Caged rabbit,Skin lesions and wounds,Disabling pain,0.000143468562
+Caged rabbit,Skin lesions and wounds,Excruciating pain,0
+Caged rabbit,Skin disorders,Annoying pain,1.2807936
+Caged rabbit,Skin disorders,Hurtful pain,0.7589208
+Caged rabbit,Skin disorders,Disabling pain,0.0002856
+Caged rabbit,Skin disorders,Excruciating pain,0
+Caged rabbit,Respiratory disorders,Annoying pain,0.272
+Caged rabbit,Respiratory disorders,Hurtful pain,0.272
+Caged rabbit,Respiratory disorders,Disabling pain,0
+Caged rabbit,Respiratory disorders,Excruciating pain,0
+Caged rabbit,Gastroenteric disorders,Annoying pain,0.85
+Caged rabbit,Gastroenteric disorders,Hurtful pain,0.85
+Caged rabbit,Gastroenteric disorders,Disabling pain,0
+Caged rabbit,Gastroenteric disorders,Excruciating pain,0
+Caged rabbit,Fear,Annoying pain,0
+Caged rabbit,Fear,Hurtful pain,0.10615904
+Caged rabbit,Fear,Disabling pain,0.30984096
+Caged rabbit,Fear,Excruciating pain,0
+Cage-free rabbit (pens),Movement restriction,Annoying pain,0
+Cage-free rabbit (pens),Movement restriction,Hurtful pain,0
+Cage-free rabbit (pens),Movement restriction,Disabling pain,0
+Cage-free rabbit (pens),Movement restriction,Excruciating pain,0
+Cage-free rabbit (pens),Hopping deprivation,Annoying pain,0
+Cage-free rabbit (pens),Hopping deprivation,Hurtful pain,0
+Cage-free rabbit (pens),Hopping deprivation,Disabling pain,0
+Cage-free rabbit (pens),Hopping deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Rearing up onto back feet deprivation,Annoying pain,0
+Cage-free rabbit (pens),Rearing up onto back feet deprivation,Hurtful pain,0
+Cage-free rabbit (pens),Rearing up onto back feet deprivation,Disabling pain,0
+Cage-free rabbit (pens),Rearing up onto back feet deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Resting deprivation,Annoying pain,0.9289728
+Cage-free rabbit (pens),Resting deprivation,Hurtful pain,1.8358272
+Cage-free rabbit (pens),Resting deprivation,Disabling pain,0
+Cage-free rabbit (pens),Resting deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Gnawing deprivation,Annoying pain,1.1328
+Cage-free rabbit (pens),Gnawing deprivation,Hurtful pain,1.2672
+Cage-free rabbit (pens),Gnawing deprivation,Disabling pain,0
+Cage-free rabbit (pens),Gnawing deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Positive social interaction deprivation,Annoying pain,0.893228
+Cage-free rabbit (pens),Positive social interaction deprivation,Hurtful pain,0.382812
+Cage-free rabbit (pens),Positive social interaction deprivation,Disabling pain,0
+Cage-free rabbit (pens),Positive social interaction deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Sunlight deprivation,Annoying pain,18.66666667
+Cage-free rabbit (pens),Sunlight deprivation,Hurtful pain,0
+Cage-free rabbit (pens),Sunlight deprivation,Disabling pain,0
+Cage-free rabbit (pens),Sunlight deprivation,Excruciating pain,0
+Cage-free rabbit (pens),Prolonged hunger,Annoying pain,0.182448
+Cage-free rabbit (pens),Prolonged hunger,Hurtful pain,2.006928
+Cage-free rabbit (pens),Prolonged hunger,Disabling pain,1.459584
+Cage-free rabbit (pens),Prolonged hunger,Excruciating pain,0
+Cage-free rabbit (pens),Prolonged thirst,Annoying pain,0.087696
+Cage-free rabbit (pens),Prolonged thirst,Hurtful pain,0.11664
+Cage-free rabbit (pens),Prolonged thirst,Disabling pain,0.011664
+Cage-free rabbit (pens),Prolonged thirst,Excruciating pain,0
+Cage-free rabbit (pens),Heat stress,Annoying pain,0.1312533333
+Cage-free rabbit (pens),Heat stress,Hurtful pain,0.68908
+Cage-free rabbit (pens),Heat stress,Disabling pain,0.1640666667
+Cage-free rabbit (pens),Heat stress,Excruciating pain,0
+Cage-free rabbit (pens),Cold stress,Annoying pain,0.04368
+Cage-free rabbit (pens),Cold stress,Hurtful pain,0.14112
+Cage-free rabbit (pens),Cold stress,Disabling pain,0.0168
+Cage-free rabbit (pens),Cold stress,Excruciating pain,0
+Cage-free rabbit (pens),Pododermatitis,Annoying pain,0.1024
+Cage-free rabbit (pens),Pododermatitis,Hurtful pain,0.128
+Cage-free rabbit (pens),Pododermatitis,Disabling pain,0.0256
+Cage-free rabbit (pens),Pododermatitis,Excruciating pain,0
+Cage-free rabbit (pens),Locomotory disorders,Annoying pain,0.04712832
+Cage-free rabbit (pens),Locomotory disorders,Hurtful pain,0.1745472
+Cage-free rabbit (pens),Locomotory disorders,Disabling pain,0.16232832
+Cage-free rabbit (pens),Locomotory disorders,Excruciating pain,0
+Cage-free rabbit (pens),Skin lesions and wounds,Annoying pain,1.775605704
+Cage-free rabbit (pens),Skin lesions and wounds,Hurtful pain,0.6038399855
+Cage-free rabbit (pens),Skin lesions and wounds,Disabling pain,0.0005543103532
+Cage-free rabbit (pens),Skin lesions and wounds,Excruciating pain,0
+Cage-free rabbit (pens),Skin disorders,Annoying pain,5.2487424
+Cage-free rabbit (pens),Skin disorders,Hurtful pain,3.1100872
+Cage-free rabbit (pens),Skin disorders,Disabling pain,0.0011704
+Cage-free rabbit (pens),Skin disorders,Excruciating pain,0
+Cage-free rabbit (pens),Respiratory disorders,Annoying pain,0.2
+Cage-free rabbit (pens),Respiratory disorders,Hurtful pain,0.2
+Cage-free rabbit (pens),Respiratory disorders,Disabling pain,0
+Cage-free rabbit (pens),Respiratory disorders,Excruciating pain,0
+Cage-free rabbit (pens),Gastroenteric disorders,Annoying pain,2.47
+Cage-free rabbit (pens),Gastroenteric disorders,Hurtful pain,2.47
+Cage-free rabbit (pens),Gastroenteric disorders,Disabling pain,0
+Cage-free rabbit (pens),Gastroenteric disorders,Excruciating pain,0
+Cage-free rabbit (pens),Fear,Annoying pain,0
+Cage-free rabbit (pens),Fear,Hurtful pain,0.4491344
+Cage-free rabbit (pens),Fear,Disabling pain,1.3108656
+Cage-free rabbit (pens),Fear,Excruciating pain,0

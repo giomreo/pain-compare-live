@@ -1,0 +1,6 @@
+scenario_name,mortality_rate,mortality_ref,time_at_slaughter_days,slaughter_ref,notes,result_days_in_pain_adjusted,SADs
+Fast growing breed (HIC),0.056,https://www.compassioninfoodbusiness.com/media/7455399/the-impact-of-breed-on-broiler-welfare-2023.pdf,42.0,https://thehumaneleague.org.uk/article/broiler-chickens,,#N/A,#N/A
+Slow growing breed (HIC),0.015,https://www.compassioninfoodbusiness.com/media/7455399/the-impact-of-breed-on-broiler-welfare-2023.pdf,56.0,https://thehumaneleague.org.uk/article/broiler-chickens,,#N/A,#N/A
+Better Chicken Commitment compliant (breed+stocking density+slaughter),0.015,https://www.compassioninfoodbusiness.com/media/7455399/the-impact-of-breed-on-broiler-welfare-2023.pdf,56.0,https://thehumaneleague.org.uk/article/broiler-chickens,,#N/A,#N/A
+Broiler - Electric waterbath stunning,,,,,,#N/A,#N/A
+Broiler - Controlled atmosphere stunning with CO2,,,,,,#N/A,#N/A

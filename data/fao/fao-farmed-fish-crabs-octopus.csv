@@ -1,0 +1,373 @@
+country,species,scientific_name,COUNTRY.UN_CODE,SPECIES.ALPHA_3_CODE,AREA.CODE,ENVIRONMENT.ALPHA_2_CODE,MEASURE,PERIOD,VALUE,STATUS
+Australia,Atlantic salmon,Salmo salar,036,SAL,57,MA,Q_tlw,2024,70915.343,A
+Chile,Atlantic salmon,Salmo salar,152,SAL,03,IN,Q_tlw,2024,264,A
+Chile,Atlantic salmon,Salmo salar,152,SAL,87,MA,Q_tlw,2024,702768,A
+Democratic People's Republic of Korea,Atlantic salmon,Salmo salar,408,SAL,61,MA,Q_tlw,2024,60,I
+Denmark,Atlantic salmon,Salmo salar,208,SAL,05,BW,Q_tlw,2024,1642.3,A
+Faroe Islands,Atlantic salmon,Salmo salar,234,SAL,27,MA,Q_tlw,2024,109162,I
+Iceland,Atlantic salmon,Salmo salar,352,SAL,27,MA,Q_tlw,2024,49253,A
+Ireland,Atlantic salmon,Salmo salar,372,SAL,27,MA,Q_tlw,2024,13405,A
+Norway,Atlantic salmon,Salmo salar,578,SAL,27,MA,Q_tlw,2024,1552887.32,A
+Russian Federation,Atlantic salmon,Salmo salar,643,SAL,27,MA,Q_tlw,2024,2367,A
+Switzerland,Atlantic salmon,Salmo salar,756,SAL,05,MA,Q_tlw,2024,240,I
+United Kingdom of Great Britain and Northern Ireland,Atlantic salmon,Salmo salar,826,SAL,27,MA,Q_tlw,2024,192000,A
+United States of America,Atlantic salmon,Salmo salar,840,SAL,21,MA,Q_tlw,2024,9500,I
+Bulgaria,Bighead carp,Hypophthalmichthys nobilis,100,BIC,05,IN,Q_tlw,2024,521.651,A
+Cambodia,Bighead carp,Hypophthalmichthys nobilis,116,BIC,04,IN,Q_tlw,2024,160,I
+China,Bighead carp,Hypophthalmichthys nobilis,156,BIC,04,IN,Q_tlw,2024,3487758,A
+"China, Hong Kong SAR",Bighead carp,Hypophthalmichthys nobilis,344,BIC,04,IN,Q_tlw,2024,227.72,A
+Croatia,Bighead carp,Hypophthalmichthys nobilis,191,BIC,05,IN,Q_tlw,2024,397.694,A
+Czechia,Bighead carp,Hypophthalmichthys nobilis,203,BIC,05,IN,Q_tlw,2024,262,A
+Iran (Islamic Republic of),Bighead carp,Hypophthalmichthys nobilis,364,BIC,04,IN,Q_tlw,2024,21800,I
+Lao People's Democratic Republic,Bighead carp,Hypophthalmichthys nobilis,418,BIC,04,IN,Q_tlw,2024,7300,I
+Lithuania,Bighead carp,Hypophthalmichthys nobilis,440,BIC,05,IN,Q_tlw,2024,155.962,A
+Malaysia,Bighead carp,Hypophthalmichthys nobilis,458,BIC,04,IN,Q_tlw,2024,3982.68,A
+Myanmar,Bighead carp,Hypophthalmichthys nobilis,104,BIC,04,IN,Q_tlw,2024,2000,I
+Nepal,Bighead carp,Hypophthalmichthys nobilis,524,BIC,04,IN,Q_tlw,2024,7970,A
+Philippines,Bighead carp,Hypophthalmichthys nobilis,608,BIC,04,IN,Q_tlw,2024,6157.88,A
+Poland,Bighead carp,Hypophthalmichthys nobilis,616,BIC,05,IN,Q_tlw,2024,557.98,A
+Republic of Moldova,Bighead carp,Hypophthalmichthys nobilis,498,BIC,05,IN,Q_tlw,2024,1100,A
+Romania,Bighead carp,Hypophthalmichthys nobilis,642,BIC,05,IN,Q_tlw,2024,1700.21,A
+Sri Lanka,Bighead carp,Hypophthalmichthys nobilis,144,BIC,04,IN,Q_tlw,2024,13,A
+Taiwan Province of China,Bighead carp,Hypophthalmichthys nobilis,158,BIC,04,IN,Q_tlw,2024,529.063,A
+Ukraine,Bighead carp,Hypophthalmichthys nobilis,804,BIC,05,IN,Q_tlw,2024,1480.3,A
+Uzbekistan,Bighead carp,Hypophthalmichthys nobilis,860,BIC,04,IN,Q_tlw,2024,1000,I
+Bangladesh,Catla,Labeo catla,050,CTT,04,IN,Q_tlw,2024,257820,A
+Bhutan,Catla,Labeo catla,064,CTT,04,IN,Q_tlw,2024,4.64,A
+India,Catla,Labeo catla,356,CTT,04,IN,Q_tlw,2024,4542943,A
+Lao People's Democratic Republic,Catla,Labeo catla,418,CTT,04,IN,Q_tlw,2024,6800,I
+Malaysia,Catla,Labeo catla,458,CTT,04,IN,Q_tlw,2024,403.56,A
+Myanmar,Catla,Labeo catla,104,CTT,04,IN,Q_tlw,2024,7434.2,A
+Nepal,Catla,Labeo catla,524,CTT,04,IN,Q_tlw,2024,1769,A
+Pakistan,Catla,Labeo catla,586,CTT,04,IN,Q_tlw,2024,20000,A
+Sri Lanka,Catla,Labeo catla,144,CTT,04,IN,Q_tlw,2024,2205,A
+China,Chinese mitten crab,Eriocheir sinensis,156,ERS,04,IN,Q_tlw,2024,894395,A
+Taiwan Province of China,Chinese mitten crab,Eriocheir sinensis,158,ERS,04,IN,Q_tlw,2024,22.494,A
+Chile,Coho(=Silver) salmon,Oncorhynchus kisutch,152,COH,03,IN,Q_tlw,2024,94,A
+Chile,Coho(=Silver) salmon,Oncorhynchus kisutch,152,COH,87,MA,Q_tlw,2024,231350,A
+Japan,Coho(=Silver) salmon,Oncorhynchus kisutch,392,COH,61,MA,Q_tlw,2024,16700,A
+Algeria,Common carp,Cyprinus carpio,012,FCP,01,IN,Q_tlw,2024,1250,I
+Armenia,Common carp,Cyprinus carpio,051,FCP,04,IN,Q_tlw,2024,680,I
+Austria,Common carp,Cyprinus carpio,040,FCP,05,IN,Q_tlw,2024,538.592,A
+Azerbaijan,Common carp,Cyprinus carpio,031,FCP,04,IN,Q_tlw,2024,206,A
+Bangladesh,Common carp,Cyprinus carpio,050,FCP,04,IN,Q_tlw,2024,117018,A
+Belarus,Common carp,Cyprinus carpio,112,FCP,05,IN,Q_tlw,2024,6573.9,A
+Bhutan,Common carp,Cyprinus carpio,064,FCP,04,IN,Q_tlw,2024,5.8,A
+Bolivia (Plurinational State of),Common carp,Cyprinus carpio,068,FCP,03,IN,Q_tlw,2024,760,A
+Bosnia and Herzegovina,Common carp,Cyprinus carpio,070,FCP,05,IN,Q_tlw,2024,261,A
+Bulgaria,Common carp,Cyprinus carpio,100,FCP,05,IN,Q_tlw,2024,2752.794,A
+Burundi,Common carp,Cyprinus carpio,108,FCP,01,IN,Q_tlw,2024,15,I
+Cambodia,Common carp,Cyprinus carpio,116,FCP,04,IN,Q_tlw,2024,4070,I
+Cameroon,Common carp,Cyprinus carpio,120,FCP,01,IN,Q_tlw,2024,30,I
+Central African Republic,Common carp,Cyprinus carpio,140,FCP,01,IN,Q_tlw,2024,15,I
+China,Common carp,Cyprinus carpio,156,FCP,04,IN,Q_tlw,2024,2939315,A
+"China, Hong Kong SAR",Common carp,Cyprinus carpio,344,FCP,04,IN,Q_tlw,2024,0,A
+Colombia,Common carp,Cyprinus carpio,170,FCP,03,IN,Q_tlw,2024,100,I
+Croatia,Common carp,Cyprinus carpio,191,FCP,05,IN,Q_tlw,2024,2734.531,A
+Cuba,Common carp,Cyprinus carpio,192,FCP,02,IN,Q_tlw,2024,1083.3,A
+Czechia,Common carp,Cyprinus carpio,203,FCP,05,IN,Q_tlw,2024,16046,A
+Dominican Republic,Common carp,Cyprinus carpio,214,FCP,02,IN,Q_tlw,2024,240,I
+Eritrea,Common carp,Cyprinus carpio,232,FCP,01,IN,Q_tlw,2024,2.45,A
+France,Common carp,Cyprinus carpio,250,FCP,05,IN,Q_tlw,2024,1300,I
+Georgia,Common carp,Cyprinus carpio,268,FCP,04,IN,Q_tlw,2024,463.3,A
+Germany,Common carp,Cyprinus carpio,276,FCP,05,IN,Q_tlw,2024,4334.6,A
+Greece,Common carp,Cyprinus carpio,300,FCP,05,IN,Q_tlw,2024,45,I
+Guatemala,Common carp,Cyprinus carpio,320,FCP,02,IN,Q_tlw,2024,5,I
+Haiti,Common carp,Cyprinus carpio,332,FCP,02,IN,Q_tlw,2024,20,I
+Hungary,Common carp,Cyprinus carpio,348,FCP,05,IN,Q_tlw,2024,11879.929,A
+India,Common carp,Cyprinus carpio,356,FCP,04,IN,Q_tlw,2024,36643,A
+Indonesia,Common carp,Cyprinus carpio,360,FCP,04,IN,Q_tlw,2024,523795.86,A
+Iran (Islamic Republic of),Common carp,Cyprinus carpio,364,FCP,04,IN,Q_tlw,2024,85500,I
+Iraq,Common carp,Cyprinus carpio,368,FCP,04,IN,Q_tlw,2024,13500,I
+Israel,Common carp,Cyprinus carpio,376,FCP,04,IN,Q_tlw,2024,2150,I
+Italy,Common carp,Cyprinus carpio,380,FCP,05,IN,Q_tlw,2024,153.5,A
+Japan,Common carp,Cyprinus carpio,392,FCP,04,IN,Q_tlw,2024,1617,A
+Jordan,Common carp,Cyprinus carpio,400,FCP,04,IN,Q_tlw,2024,1271.5,A
+Kazakhstan,Common carp,Cyprinus carpio,398,FCP,04,IN,Q_tlw,2024,7929,A
+Kenya,Common carp,Cyprinus carpio,404,FCP,01,IN,Q_tlw,2024,500,I
+Kyrgyzstan,Common carp,Cyprinus carpio,417,FCP,04,IN,Q_tlw,2024,1390,I
+Lao People's Democratic Republic,Common carp,Cyprinus carpio,418,FCP,04,IN,Q_tlw,2024,6500,I
+Latvia,Common carp,Cyprinus carpio,428,FCP,05,IN,Q_tlw,2024,467.3,A
+Lesotho,Common carp,Cyprinus carpio,426,FCP,01,IN,Q_tlw,2024,7,I
+Lithuania,Common carp,Cyprinus carpio,440,FCP,05,IN,Q_tlw,2024,2497.251,A
+Madagascar,Common carp,Cyprinus carpio,450,FCP,01,IN,Q_tlw,2024,3524,A
+Malawi,Common carp,Cyprinus carpio,454,FCP,01,IN,Q_tlw,2024,35,I
+Malaysia,Common carp,Cyprinus carpio,458,FCP,04,IN,Q_tlw,2024,2427.02,A
+Mexico,Common carp,Cyprinus carpio,484,FCP,02,IN,Q_tlw,2024,3047.101,A
+Myanmar,Common carp,Cyprinus carpio,104,FCP,04,IN,Q_tlw,2024,43909.01,A
+Nepal,Common carp,Cyprinus carpio,524,FCP,04,IN,Q_tlw,2024,25770,A
+North Macedonia,Common carp,Cyprinus carpio,807,FCP,05,IN,Q_tlw,2024,603.079,A
+Pakistan,Common carp,Cyprinus carpio,586,FCP,04,IN,Q_tlw,2024,9000,A
+Palestine,Common carp,Cyprinus carpio,275,FCP,04,IN,Q_tlw,2024,2,I
+Panama,Common carp,Cyprinus carpio,591,FCP,02,IN,Q_tlw,2024,10,A
+Papua New Guinea,Common carp,Cyprinus carpio,598,FCP,06,IN,Q_tlw,2024,350,I
+Paraguay,Common carp,Cyprinus carpio,600,FCP,03,IN,Q_tlw,2024,700,A
+Peru,Common carp,Cyprinus carpio,604,FCP,03,IN,Q_tlw,2024,0.02,A
+Poland,Common carp,Cyprinus carpio,616,FCP,05,IN,Q_tlw,2024,19531,A
+Republic of Korea,Common carp,Cyprinus carpio,410,FCP,04,IN,Q_tlw,2024,20.686,A
+Republic of Moldova,Common carp,Cyprinus carpio,498,FCP,05,IN,Q_tlw,2024,4600,A
+Romania,Common carp,Cyprinus carpio,642,FCP,05,IN,Q_tlw,2024,2553.99,A
+Russian Federation,Common carp,Cyprinus carpio,643,FCP,05,IN,Q_tlw,2024,63128,A
+Rwanda,Common carp,Cyprinus carpio,646,FCP,01,IN,Q_tlw,2024,10,I
+Saudi Arabia,Common carp,Cyprinus carpio,682,FCP,04,IN,Q_tlw,2024,1459,A
+Serbia,Common carp,Cyprinus carpio,688,FCP,05,IN,Q_tlw,2024,3993.34,A
+Slovakia,Common carp,Cyprinus carpio,703,FCP,05,IN,Q_tlw,2024,506.48,A
+Slovenia,Common carp,Cyprinus carpio,705,FCP,05,IN,Q_tlw,2024,128.24,A
+South Africa,Common carp,Cyprinus carpio,710,FCP,01,IN,Q_tlw,2024,4,I
+Sri Lanka,Common carp,Cyprinus carpio,144,FCP,04,IN,Q_tlw,2024,1179,A
+Syrian Arab Republic,Common carp,Cyprinus carpio,760,FCP,04,IN,Q_tlw,2024,550,I
+Taiwan Province of China,Common carp,Cyprinus carpio,158,FCP,04,IN,Q_tlw,2024,243.748,A
+Tajikistan,Common carp,Cyprinus carpio,762,FCP,04,IN,Q_tlw,2024,700,I
+Thailand,Common carp,Cyprinus carpio,764,FCP,04,IN,Q_tlw,2024,822,A
+Timor-Leste,Common carp,Cyprinus carpio,626,FCP,04,IN,Q_tlw,2024,25,I
+Tunisia,Common carp,Cyprinus carpio,788,FCP,01,IN,Q_tlw,2024,119.16,A
+Turkmenistan,Common carp,Cyprinus carpio,795,FCP,04,IN,Q_tlw,2024,70,I
+Türkiye,Common carp,Cyprinus carpio,792,FCP,04,IN,Q_tlw,2024,293,A
+Uganda,Common carp,Cyprinus carpio,800,FCP,01,IN,Q_tlw,2024,942,A
+Ukraine,Common carp,Cyprinus carpio,804,FCP,05,IN,Q_tlw,2024,8896.2,A
+United Arab Emirates,Common carp,Cyprinus carpio,784,FCP,04,IN,Q_tlw,2024,3,I
+United Kingdom of Great Britain and Northern Ireland,Common carp,Cyprinus carpio,826,FCP,05,IN,Q_tlw,2024,110.285,A
+Uzbekistan,Common carp,Cyprinus carpio,860,FCP,04,IN,Q_tlw,2024,27363,I
+Viet Nam,Common carp,Cyprinus carpio,704,FCP,04,IN,Q_tlw,2024,172905.11,A
+Zambia,Common carp,Cyprinus carpio,894,FCP,01,IN,Q_tlw,2024,30,I
+China,Crucian carps (Carassius),Carassius spp,156,WDX,04,IN,Q_tlw,2024,2819735,A
+Lithuania,Crucian carps (Carassius),Carassius spp,440,WDX,05,IN,Q_tlw,2024,113.006,A
+Argentina,Grass carp(=White amur),Ctenopharyngodon idella,032,FCG,03,IN,Q_tlw,2024,29.5,A
+Austria,Grass carp(=White amur),Ctenopharyngodon idella,040,FCG,05,IN,Q_tlw,2024,35.238,A
+Azerbaijan,Grass carp(=White amur),Ctenopharyngodon idella,031,FCG,04,IN,Q_tlw,2024,38,A
+Bangladesh,Grass carp(=White amur),Ctenopharyngodon idella,050,FCG,04,IN,Q_tlw,2024,78670,A
+Belarus,Grass carp(=White amur),Ctenopharyngodon idella,112,FCG,05,IN,Q_tlw,2024,296.1,A
+Bhutan,Grass carp(=White amur),Ctenopharyngodon idella,064,FCG,04,IN,Q_tlw,2024,2.9,A
+Bulgaria,Grass carp(=White amur),Ctenopharyngodon idella,100,FCG,05,IN,Q_tlw,2024,97.027,A
+Cambodia,Grass carp(=White amur),Ctenopharyngodon idella,116,FCG,04,IN,Q_tlw,2024,390,I
+China,Grass carp(=White amur),Ctenopharyngodon idella,156,FCG,04,IN,Q_tlw,2024,6164855,A
+"China, Hong Kong SAR",Grass carp(=White amur),Ctenopharyngodon idella,344,FCG,04,IN,Q_tlw,2024,229.57,A
+Croatia,Grass carp(=White amur),Ctenopharyngodon idella,191,FCG,05,IN,Q_tlw,2024,176.574,A
+Czechia,Grass carp(=White amur),Ctenopharyngodon idella,203,FCG,05,IN,Q_tlw,2024,474,A
+Fiji,Grass carp(=White amur),Ctenopharyngodon idella,242,FCG,06,IN,Q_tlw,2024,2,I
+France,Grass carp(=White amur),Ctenopharyngodon idella,250,FCG,05,IN,Q_tlw,2024,25,I
+Georgia,Grass carp(=White amur),Ctenopharyngodon idella,268,FCG,04,IN,Q_tlw,2024,153.6,A
+Hungary,Grass carp(=White amur),Ctenopharyngodon idella,348,FCG,05,IN,Q_tlw,2024,602.018,A
+India,Grass carp(=White amur),Ctenopharyngodon idella,356,FCG,04,IN,Q_tlw,2024,41132,A
+Indonesia,Grass carp(=White amur),Ctenopharyngodon idella,360,FCG,04,IN,Q_tlw,2024,984.88,A
+Iran (Islamic Republic of),Grass carp(=White amur),Ctenopharyngodon idella,364,FCG,04,IN,Q_tlw,2024,56000,I
+Iraq,Grass carp(=White amur),Ctenopharyngodon idella,368,FCG,04,IN,Q_tlw,2024,1000,I
+Israel,Grass carp(=White amur),Ctenopharyngodon idella,376,FCG,04,IN,Q_tlw,2024,160,I
+Kazakhstan,Grass carp(=White amur),Ctenopharyngodon idella,398,FCG,04,IN,Q_tlw,2024,365.144,A
+Kyrgyzstan,Grass carp(=White amur),Ctenopharyngodon idella,417,FCG,04,IN,Q_tlw,2024,636,I
+Lao People's Democratic Republic,Grass carp(=White amur),Ctenopharyngodon idella,418,FCG,04,IN,Q_tlw,2024,6800,I
+Lithuania,Grass carp(=White amur),Ctenopharyngodon idella,440,FCG,05,IN,Q_tlw,2024,51.961,A
+Malaysia,Grass carp(=White amur),Ctenopharyngodon idella,458,FCG,04,IN,Q_tlw,2024,629.75,A
+Mexico,Grass carp(=White amur),Ctenopharyngodon idella,484,FCG,02,IN,Q_tlw,2024,3.5,A
+Myanmar,Grass carp(=White amur),Ctenopharyngodon idella,104,FCG,04,IN,Q_tlw,2024,8388.2,A
+Nepal,Grass carp(=White amur),Ctenopharyngodon idella,524,FCG,04,IN,Q_tlw,2024,11203,A
+Pakistan,Grass carp(=White amur),Ctenopharyngodon idella,586,FCG,04,IN,Q_tlw,2024,20025,A
+Poland,Grass carp(=White amur),Ctenopharyngodon idella,616,FCG,05,IN,Q_tlw,2024,732.1,A
+Republic of Moldova,Grass carp(=White amur),Ctenopharyngodon idella,498,FCG,05,IN,Q_tlw,2024,150,A
+Romania,Grass carp(=White amur),Ctenopharyngodon idella,642,FCG,05,IN,Q_tlw,2024,301.13,A
+Russian Federation,Grass carp(=White amur),Ctenopharyngodon idella,643,FCG,05,IN,Q_tlw,2024,13617,A
+Serbia,Grass carp(=White amur),Ctenopharyngodon idella,688,FCG,05,IN,Q_tlw,2024,23.98,A
+Singapore,Grass carp(=White amur),Ctenopharyngodon idella,702,FCG,04,IN,Q_tlw,2024,1.6,A
+Slovakia,Grass carp(=White amur),Ctenopharyngodon idella,703,FCG,05,IN,Q_tlw,2024,28.21,A
+Sri Lanka,Grass carp(=White amur),Ctenopharyngodon idella,144,FCG,04,IN,Q_tlw,2024,54,A
+Syrian Arab Republic,Grass carp(=White amur),Ctenopharyngodon idella,760,FCG,04,IN,Q_tlw,2024,3,I
+Taiwan Province of China,Grass carp(=White amur),Ctenopharyngodon idella,158,FCG,04,IN,Q_tlw,2024,1195.965,A
+Taiwan Province of China,Grass carp(=White amur),Ctenopharyngodon idella,158,FCG,61,BW,Q_tlw,2024,3,A
+Tajikistan,Grass carp(=White amur),Ctenopharyngodon idella,762,FCG,04,IN,Q_tlw,2024,800,I
+Turkmenistan,Grass carp(=White amur),Ctenopharyngodon idella,795,FCG,04,IN,Q_tlw,2024,55,I
+Ukraine,Grass carp(=White amur),Ctenopharyngodon idella,804,FCG,05,IN,Q_tlw,2024,636.5,A
+United States of America,Grass carp(=White amur),Ctenopharyngodon idella,840,FCG,02,IN,Q_tlw,2024,460,I
+Uzbekistan,Grass carp(=White amur),Ctenopharyngodon idella,860,FCG,04,IN,Q_tlw,2024,27642,I
+China,Green mud crab,Scylla paramamosain,156,YAR,61,BW,Q_tlw,2024,162349,A
+Brunei Darussalam,Indo-Pacific swamp crab,Scylla serrata,096,MUD,71,MA,Q_tlw,2024,2,I
+Cambodia,Indo-Pacific swamp crab,Scylla serrata,116,MUD,71,BW,Q_tlw,2024,360,I
+Fiji,Indo-Pacific swamp crab,Scylla serrata,242,MUD,71,BW,Q_tlw,2024,10,I
+Indonesia,Indo-Pacific swamp crab,Scylla serrata,360,MUD,71,BW,Q_tlw,2024,11954.25,A
+Kenya,Indo-Pacific swamp crab,Scylla serrata,404,MUD,51,BW,Q_tlw,2024,8,I
+Madagascar,Indo-Pacific swamp crab,Scylla serrata,450,MUD,51,BW,Q_tlw,2024,25,I
+Malaysia,Indo-Pacific swamp crab,Scylla serrata,458,MUD,57,BW,Q_tlw,2024,25.49,A
+Malaysia,Indo-Pacific swamp crab,Scylla serrata,458,MUD,71,BW,Q_tlw,2024,128.93,A
+Mauritius,Indo-Pacific swamp crab,Scylla serrata,480,MUD,51,BW,Q_tlw,2024,1,A
+Mozambique,Indo-Pacific swamp crab,Scylla serrata,508,MUD,51,MA,Q_tlw,2024,370,A
+Papua New Guinea,Indo-Pacific swamp crab,Scylla serrata,598,MUD,71,BW,Q_tlw,2024,1,I
+Philippines,Indo-Pacific swamp crab,Scylla serrata,608,MUD,71,BW,Q_tlw,2024,9387.13,A
+Philippines,Indo-Pacific swamp crab,Scylla serrata,608,MUD,71,MA,Q_tlw,2024,14.38,A
+Singapore,Indo-Pacific swamp crab,Scylla serrata,702,MUD,71,BW,Q_tlw,2024,19.614,A
+Singapore,Indo-Pacific swamp crab,Scylla serrata,702,MUD,71,MA,Q_tlw,2024,5.499,A
+Sri Lanka,Indo-Pacific swamp crab,Scylla serrata,144,MUD,57,BW,Q_tlw,2024,0.4,A
+Taiwan Province of China,Indo-Pacific swamp crab,Scylla serrata,158,MUD,61,BW,Q_tlw,2024,6,A
+Timor-Leste,Indo-Pacific swamp crab,Scylla serrata,626,MUD,57,BW,Q_tlw,2024,2,I
+United Republic of Tanzania,Indo-Pacific swamp crab,Scylla serrata,834,MUD,51,BW,Q_tlw,2024,2.841,A
+"United Republic of Tanzania, Zanzibar",Indo-Pacific swamp crab,Scylla serrata,836,MUD,51,BW,Q_tlw,2024,5,I
+Viet Nam,Indo-Pacific swamp crab,Scylla serrata,704,MUD,71,BW,Q_tlw,2024,78474.79,A
+China,Marine crabs NEI,Brachyura,156,CRA,61,BW,Q_tlw,2024,26268,A
+Taiwan Province of China,Marine crabs NEI,Brachyura,158,CRA,61,BW,Q_tlw,2024,8.962,A
+Turks and Caicos Islands,Marine crabs NEI,Brachyura,796,CRA,31,MA,Q_tlw,2024,0,A
+Bangladesh,Mrigal carp,Cirrhinus mrigala,050,CMG,04,IN,Q_tlw,2024,259700,A
+Bhutan,Mrigal carp,Cirrhinus mrigala,064,CMG,04,IN,Q_tlw,2024,11.6,A
+India,Mrigal carp,Cirrhinus mrigala,356,CMG,04,IN,Q_tlw,2024,391807,A
+Lao People's Democratic Republic,Mrigal carp,Cirrhinus mrigala,418,CMG,04,IN,Q_tlw,2024,6500,I
+Myanmar,Mrigal carp,Cirrhinus mrigala,104,CMG,04,IN,Q_tlw,2024,61906.4,A
+Nepal,Mrigal carp,Cirrhinus mrigala,524,CMG,04,IN,Q_tlw,2024,22771,A
+Pakistan,Mrigal carp,Cirrhinus mrigala,586,CMG,04,IN,Q_tlw,2024,18000,A
+Sri Lanka,Mrigal carp,Cirrhinus mrigala,144,CMG,04,IN,Q_tlw,2024,1991,A
+Thailand,Mrigal carp,Cirrhinus mrigala,764,CMG,04,IN,Q_tlw,2024,398,A
+Thailand,Mud crabs NEI,Scylla spp,764,YUX,57,BW,Q_tlw,2024,1247,A
+Thailand,Mud crabs NEI,Scylla spp,764,YUX,71,BW,Q_tlw,2024,2442,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2016,0.878,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,34,MA,Q_tlw,2016,0,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2017,1.73,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2018,0.84,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2019,0.815,A
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2023,0,Q
+Spain,Octopuses NEI,Octopus spp,724,OCZ,27,MA,Q_tlw,2024,0,Q
+Bangladesh,Orange mud crab,Scylla olivacea,050,YLW,57,BW,Q_tlw,2024,10782,A
+India,Orange mud crab,Scylla olivacea,356,YLW,57,BW,Q_tlw,2024,9774,A
+Indonesia,Orange mud crab,Scylla olivacea,360,YLW,71,BW,Q_tlw,2024,8580.504,A
+Indonesia,Orange mud crab,Scylla olivacea,360,YLW,71,MA,Q_tlw,2024,11.485,A
+Myanmar,Orange mud crab,Scylla olivacea,104,YLW,57,BW,Q_tlw,2024,2621.81,A
+China,Portunus swimcrabs NEI,Portunus spp,156,CRS,61,BW,Q_tlw,2024,97696,A
+Indonesia,Portunus swimcrabs NEI,Portunus spp,360,CRS,71,BW,Q_tlw,2024,24.75,A
+Thailand,Portunus swimcrabs NEI,Portunus spp,764,CRS,57,BW,Q_tlw,2024,11.03,A
+Afghanistan,Rainbow trout,Oncorhynchus mykiss,004,TRR,04,IN,Q_tlw,2024,70,I
+Albania,Rainbow trout,Oncorhynchus mykiss,008,TRR,05,IN,Q_tlw,2024,584,A
+Argentina,Rainbow trout,Oncorhynchus mykiss,032,TRR,03,IN,Q_tlw,2024,10590.1,A
+Argentina,Rainbow trout,Oncorhynchus mykiss,032,TRR,41,MA,Q_tlw,2024,1.1,A
+Armenia,Rainbow trout,Oncorhynchus mykiss,051,TRR,04,IN,Q_tlw,2024,17500,I
+Australia,Rainbow trout,Oncorhynchus mykiss,036,TRR,06,IN,Q_tlw,2024,0,I
+Austria,Rainbow trout,Oncorhynchus mykiss,040,TRR,05,IN,Q_tlw,2024,1748.652,A
+Azerbaijan,Rainbow trout,Oncorhynchus mykiss,031,TRR,04,IN,Q_tlw,2024,14,A
+Belarus,Rainbow trout,Oncorhynchus mykiss,112,TRR,05,IN,Q_tlw,2024,520.1,A
+Bhutan,Rainbow trout,Oncorhynchus mykiss,064,TRR,04,IN,Q_tlw,2024,11.6,A
+Bolivia (Plurinational State of),Rainbow trout,Oncorhynchus mykiss,068,TRR,03,IN,Q_tlw,2024,1499,A
+Bosnia and Herzegovina,Rainbow trout,Oncorhynchus mykiss,070,TRR,05,IN,Q_tlw,2024,4491.8,A
+Brazil,Rainbow trout,Oncorhynchus mykiss,076,TRR,03,IN,Q_tlw,2024,1600.58,A
+Bulgaria,Rainbow trout,Oncorhynchus mykiss,100,TRR,05,IN,Q_tlw,2024,5845.777,A
+Chile,Rainbow trout,Oncorhynchus mykiss,152,TRR,03,IN,Q_tlw,2024,125,A
+Chile,Rainbow trout,Oncorhynchus mykiss,152,TRR,87,MA,Q_tlw,2024,63731,A
+China,Rainbow trout,Oncorhynchus mykiss,156,TRR,04,IN,Q_tlw,2024,47822,A
+Colombia,Rainbow trout,Oncorhynchus mykiss,170,TRR,03,IN,Q_tlw,2024,32000,I
+Costa Rica,Rainbow trout,Oncorhynchus mykiss,188,TRR,02,IN,Q_tlw,2024,857.51,A
+Croatia,Rainbow trout,Oncorhynchus mykiss,191,TRR,05,IN,Q_tlw,2024,652.815,A
+Cyprus,Rainbow trout,Oncorhynchus mykiss,196,TRR,04,IN,Q_tlw,2024,47,A
+Czechia,Rainbow trout,Oncorhynchus mykiss,203,TRR,05,IN,Q_tlw,2024,435,A
+Denmark,Rainbow trout,Oncorhynchus mykiss,208,TRR,05,IN,Q_tlw,2024,10438.2,A
+Denmark,Rainbow trout,Oncorhynchus mykiss,208,TRR,27,MA,Q_tlw,2024,9511.5,A
+Ecuador,Rainbow trout,Oncorhynchus mykiss,218,TRR,03,IN,Q_tlw,2024,4000,I
+Estonia,Rainbow trout,Oncorhynchus mykiss,233,TRR,05,IN,Q_tlw,2024,515.869,A
+Estonia,Rainbow trout,Oncorhynchus mykiss,233,TRR,27,MA,Q_tlw,2024,345,I
+Ethiopia,Rainbow trout,Oncorhynchus mykiss,231,TRR,01,IN,Q_tlw,2024,7,I
+Finland,Rainbow trout,Oncorhynchus mykiss,246,TRR,05,IN,Q_tlw,2024,3877.2,A
+Finland,Rainbow trout,Oncorhynchus mykiss,246,TRR,27,MA,Q_tlw,2024,11876.6,A
+France,Rainbow trout,Oncorhynchus mykiss,250,TRR,05,IN,Q_tlw,2024,34978.576,A
+France,Rainbow trout,Oncorhynchus mykiss,250,TRR,27,MA,Q_tlw,2024,387.526,A
+Georgia,Rainbow trout,Oncorhynchus mykiss,268,TRR,04,IN,Q_tlw,2024,1191.7,A
+Germany,Rainbow trout,Oncorhynchus mykiss,276,TRR,05,IN,Q_tlw,2024,7343,A
+Greece,Rainbow trout,Oncorhynchus mykiss,300,TRR,05,IN,Q_tlw,2024,1959.571,A
+Guatemala,Rainbow trout,Oncorhynchus mykiss,320,TRR,02,IN,Q_tlw,2024,76.59,A
+Hungary,Rainbow trout,Oncorhynchus mykiss,348,TRR,05,IN,Q_tlw,2024,76.7,A
+Iceland,Rainbow trout,Oncorhynchus mykiss,352,TRR,05,IN,Q_tlw,2024,200,A
+India,Rainbow trout,Oncorhynchus mykiss,356,TRR,04,IN,Q_tlw,2024,1316,A
+Iran (Islamic Republic of),Rainbow trout,Oncorhynchus mykiss,364,TRR,04,IN,Q_tlw,2024,264926,A
+Iraq,Rainbow trout,Oncorhynchus mykiss,368,TRR,04,IN,Q_tlw,2024,5,I
+Ireland,Rainbow trout,Oncorhynchus mykiss,372,TRR,05,IN,Q_tlw,2024,500,A
+Isle of Man,Rainbow trout,Oncorhynchus mykiss,833,TRR,05,IN,Q_tlw,2024,8,I
+Israel,Rainbow trout,Oncorhynchus mykiss,376,TRR,04,IN,Q_tlw,2024,410,I
+Italy,Rainbow trout,Oncorhynchus mykiss,380,TRR,05,IN,Q_tlw,2024,30522.6,A
+Japan,Rainbow trout,Oncorhynchus mykiss,392,TRR,04,IN,Q_tlw,2024,5180,A
+Kazakhstan,Rainbow trout,Oncorhynchus mykiss,398,TRR,04,IN,Q_tlw,2024,4510.9,A
+Kenya,Rainbow trout,Oncorhynchus mykiss,404,TRR,01,IN,Q_tlw,2024,600,I
+Kyrgyzstan,Rainbow trout,Oncorhynchus mykiss,417,TRR,04,IN,Q_tlw,2024,15734,A
+Latvia,Rainbow trout,Oncorhynchus mykiss,428,TRR,05,IN,Q_tlw,2024,30.4,A
+Lebanon,Rainbow trout,Oncorhynchus mykiss,422,TRR,04,IN,Q_tlw,2024,950,I
+Lesotho,Rainbow trout,Oncorhynchus mykiss,426,TRR,01,IN,Q_tlw,2024,2100,I
+Lithuania,Rainbow trout,Oncorhynchus mykiss,440,TRR,05,IN,Q_tlw,2024,400.229,A
+Luxembourg,Rainbow trout,Oncorhynchus mykiss,442,TRR,05,IN,Q_tlw,2024,8,I
+Malawi,Rainbow trout,Oncorhynchus mykiss,454,TRR,01,IN,Q_tlw,2024,50,I
+Mexico,Rainbow trout,Oncorhynchus mykiss,484,TRR,02,IN,Q_tlw,2024,2775.705,A
+Montenegro,Rainbow trout,Oncorhynchus mykiss,499,TRR,05,IN,Q_tlw,2024,1096,A
+Morocco,Rainbow trout,Oncorhynchus mykiss,504,TRR,01,IN,Q_tlw,2024,100,A
+Nepal,Rainbow trout,Oncorhynchus mykiss,524,TRR,04,IN,Q_tlw,2024,1244,A
+Netherlands (Kingdom of the),Rainbow trout,Oncorhynchus mykiss,528,TRR,05,IN,Q_tlw,2024,120,I
+North Macedonia,Rainbow trout,Oncorhynchus mykiss,807,TRR,05,IN,Q_tlw,2024,1697.632,A
+Norway,Rainbow trout,Oncorhynchus mykiss,578,TRR,27,MA,Q_tlw,2024,95863.46,A
+Pakistan,Rainbow trout,Oncorhynchus mykiss,586,TRR,04,IN,Q_tlw,2024,1226,A
+Panama,Rainbow trout,Oncorhynchus mykiss,591,TRR,02,IN,Q_tlw,2024,8,I
+Papua New Guinea,Rainbow trout,Oncorhynchus mykiss,598,TRR,06,IN,Q_tlw,2024,170,I
+Peru,Rainbow trout,Oncorhynchus mykiss,604,TRR,03,IN,Q_tlw,2024,44885.814,A
+Poland,Rainbow trout,Oncorhynchus mykiss,616,TRR,05,IN,Q_tlw,2024,18642.48,A
+Portugal,Rainbow trout,Oncorhynchus mykiss,620,TRR,05,IN,Q_tlw,2024,75.46,A
+Republic of Korea,Rainbow trout,Oncorhynchus mykiss,410,TRR,04,IN,Q_tlw,2024,2293.413,A
+Republic of Korea,Rainbow trout,Oncorhynchus mykiss,410,TRR,61,MA,Q_tlw,2024,5.7,A
+Romania,Rainbow trout,Oncorhynchus mykiss,642,TRR,05,IN,Q_tlw,2024,3293.17,A
+Russian Federation,Rainbow trout,Oncorhynchus mykiss,643,TRR,05,IN,Q_tlw,2024,56007,A
+Russian Federation,Rainbow trout,Oncorhynchus mykiss,643,TRR,27,MA,Q_tlw,2024,48286,A
+Russian Federation,Rainbow trout,Oncorhynchus mykiss,643,TRR,37,MA,Q_tlw,2024,1408,A
+Réunion,Rainbow trout,Oncorhynchus mykiss,638,TRR,01,IN,Q_tlw,2024,25,I
+Serbia,Rainbow trout,Oncorhynchus mykiss,688,TRR,05,IN,Q_tlw,2024,1789,A
+Slovakia,Rainbow trout,Oncorhynchus mykiss,703,TRR,05,IN,Q_tlw,2024,991.9,A
+Slovenia,Rainbow trout,Oncorhynchus mykiss,705,TRR,05,IN,Q_tlw,2024,592.13,A
+South Africa,Rainbow trout,Oncorhynchus mykiss,710,TRR,01,IN,Q_tlw,2024,294.92,A
+Spain,Rainbow trout,Oncorhynchus mykiss,724,TRR,05,IN,Q_tlw,2024,17004.749,A
+Sweden,Rainbow trout,Oncorhynchus mykiss,752,TRR,05,IN,Q_tlw,2024,7292,A
+Sweden,Rainbow trout,Oncorhynchus mykiss,752,TRR,27,MA,Q_tlw,2024,421,A
+Switzerland,Rainbow trout,Oncorhynchus mykiss,756,TRR,05,IN,Q_tlw,2024,1300,I
+Taiwan Province of China,Rainbow trout,Oncorhynchus mykiss,158,TRR,04,IN,Q_tlw,2024,126.562,A
+Tajikistan,Rainbow trout,Oncorhynchus mykiss,762,TRR,04,IN,Q_tlw,2024,360,I
+Türkiye,Rainbow trout,Oncorhynchus mykiss,792,TRR,04,IN,Q_tlw,2024,169473,A
+Türkiye,Rainbow trout,Oncorhynchus mykiss,792,TRR,37,MA,Q_tlw,2024,60686,A
+Ukraine,Rainbow trout,Oncorhynchus mykiss,804,TRR,05,IN,Q_tlw,2024,340.6,A
+United Kingdom of Great Britain and Northern Ireland,Rainbow trout,Oncorhynchus mykiss,826,TRR,05,IN,Q_tlw,2024,5900,I
+United Kingdom of Great Britain and Northern Ireland,Rainbow trout,Oncorhynchus mykiss,826,TRR,27,MA,Q_tlw,2024,6050,I
+United States of America,Rainbow trout,Oncorhynchus mykiss,840,TRR,02,IN,Q_tlw,2024,21800,I
+Uzbekistan,Rainbow trout,Oncorhynchus mykiss,860,TRR,04,IN,Q_tlw,2024,3779,A
+Venezuela (Bolivarian Republic of),Rainbow trout,Oncorhynchus mykiss,862,TRR,03,IN,Q_tlw,2024,5,I
+Zimbabwe,Rainbow trout,Oncorhynchus mykiss,716,TRR,01,IN,Q_tlw,2024,56.5,A
+Bangladesh,Roho labeo,Labeo rohita,050,LRH,04,IN,Q_tlw,2024,407395,A
+Bhutan,Roho labeo,Labeo rohita,064,LRH,04,IN,Q_tlw,2024,14.5,A
+India,Roho labeo,Labeo rohita,356,LRH,04,IN,Q_tlw,2024,2018712,A
+Lao People's Democratic Republic,Roho labeo,Labeo rohita,418,LRH,04,IN,Q_tlw,2024,7750,I
+Malaysia,Roho labeo,Labeo rohita,458,LRH,04,IN,Q_tlw,2024,2650.08,A
+Myanmar,Roho labeo,Labeo rohita,104,LRH,04,IN,Q_tlw,2024,732196.54,A
+Nepal,Roho labeo,Labeo rohita,524,LRH,04,IN,Q_tlw,2024,10581,A
+Pakistan,Roho labeo,Labeo rohita,586,LRH,04,IN,Q_tlw,2024,60000,A
+Sri Lanka,Roho labeo,Labeo rohita,144,LRH,04,IN,Q_tlw,2024,2343,A
+Thailand,Roho labeo,Labeo rohita,764,LRH,04,IN,Q_tlw,2024,1384,A
+Armenia,Silver carp,Hypophthalmichthys molitrix,051,SVC,04,IN,Q_tlw,2024,120,I
+Austria,Silver carp,Hypophthalmichthys molitrix,040,SVC,05,IN,Q_tlw,2024,11.934,A
+Azerbaijan,Silver carp,Hypophthalmichthys molitrix,031,SVC,04,IN,Q_tlw,2024,57,A
+Bangladesh,Silver carp,Hypophthalmichthys molitrix,050,SVC,04,IN,Q_tlw,2024,278906,A
+Belarus,Silver carp,Hypophthalmichthys molitrix,112,SVC,05,IN,Q_tlw,2024,740.7,A
+Bhutan,Silver carp,Hypophthalmichthys molitrix,064,SVC,04,IN,Q_tlw,2024,6.96,A
+Bulgaria,Silver carp,Hypophthalmichthys molitrix,100,SVC,05,IN,Q_tlw,2024,40.958,A
+Cambodia,Silver carp,Hypophthalmichthys molitrix,116,SVC,04,IN,Q_tlw,2024,390,I
+China,Silver carp,Hypophthalmichthys molitrix,156,SVC,04,IN,Q_tlw,2024,3911127,A
+Croatia,Silver carp,Hypophthalmichthys molitrix,191,SVC,05,IN,Q_tlw,2024,230.751,A
+Cuba,Silver carp,Hypophthalmichthys molitrix,192,SVC,02,IN,Q_tlw,2024,10442.4,A
+Czechia,Silver carp,Hypophthalmichthys molitrix,203,SVC,05,IN,Q_tlw,2024,140,A
+Dominican Republic,Silver carp,Hypophthalmichthys molitrix,214,SVC,02,IN,Q_tlw,2024,1,I
+India,Silver carp,Hypophthalmichthys molitrix,356,SVC,04,IN,Q_tlw,2024,735526,A
+Iran (Islamic Republic of),Silver carp,Hypophthalmichthys molitrix,364,SVC,04,IN,Q_tlw,2024,165000,I
+Iraq,Silver carp,Hypophthalmichthys molitrix,368,SVC,04,IN,Q_tlw,2024,1000,I
+Israel,Silver carp,Hypophthalmichthys molitrix,376,SVC,04,IN,Q_tlw,2024,150,I
+Italy,Silver carp,Hypophthalmichthys molitrix,380,SVC,05,IN,Q_tlw,2024,50,A
+Kazakhstan,Silver carp,Hypophthalmichthys molitrix,398,SVC,04,IN,Q_tlw,2024,660.099,A
+Kyrgyzstan,Silver carp,Hypophthalmichthys molitrix,417,SVC,04,IN,Q_tlw,2024,1540,I
+Lao People's Democratic Republic,Silver carp,Hypophthalmichthys molitrix,418,SVC,04,IN,Q_tlw,2024,7500,I
+Morocco,Silver carp,Hypophthalmichthys molitrix,504,SVC,01,IN,Q_tlw,2024,300,A
+Myanmar,Silver carp,Hypophthalmichthys molitrix,104,SVC,04,IN,Q_tlw,2024,1500,I
+Nepal,Silver carp,Hypophthalmichthys molitrix,524,SVC,04,IN,Q_tlw,2024,12699,A
+Pakistan,Silver carp,Hypophthalmichthys molitrix,586,SVC,04,IN,Q_tlw,2024,25000,A
+Poland,Silver carp,Hypophthalmichthys molitrix,616,SVC,05,IN,Q_tlw,2024,62.44,A
+Republic of Moldova,Silver carp,Hypophthalmichthys molitrix,498,SVC,05,IN,Q_tlw,2024,4200,A
+Romania,Silver carp,Hypophthalmichthys molitrix,642,SVC,05,IN,Q_tlw,2024,978.02,A
+Russian Federation,Silver carp,Hypophthalmichthys molitrix,643,SVC,05,IN,Q_tlw,2024,41045,A
+Serbia,Silver carp,Hypophthalmichthys molitrix,688,SVC,05,IN,Q_tlw,2024,126.02,A
+Slovakia,Silver carp,Hypophthalmichthys molitrix,703,SVC,05,IN,Q_tlw,2024,13.87,A
+Sri Lanka,Silver carp,Hypophthalmichthys molitrix,144,SVC,04,IN,Q_tlw,2024,77,A
+Syrian Arab Republic,Silver carp,Hypophthalmichthys molitrix,760,SVC,04,IN,Q_tlw,2024,2,I
+Tajikistan,Silver carp,Hypophthalmichthys molitrix,762,SVC,04,IN,Q_tlw,2024,800,I
+Thailand,Silver carp,Hypophthalmichthys molitrix,764,SVC,04,IN,Q_tlw,2024,631,A
+Turkmenistan,Silver carp,Hypophthalmichthys molitrix,795,SVC,04,IN,Q_tlw,2024,50,I
+Ukraine,Silver carp,Hypophthalmichthys molitrix,804,SVC,05,IN,Q_tlw,2024,1576.2,A
+Uzbekistan,Silver carp,Hypophthalmichthys molitrix,860,SVC,04,IN,Q_tlw,2024,63438,I

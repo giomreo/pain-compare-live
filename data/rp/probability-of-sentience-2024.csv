@@ -1,0 +1,7 @@
+animal,mean,p5,median,p95
+Pigs,0.96,0.80,0.99,1.00
+Chickens,0.87,0.75,0.89,0.95
+Octopuses,0.75,0.50,0.78,0.90
+Carp,0.70,0.55,0.70,0.85
+Shrimp,0.40,0.20,0.37,0.70
+Black soldier fly,0.35,0.10,0.35,0.60

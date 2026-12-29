@@ -1,0 +1,93 @@
+threat,part,farming_system,share_of_shrimp_affected,hours_shape,hours_min,hours_max,hours_centre,hours_spread,chance_annoying_pct,chance_hurtful_pct,chance_disabling_pct,chance_excruciating_pct,multiply_by
+Low dissolved oxygen,First half of production,Extensive,1,even,1,5,,,90,9.9,0.09,0.01,days_lived_short_lives
+Low dissolved oxygen,First half of production,Semi-intensive,0.8,even,0.5,4,,,90,9.9,0.09,0.01,days_lived_short_lives
+Low dissolved oxygen,First half of production,Intensive,0.6,even,0,1,,,90,10,0,0,days_lived_short_lives
+Low dissolved oxygen,First half of production,Super-intensive,0.1,even,0,0.5,,,95,5,0,0,days_lived_short_lives
+Low dissolved oxygen,Second half of production,Extensive,1,even,1,6,,,80.815,19,0.17,0.015,days_lived_long_lives
+Low dissolved oxygen,Second half of production,Semi-intensive,0.8,even,0.5,5,,,80.815,19,0.17,0.015,days_lived_long_lives
+Low dissolved oxygen,Second half of production,Intensive,0.6,even,0,2,,,89.9,9.93,0.16,0.01,days_lived_long_lives
+Low dissolved oxygen,Second half of production,Super-intensive,0.1,even,0,1,,,90,10,0,0,days_lived_long_lives
+High temperature,,Extensive,0.2,even,1,5,,,90.97,9,0.02,0.01,days_lived
+High temperature,,Semi-intensive,0.15,even,0.5,4,,,90.8,9,0.1,0.1,days_lived
+High temperature,,Intensive,0.05,even,0,1,,,84.8,15,0.2,0,days_lived
+High temperature,,Super-intensive,0.025,even,0,0.5,,,99,1,0,0,days_lived
+Low temperature,,Extensive,0.1,even,0,2,,,95,5,0,0,days_lived
+Low temperature,,Semi-intensive,0.1,even,0,2,,,95,5,0,0,days_lived
+Low temperature,,Intensive,0.025,even,0,1,,,99,1,0,0,days_lived
+Low temperature,,Super-intensive,0.005,even,0,0.1,,,99.7,0.3,0,0,days_lived
+Low salinity,Farms with short episodes,Extensive,0.5,even,5,24,,,99.4925,0.5,0.005,0.0025,half;days_lived
+Low salinity,Farms with short episodes,Semi-intensive,0.5,even,1,24,,,99.4925,0.5,0.005,0.0025,half;days_lived
+Low salinity,Farms with short episodes,Intensive,0.5,bell,0.5,5,0,1,99.5,0.5,0,0,half;days_lived
+Low salinity,Farms with short episodes,Super-intensive,0.75,bell,0,1,0,1,99.95,0.05,0,0,half;days_lived
+Low salinity,Farms with long episodes,Extensive,0.5,even,5,24,,,99.4925,0.5,0.005,0.0025,half;days_lived
+Low salinity,Farms with long episodes,Semi-intensive,0.5,even,1,24,,,99.4925,0.5,0.005,0.0025,half;days_lived
+Low salinity,Farms with long episodes,Intensive,0.5,bell,20,24,0,1,99.5,0.5,0,0,half;days_lived
+Low salinity,Farms with long episodes,Super-intensive,0.75,bell,23.5,24,0,1,99.95,0.05,0,0,half;days_lived
+Non-optimal pH,,Extensive,0.3,even,1,4,,,90.8,9.09,0.1,0.01,days_lived
+Non-optimal pH,,Semi-intensive,0.2,even,1,4,,,90.8,9.09,0.1,0.01,days_lived
+Non-optimal pH,,Intensive,0.075,even,1,3,,,95,5,0,0,days_lived
+Non-optimal pH,,Super-intensive,0.05,even,0,0.5,,,95,5,0,0,days_lived
+High un-ionized ammonia,,Extensive,0.5,bell,0.5,10,2,1,48.75,50.7,0.5,0.05,days_lived
+High un-ionized ammonia,,Semi-intensive,0.4,bell,0.5,10,2,1,48.75,50.7,0.5,0.05,days_lived
+High un-ionized ammonia,,Intensive,0.6,bell,0.5,6,1,1,49.46,50,0.5,0.04,days_lived
+High un-ionized ammonia,,Super-intensive,0.3,bell,0,6,0.5,1,47.48,52,0.5,0.02,days_lived
+Pollutants,,Extensive,0.05,bell,1,6,3,1,70.925,29,0.05,0.025,days_lived
+Pollutants,,Semi-intensive,0.075,bell,1,6,2,1,70.925,29,0.05,0.025,days_lived
+Pollutants,,Intensive,0.025,bell,0.5,3,1,1,75,25,0,0,days_lived
+Pollutants,,Super-intensive,0.025,bell,0,2,0.5,1,75,25,0,0,days_lived
+High stocking density,,Extensive,0.5,fixed,,,24,,90,10,0,0,days_lived
+High stocking density,,Semi-intensive,0.8,fixed,,,24,,89.99875,10,0.000625,0.000625,days_lived
+High stocking density,,Intensive,1,fixed,,,24,,84.9975,15,0.00125,0.00125,days_lived
+High stocking density,,Super-intensive,1,fixed,,,24,,79.9975,20,0.00125,0.00125,days_lived
+Lack of substrate,P. vannamei and other penaeids,Extensive,0.05,fixed,,,12,,98,2,0,0,share_vannamei_and_others;days_lived
+Lack of substrate,P. vannamei and other penaeids,Semi-intensive,0.5,fixed,,,12,,98,2,0,0,share_vannamei_and_others;days_lived
+Lack of substrate,P. vannamei and other penaeids,Intensive,0.95,fixed,,,12,,98,2,0,0,share_vannamei_and_others;days_lived
+Lack of substrate,P. vannamei and other penaeids,Super-intensive,1,fixed,,,12,,98,2,0,0,share_vannamei_and_others;days_lived
+Lack of substrate,P. monodon,Extensive,0.05,fixed,,,12,,70,29.995,0.0025,0.0025,share_monodon;days_lived
+Lack of substrate,P. monodon,Semi-intensive,0.5,fixed,,,12,,70,29.995,0.0025,0.0025,share_monodon;days_lived
+Lack of substrate,P. monodon,Intensive,0.95,fixed,,,12,,70,29.995,0.0025,0.0025,share_monodon;days_lived
+Lack of substrate,P. monodon,Super-intensive,1,fixed,,,12,,70,29.995,0.0025,0.0025,share_monodon;days_lived
+Predators,,Extensive,0.25,even,1,3,,,97.197,2.8,0.001,0.002,days_lived
+Predators,,Semi-intensive,0.15,even,0.5,1,,,96.991,3,0.003,0.006,days_lived
+Predators,,Intensive,0.05,even,0.1,0.5,,,96.582,3.4,0.006,0.012,days_lived
+Predators,,Super-intensive,0,even,0,0,,,0,0,0,0,days_lived
+Malnutrition,,Extensive,0.05,bell,84,336,210,21,99.95,0.05,0,0,
+Malnutrition,,Semi-intensive,0.05,bell,84,168,105,21,99.95,0.05,0,0,
+Malnutrition,,Intensive,0.05,bell,84,168,126,21,99.95,0.05,0,0,
+Malnutrition,,Super-intensive,0.05,bell,42,84,63,10.5,99.95,0.05,0,0,
+Hunger,,Extensive,0.05,bell,24,672,348,87,90.9999,9,5e-05,5e-05,
+Hunger,,Semi-intensive,0.1,bell,24,168,96,24,79.9996,20,0.0002,0.0002,
+Hunger,,Intensive,0.15,bell,24,168,96,24,79.9996,20,0.0002,0.0002,
+Hunger,,Super-intensive,0.15,bell,24,168,72,24,79.9996,20,0.0002,0.0002,
+Eyestalk ablation,Right after the cut,Extensive,0.75,skewed,0.0833333333333333,2,1,0.5,9.9,35,55,0.1,female_breeders
+Eyestalk ablation,Right after the cut,Semi-intensive,0.75,skewed,0.0833333333333333,2,1,0.5,9.9,35,55,0.1,female_breeders
+Eyestalk ablation,Right after the cut,Intensive,0.98,skewed,0.0833333333333333,2,1,0.5,9.9,35,55,0.1,female_breeders
+Eyestalk ablation,Right after the cut,Super-intensive,0.98,skewed,0.0833333333333333,2,1,0.5,9.9,35,55,0.1,female_breeders
+Eyestalk ablation,The days after,Extensive,0.75,skewed,0,240,120,72,89.994,10,0.004,0.002,female_breeders
+Eyestalk ablation,The days after,Semi-intensive,0.75,skewed,0,240,120,72,89.994,10,0.004,0.002,female_breeders
+Eyestalk ablation,The days after,Intensive,0.98,skewed,0,240,120,72,89.994,10,0.004,0.002,female_breeders
+Eyestalk ablation,The days after,Super-intensive,0.98,skewed,0,240,120,72,89.994,10,0.004,0.002,female_breeders
+Biosecurity failures (disease),Acute Hepatopancreatic Necrosis Disease,Extensive,0.125,even,12,600,,,9.99,80,10,0.01,half
+Biosecurity failures (disease),Acute Hepatopancreatic Necrosis Disease,Semi-intensive,0.1775,even,12,600,,,9.99,80,10,0.01,half
+Biosecurity failures (disease),Acute Hepatopancreatic Necrosis Disease,Intensive,0.115,even,12,600,,,9.99,80,10,0.01,half
+Biosecurity failures (disease),Acute Hepatopancreatic Necrosis Disease,Super-intensive,0.0275,even,12,600,,,9.99,80,10,0.01,half
+Biosecurity failures (disease),White Spot Syndrome Virus,Extensive,0.125,even,72,240,,,19.95,50,30,0.05,half
+Biosecurity failures (disease),White Spot Syndrome Virus,Semi-intensive,0.1775,even,72,240,,,19.95,50,30,0.05,half
+Biosecurity failures (disease),White Spot Syndrome Virus,Intensive,0.115,even,72,240,,,19.95,50,30,0.05,half
+Biosecurity failures (disease),White Spot Syndrome Virus,Super-intensive,0.0275,even,72,240,,,19.95,50,30,0.05,half
+Waterless transport,,Extensive,0.05,bell,4,72,30,8,60.91,39,0.06,0.03,share_moved_without_water
+Waterless transport,,Semi-intensive,0.25,bell,4,72,30,8,60.91,39,0.06,0.03,share_moved_without_water
+Waterless transport,,Intensive,0.75,bell,4,72,30,8,60.91,39,0.06,0.03,share_moved_without_water
+Waterless transport,,Super-intensive,0.9,bell,4,72,30,8,60.91,39,0.06,0.03,share_moved_without_water
+Water-based transport,,Extensive,0.75,bell,0.1,72,24,16,74.87,25,0.1,0.03,
+Water-based transport,,Semi-intensive,0.95,bell,0.1,72,24,16,74.87,25,0.1,0.03,
+Water-based transport,,Intensive,0.7,bell,0.1,72,24,16,74.87,25,0.1,0.03,
+Water-based transport,,Super-intensive,0.5,bell,0.1,72,24,16,74.87,25,0.1,0.03,
+Harvest,,Extensive,1,even,0.333333333333333,1,,,10,69,20,1,reach_slaughter
+Harvest,,Semi-intensive,1,even,0.333333333333333,1,,,10,69,20,1,reach_slaughter
+Harvest,,Intensive,0.995,even,0.166666666666667,0.75,,,10,69,20,1,reach_slaughter
+Harvest,,Super-intensive,0.975,even,0.0833333333333333,0.333333333333333,,,10,69,20,1,reach_slaughter
+Ice-slurry slaughter,,Extensive,0.525,bell,0.008,0.16,0.06,0.015,0,1,79,20,reach_slaughter;not_stunned;not_sold_live
+Ice-slurry slaughter,,Semi-intensive,0.58125,bell,0.008,0.16,0.06,0.015,0,1,79,20,reach_slaughter;not_stunned;not_sold_live
+Ice-slurry slaughter,,Intensive,0.8649375,bell,0.008,0.16,0.06,0.015,0,1,79,20,reach_slaughter;not_stunned;not_sold_live
+Ice-slurry slaughter,,Super-intensive,0,bell,0.008,0.16,0.06,0.015,0,1,79,20,reach_slaughter;not_stunned;not_sold_live

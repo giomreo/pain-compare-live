@@ -1,0 +1,153 @@
+scenario,issue,estimator_name,estimator_weight,pain_level,probability
+Farmed salmon (HIC),Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC),Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Annoying pain,0.2357166664
+Farmed salmon (HIC),Diseases - Amoebic gill disease,AIM staff member,1.0,Annoying pain,0.34
+Farmed salmon (HIC),Diseases - Infectious salmon anaemia,AIM staff member,1.0,Annoying pain,1.0
+Farmed salmon (HIC),Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Annoying pain,0.1750459032
+Farmed salmon (HIC),Diseases - Pancreas disease,AIM staff member,1.0,Annoying pain,0.0460032523
+Farmed salmon (HIC),Cataracts and blindness,AIM staff member,1.0,Annoying pain,1.0
+Farmed salmon (HIC),Skeletal deformities,AIM staff member,1.0,Annoying pain,0.2980922748
+Farmed salmon (HIC),Treatment of sea lice - Fear,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC),Treatment of sea lice - Injuries,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC),Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Annoying pain,0.2186270223
+Farmed salmon (HIC),Early mortality,AIM staff member,1.0,Annoying pain,0.0
+Farmed salmon (HIC),Swimming/migration deprivation,AIM staff member,1.0,Annoying pain,0.25
+Farmed salmon (HIC),Crowding,AIM staff member,1.0,Annoying pain,0.7
+Farmed salmon (HIC),Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Annoying pain,0.8995
+Farmed salmon (HIC),Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC),Slaughter - Fear,AIM staff member,1.0,Annoying pain,0.04545
+Farmed salmon (HIC),Slaughter - Electrical stunning,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC),Slaughter - Percussive stunning,AIM staff member,1.0,Annoying pain,0.0
+Farmed salmon (HIC),Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC),Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Hurtful pain,0.5106529383
+Farmed salmon (HIC),Diseases - Amoebic gill disease,AIM staff member,1.0,Hurtful pain,0.56
+Farmed salmon (HIC),Diseases - Infectious salmon anaemia,AIM staff member,1.0,Hurtful pain,0.0
+Farmed salmon (HIC),Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Hurtful pain,0.6030169691
+Farmed salmon (HIC),Diseases - Pancreas disease,AIM staff member,1.0,Hurtful pain,0.6366812726
+Farmed salmon (HIC),Cataracts and blindness,AIM staff member,1.0,Hurtful pain,0.0
+Farmed salmon (HIC),Skeletal deformities,AIM staff member,1.0,Hurtful pain,0.4180004285
+Farmed salmon (HIC),Treatment of sea lice - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Farmed salmon (HIC),Treatment of sea lice - Injuries,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC),Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Hurtful pain,0.6621275533
+Farmed salmon (HIC),Early mortality,AIM staff member,1.0,Hurtful pain,0.0
+Farmed salmon (HIC),Swimming/migration deprivation,AIM staff member,1.0,Hurtful pain,0.4416666667
+Farmed salmon (HIC),Crowding,AIM staff member,1.0,Hurtful pain,0.3
+Farmed salmon (HIC),Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Hurtful pain,0.09965
+Farmed salmon (HIC),Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC),Slaughter - Fear,AIM staff member,1.0,Hurtful pain,0.31818
+Farmed salmon (HIC),Slaughter - Electrical stunning,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC),Slaughter - Percussive stunning,AIM staff member,1.0,Hurtful pain,0.0
+Farmed salmon (HIC),Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC),Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Disabling pain,0.2469877407
+Farmed salmon (HIC),Diseases - Amoebic gill disease,AIM staff member,1.0,Disabling pain,0.1
+Farmed salmon (HIC),Diseases - Infectious salmon anaemia,AIM staff member,1.0,Disabling pain,0.0
+Farmed salmon (HIC),Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Disabling pain,0.2213040124
+Farmed salmon (HIC),Diseases - Pancreas disease,AIM staff member,1.0,Disabling pain,0.3173154751
+Farmed salmon (HIC),Cataracts and blindness,AIM staff member,1.0,Disabling pain,0.0
+Farmed salmon (HIC),Skeletal deformities,AIM staff member,1.0,Disabling pain,0.2214072967
+Farmed salmon (HIC),Treatment of sea lice - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Farmed salmon (HIC),Treatment of sea lice - Injuries,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC),Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Disabling pain,0.1192454244
+Farmed salmon (HIC),Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Farmed salmon (HIC),Swimming/migration deprivation,AIM staff member,1.0,Disabling pain,0.3083333333
+Farmed salmon (HIC),Crowding,AIM staff member,1.0,Disabling pain,0.0
+Farmed salmon (HIC),Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Disabling pain,0.0008
+Farmed salmon (HIC),Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC),Slaughter - Fear,AIM staff member,1.0,Disabling pain,0.54545
+Farmed salmon (HIC),Slaughter - Electrical stunning,AIM staff member,1.0,Disabling pain,0.3666666667
+Farmed salmon (HIC),Slaughter - Percussive stunning,AIM staff member,1.0,Disabling pain,0.0
+Farmed salmon (HIC),Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Excruciating pain,0.0066426547
+Farmed salmon (HIC),Diseases - Amoebic gill disease,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Diseases - Infectious salmon anaemia,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Excruciating pain,0.0006331153507
+Farmed salmon (HIC),Diseases - Pancreas disease,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Cataracts and blindness,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Skeletal deformities,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Treatment of sea lice - Fear,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Treatment of sea lice - Injuries,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Farmed salmon (HIC),Swimming/migration deprivation,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Crowding,AIM staff member,1.0,Excruciating pain,0.0
+Farmed salmon (HIC),Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Excruciating pain,5e-05
+Farmed salmon (HIC),Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC),Slaughter - Fear,AIM staff member,1.0,Excruciating pain,0.09091
+Farmed salmon (HIC),Slaughter - Electrical stunning,AIM staff member,1.0,Excruciating pain,0.6333333333
+Farmed salmon (HIC),Slaughter - Percussive stunning,AIM staff member,1.0,Excruciating pain,1.0
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Annoying pain,0.2357166664
+Farmed salmon (HIC) with sea lice skirts,Diseases - Amoebic gill disease,AIM staff member,1.0,Annoying pain,0.34
+Farmed salmon (HIC) with sea lice skirts,Diseases - Infectious salmon anaemia,AIM staff member,1.0,Annoying pain,1
+Farmed salmon (HIC) with sea lice skirts,Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Annoying pain,0.1750459032
+Farmed salmon (HIC) with sea lice skirts,Diseases - Pancreas disease,AIM staff member,1.0,Annoying pain,0.0460032523
+Farmed salmon (HIC) with sea lice skirts,Cataracts and blindness,AIM staff member,1.0,Annoying pain,1
+Farmed salmon (HIC) with sea lice skirts,Skeletal deformities,AIM staff member,1.0,Annoying pain,0.2980922748
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Fear,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Injuries,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Annoying pain,0.2186270223
+Farmed salmon (HIC) with sea lice skirts,Early mortality,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC) with sea lice skirts,Swimming/migration deprivation,AIM staff member,1.0,Annoying pain,0.25
+Farmed salmon (HIC) with sea lice skirts,Crowding,AIM staff member,1.0,Annoying pain,0.7
+Farmed salmon (HIC) with sea lice skirts,Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Annoying pain,0.8995
+Farmed salmon (HIC) with sea lice skirts,Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Annoying pain,0.7460528168
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Fear,AIM staff member,1.0,Annoying pain,0.04545
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Electrical stunning,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Percussive stunning,AIM staff member,1.0,Annoying pain,0
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Hurtful pain,0.5106529383
+Farmed salmon (HIC) with sea lice skirts,Diseases - Amoebic gill disease,AIM staff member,1.0,Hurtful pain,0.56
+Farmed salmon (HIC) with sea lice skirts,Diseases - Infectious salmon anaemia,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC) with sea lice skirts,Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Hurtful pain,0.6030169691
+Farmed salmon (HIC) with sea lice skirts,Diseases - Pancreas disease,AIM staff member,1.0,Hurtful pain,0.6366812726
+Farmed salmon (HIC) with sea lice skirts,Cataracts and blindness,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC) with sea lice skirts,Skeletal deformities,AIM staff member,1.0,Hurtful pain,0.4180004285
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Fear,AIM staff member,1.0,Hurtful pain,0.255187638
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Injuries,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Hurtful pain,0.6621275533
+Farmed salmon (HIC) with sea lice skirts,Early mortality,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC) with sea lice skirts,Swimming/migration deprivation,AIM staff member,1.0,Hurtful pain,0.4416666667
+Farmed salmon (HIC) with sea lice skirts,Crowding,AIM staff member,1.0,Hurtful pain,0.3
+Farmed salmon (HIC) with sea lice skirts,Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Hurtful pain,0.09965
+Farmed salmon (HIC) with sea lice skirts,Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Hurtful pain,0.2537142796
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Fear,AIM staff member,1.0,Hurtful pain,0.31818
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Electrical stunning,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Percussive stunning,AIM staff member,1.0,Hurtful pain,0
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Disabling pain,0.2469877407
+Farmed salmon (HIC) with sea lice skirts,Diseases - Amoebic gill disease,AIM staff member,1.0,Disabling pain,0.1
+Farmed salmon (HIC) with sea lice skirts,Diseases - Infectious salmon anaemia,AIM staff member,1.0,Disabling pain,0
+Farmed salmon (HIC) with sea lice skirts,Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Disabling pain,0.2213040124
+Farmed salmon (HIC) with sea lice skirts,Diseases - Pancreas disease,AIM staff member,1.0,Disabling pain,0.3173154751
+Farmed salmon (HIC) with sea lice skirts,Cataracts and blindness,AIM staff member,1.0,Disabling pain,0
+Farmed salmon (HIC) with sea lice skirts,Skeletal deformities,AIM staff member,1.0,Disabling pain,0.2214072967
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Fear,AIM staff member,1.0,Disabling pain,0.744812362
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Injuries,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Disabling pain,0.1192454244
+Farmed salmon (HIC) with sea lice skirts,Early mortality,AIM staff member,1.0,Disabling pain,0.9
+Farmed salmon (HIC) with sea lice skirts,Swimming/migration deprivation,AIM staff member,1.0,Disabling pain,0.3083333333
+Farmed salmon (HIC) with sea lice skirts,Crowding,AIM staff member,1.0,Disabling pain,0
+Farmed salmon (HIC) with sea lice skirts,Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Disabling pain,0.0008
+Farmed salmon (HIC) with sea lice skirts,Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Disabling pain,0.0002329035098
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Fear,AIM staff member,1.0,Disabling pain,0.54545
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Electrical stunning,AIM staff member,1.0,Disabling pain,0.3666666667
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Percussive stunning,AIM staff member,1.0,Disabling pain,0
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by moderate sea lice infestation,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Wounds/sores caused by severe sea lice infestation,AIM staff member,1.0,Excruciating pain,0.0066426547
+Farmed salmon (HIC) with sea lice skirts,Diseases - Amoebic gill disease,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Diseases - Infectious salmon anaemia,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Diseases - Cardiomyopathy syndrome,AIM staff member,1.0,Excruciating pain,0.0006331153507
+Farmed salmon (HIC) with sea lice skirts,Diseases - Pancreas disease,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Cataracts and blindness,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Skeletal deformities,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Fear,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Injuries,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Treatment of sea lice - Thermolicer - Acute tissue damage,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Early mortality,AIM staff member,1.0,Excruciating pain,0.1
+Farmed salmon (HIC) with sea lice skirts,Swimming/migration deprivation,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Crowding,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Low dissolved oxygen - Suffocation and difficulty to breathe,AIM staff member,1.0,Excruciating pain,5e-05
+Farmed salmon (HIC) with sea lice skirts,Injuries due to social aggression from high stocking densities,AIM staff member,1.0,Excruciating pain,0
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Fear,AIM staff member,1.0,Excruciating pain,0.09091
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Electrical stunning,AIM staff member,1.0,Excruciating pain,0.6333333333
+Farmed salmon (HIC) with sea lice skirts,Slaughter - Percussive stunning,AIM staff member,1.0,Excruciating pain,1

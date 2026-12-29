@@ -1,0 +1,601 @@
+scenario_name,issue,metric,value
+Battery caged hen,Keel bone fractures,Annoying pain,30.19333333
+Battery caged hen,Skin wound,Annoying pain,1.170083333
+Battery caged hen,Skin wound (infected),Annoying pain,0.07145833333
+Battery caged hen,Vent wound,Annoying pain,0.1604166667
+Battery caged hen,Vent wound (infected),Annoying pain,0.00665
+Battery caged hen,Vent wound (fatal),Annoying pain,1.75e-05
+Battery caged hen,Fatal cannibalistic attack,Annoying pain,0
+Battery caged hen,Early mortality,Annoying pain,0
+Battery caged hen,Feather removal,Annoying pain,7.539583333
+Battery caged hen,Mutilations - Beak trimming,Annoying pain,1.041666667e-05
+Battery caged hen,Mutilations - Fear,Annoying pain,0
+Battery caged hen,Mutilations - Long term pain,Annoying pain,12
+Battery caged hen,Acute peritonitis,Annoying pain,0.05882083333
+Battery caged hen,Chronic peritonitis,Annoying pain,4.354166667
+Battery caged hen,Nest building deprivation,Annoying pain,0
+Battery caged hen,Roosting at height deprivation,Annoying pain,12.39583333
+Battery caged hen,Foraging deprivation,Annoying pain,23.33333333
+Battery caged hen,Dustbathing deprivation,Annoying pain,25.52083333
+Battery caged hen,Sunlight deprivation,Annoying pain,61.25
+Battery caged hen,Movement restriction,Annoying pain,175
+Battery caged hen,Depopulation and transport - Fractures,Annoying pain,0
+Battery caged hen,Transport - Heat stress and exhaustion,Annoying pain,0.2241666667
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009166666667
+Battery caged hen,Depopulation and transport - Fear,Annoying pain,0
+Battery caged hen,Slaughter - CO2 - Stunner,Annoying pain,0.000215859375
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.064232422e-06
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.209140625e-06
+Battery caged hen,Slaughter - CO2 - Scalding,Annoying pain,0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Annoying pain,0.000345234375
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0001476851852
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,8.320298032e-07
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,8.810763889e-07
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Battery caged hen,Keel bone fractures,Hurtful pain,37.46666667
+Battery caged hen,Skin wound,Hurtful pain,0.3979166667
+Battery caged hen,Skin wound (infected),Hurtful pain,0.04234270833
+Battery caged hen,Vent wound,Hurtful pain,0.4858333333
+Battery caged hen,Vent wound (infected),Hurtful pain,0.04971666667
+Battery caged hen,Vent wound (fatal),Hurtful pain,0.0008414583333
+Battery caged hen,Fatal cannibalistic attack,Hurtful pain,3.729166667e-07
+Battery caged hen,Early mortality,Hurtful pain,0
+Battery caged hen,Feather removal,Hurtful pain,0.5778645833
+Battery caged hen,Mutilations - Beak trimming,Hurtful pain,0
+Battery caged hen,Mutilations - Fear,Hurtful pain,3.54427275e-05
+Battery caged hen,Mutilations - Long term pain,Hurtful pain,0
+Battery caged hen,Acute peritonitis,Hurtful pain,0.3154395833
+Battery caged hen,Chronic peritonitis,Hurtful pain,2.333333333
+Battery caged hen,Nest building deprivation,Hurtful pain,8.385416667
+Battery caged hen,Roosting at height deprivation,Hurtful pain,13.85416667
+Battery caged hen,Foraging deprivation,Hurtful pain,93.33333333
+Battery caged hen,Dustbathing deprivation,Hurtful pain,10.9375
+Battery caged hen,Sunlight deprivation,Hurtful pain,0
+Battery caged hen,Movement restriction,Hurtful pain,0
+Battery caged hen,Depopulation and transport - Fractures,Hurtful pain,0
+Battery caged hen,Transport - Heat stress and exhaustion,Hurtful pain,0.4216666667
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.004354166667
+Battery caged hen,Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Battery caged hen,Slaughter - CO2 - Stunner,Hurtful pain,0.00039365625
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.128464844e-06
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.41828125e-06
+Battery caged hen,Slaughter - CO2 - Scalding,Hurtful pain,0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.000345234375
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.593457031e-05
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,1.81125e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,9.032795139e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,2.769097222e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,1.163020833e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,3.69212963e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,1.258680556e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,1.664059606e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,1.762152778e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,4.615162037e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,1.078269676e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,2.525752315e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,1.468460648e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,2.055600164e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,2.202690972e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Battery caged hen,Keel bone fractures,Disabling pain,2.649166667
+Battery caged hen,Skin wound,Disabling pain,0.0003652777778
+Battery caged hen,Skin wound (infected),Disabling pain,1.598090278e-05
+Battery caged hen,Vent wound,Disabling pain,0.08749583333
+Battery caged hen,Vent wound (infected),Disabling pain,0.018085625
+Battery caged hen,Vent wound (fatal),Disabling pain,0.00154525
+Battery caged hen,Fatal cannibalistic attack,Disabling pain,5.069444444e-07
+Battery caged hen,Early mortality,Disabling pain,0.000483984375
+Battery caged hen,Feather removal,Disabling pain,0.0328125
+Battery caged hen,Mutilations - Beak trimming,Disabling pain,0
+Battery caged hen,Mutilations - Fear,Disabling pain,0.0001034461614
+Battery caged hen,Mutilations - Long term pain,Disabling pain,0
+Battery caged hen,Acute peritonitis,Disabling pain,0.1041041667
+Battery caged hen,Chronic peritonitis,Disabling pain,0.1866666667
+Battery caged hen,Nest building deprivation,Disabling pain,13.48958333
+Battery caged hen,Roosting at height deprivation,Disabling pain,0
+Battery caged hen,Foraging deprivation,Disabling pain,0
+Battery caged hen,Dustbathing deprivation,Disabling pain,0
+Battery caged hen,Sunlight deprivation,Disabling pain,0
+Battery caged hen,Movement restriction,Disabling pain,0
+Battery caged hen,Depopulation and transport - Fractures,Disabling pain,0.4503125
+Battery caged hen,Transport - Heat stress and exhaustion,Disabling pain,0.2670833333
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.004125
+Battery caged hen,Depopulation and transport - Fear,Disabling pain,0.7029166667
+Battery caged hen,Slaughter - CO2 - Stunner,Disabling pain,8.259375e-05
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Disabling pain,7.449626953e-06
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Disabling pain,8.463984375e-06
+Battery caged hen,Slaughter - CO2 - Scalding,Disabling pain,0
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Disabling pain,5.028515625e-06
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Disabling pain,5.311523438e-06
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,6.0375e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,3.871197917e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,2.769097222e-05
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,2.713715278e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,6.138165509e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,2.051649306e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,1.757180213e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,8.810763889e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,5.824208623e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,6.167534722e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0001384548611
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,3.234809028e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,7.577256944e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,4.405381944e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,6.166800492e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,6.608072917e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,1.97067419e-06
+Battery caged hen,Keel bone fractures,Excruciating pain,0
+Battery caged hen,Skin wound,Excruciating pain,0
+Battery caged hen,Skin wound (infected),Excruciating pain,0
+Battery caged hen,Vent wound,Excruciating pain,0
+Battery caged hen,Vent wound (infected),Excruciating pain,0
+Battery caged hen,Vent wound (fatal),Excruciating pain,6.5625e-05
+Battery caged hen,Fatal cannibalistic attack,Excruciating pain,3.125e-07
+Battery caged hen,Early mortality,Excruciating pain,5.377604167e-05
+Battery caged hen,Feather removal,Excruciating pain,0
+Battery caged hen,Mutilations - Beak trimming,Excruciating pain,0
+Battery caged hen,Mutilations - Fear,Excruciating pain,0
+Battery caged hen,Mutilations - Long term pain,Excruciating pain,0
+Battery caged hen,Acute peritonitis,Excruciating pain,0.00178125
+Battery caged hen,Chronic peritonitis,Excruciating pain,0
+Battery caged hen,Nest building deprivation,Excruciating pain,0
+Battery caged hen,Roosting at height deprivation,Excruciating pain,0
+Battery caged hen,Foraging deprivation,Excruciating pain,0
+Battery caged hen,Dustbathing deprivation,Excruciating pain,0
+Battery caged hen,Sunlight deprivation,Excruciating pain,0
+Battery caged hen,Movement restriction,Excruciating pain,0
+Battery caged hen,Depopulation and transport - Fractures,Excruciating pain,7.957175926e-05
+Battery caged hen,Transport - Heat stress and exhaustion,Excruciating pain,0
+Battery caged hen,Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Battery caged hen,Depopulation and transport - Fear,Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Stunner,Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Scalding,Excruciating pain,1.005703125e-05
+Battery caged hen,Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Scalding - Fear,Excruciating pain,5.028515625e-06
+Battery caged hen,Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Battery caged hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,3.230613426e-07
+Battery caged hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,3.035129458e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,8.810763889e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,3.94134838e-06
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Battery caged hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,1.97067419e-06
+Furnished/enriched cage hen,Keel bone fractures,Annoying pain,49.06416667
+Furnished/enriched cage hen,Skin wound,Annoying pain,0.6435
+Furnished/enriched cage hen,Skin wound (infected),Annoying pain,0.042875
+Furnished/enriched cage hen,Vent wound,Annoying pain,0.07291666667
+Furnished/enriched cage hen,Vent wound (infected),Annoying pain,0.00315
+Furnished/enriched cage hen,Vent wound (fatal),Annoying pain,3.375e-05
+Furnished/enriched cage hen,Fatal cannibalistic attack,Annoying pain,0
+Furnished/enriched cage hen,Early mortality,Annoying pain,0
+Furnished/enriched cage hen,Feather removal,Annoying pain,7.539583333
+Furnished/enriched cage hen,Mutilations - Beak trimming,Annoying pain,1.041666667e-05
+Furnished/enriched cage hen,Mutilations - Fear,Annoying pain,0
+Furnished/enriched cage hen,Mutilations - Long term pain,Annoying pain,12
+Furnished/enriched cage hen,Acute peritonitis,Annoying pain,0.044115625
+Furnished/enriched cage hen,Chronic peritonitis,Annoying pain,4.354166667
+Furnished/enriched cage hen,Nest building deprivation,Annoying pain,0
+Furnished/enriched cage hen,Roosting at height deprivation,Annoying pain,20.85416667
+Furnished/enriched cage hen,Foraging deprivation,Annoying pain,46.66666667
+Furnished/enriched cage hen,Dustbathing deprivation,Annoying pain,32.8125
+Furnished/enriched cage hen,Sunlight deprivation,Annoying pain,61.25
+Furnished/enriched cage hen,Movement restriction,Annoying pain,105
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Annoying pain,0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Annoying pain,0.245
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009166666667
+Furnished/enriched cage hen,Depopulation and transport - Fear,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Annoying pain,0.000215859375
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.064232422e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.209140625e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Annoying pain,0.000345234375
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0001476851852
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,8.320298032e-07
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,8.810763889e-07
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Furnished/enriched cage hen,Keel bone fractures,Hurtful pain,60.88333333
+Furnished/enriched cage hen,Skin wound,Hurtful pain,0.2188083333
+Furnished/enriched cage hen,Skin wound (infected),Hurtful pain,0.025405625
+Furnished/enriched cage hen,Vent wound,Hurtful pain,0.2208333333
+Furnished/enriched cage hen,Vent wound (infected),Hurtful pain,0.02355
+Furnished/enriched cage hen,Vent wound (fatal),Hurtful pain,0.0016228125
+Furnished/enriched cage hen,Fatal cannibalistic attack,Hurtful pain,1.305208333e-06
+Furnished/enriched cage hen,Early mortality,Hurtful pain,0
+Furnished/enriched cage hen,Feather removal,Hurtful pain,0.5778645833
+Furnished/enriched cage hen,Mutilations - Beak trimming,Hurtful pain,0
+Furnished/enriched cage hen,Mutilations - Fear,Hurtful pain,3.54427275e-05
+Furnished/enriched cage hen,Mutilations - Long term pain,Hurtful pain,0
+Furnished/enriched cage hen,Acute peritonitis,Hurtful pain,0.2365796875
+Furnished/enriched cage hen,Chronic peritonitis,Hurtful pain,2.333333333
+Furnished/enriched cage hen,Nest building deprivation,Hurtful pain,1.048177083
+Furnished/enriched cage hen,Roosting at height deprivation,Hurtful pain,5.46875
+Furnished/enriched cage hen,Foraging deprivation,Hurtful pain,70
+Furnished/enriched cage hen,Dustbathing deprivation,Hurtful pain,3.645833333
+Furnished/enriched cage hen,Sunlight deprivation,Hurtful pain,0
+Furnished/enriched cage hen,Movement restriction,Hurtful pain,0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Hurtful pain,0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Hurtful pain,0.42875
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.004354166667
+Furnished/enriched cage hen,Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Hurtful pain,0.00039365625
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.128464844e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.41828125e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.000345234375
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.593457031e-05
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,1.81125e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,9.032795139e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,2.769097222e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,1.163020833e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,3.69212963e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,1.258680556e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,1.664059606e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,1.762152778e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,4.615162037e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,1.078269676e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,2.525752315e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,1.468460648e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,2.055600164e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,2.202690972e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Furnished/enriched cage hen,Keel bone fractures,Disabling pain,4.304895833
+Furnished/enriched cage hen,Skin wound,Disabling pain,0.0002009027778
+Furnished/enriched cage hen,Skin wound (infected),Disabling pain,9.588541667e-06
+Furnished/enriched cage hen,Vent wound,Disabling pain,0.03977083333
+Furnished/enriched cage hen,Vent wound (infected),Disabling pain,0.008566875
+Furnished/enriched cage hen,Vent wound (fatal),Disabling pain,0.002980125
+Furnished/enriched cage hen,Fatal cannibalistic attack,Disabling pain,1.774305556e-06
+Furnished/enriched cage hen,Early mortality,Disabling pain,0.000380625
+Furnished/enriched cage hen,Feather removal,Disabling pain,0.0328125
+Furnished/enriched cage hen,Mutilations - Beak trimming,Disabling pain,0
+Furnished/enriched cage hen,Mutilations - Fear,Disabling pain,0.0001034461614
+Furnished/enriched cage hen,Mutilations - Long term pain,Disabling pain,0
+Furnished/enriched cage hen,Acute peritonitis,Disabling pain,0.078078125
+Furnished/enriched cage hen,Chronic peritonitis,Disabling pain,0.1866666667
+Furnished/enriched cage hen,Nest building deprivation,Disabling pain,1.686197917
+Furnished/enriched cage hen,Roosting at height deprivation,Disabling pain,0
+Furnished/enriched cage hen,Foraging deprivation,Disabling pain,0
+Furnished/enriched cage hen,Dustbathing deprivation,Disabling pain,0
+Furnished/enriched cage hen,Sunlight deprivation,Disabling pain,0
+Furnished/enriched cage hen,Movement restriction,Disabling pain,0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Disabling pain,0.4503125
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Disabling pain,0.2670833333
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.004125
+Furnished/enriched cage hen,Depopulation and transport - Fear,Disabling pain,0.7029166667
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Disabling pain,8.259375e-05
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Disabling pain,7.449626953e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Disabling pain,8.463984375e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Disabling pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Disabling pain,5.028515625e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Disabling pain,5.311523438e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,6.0375e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,3.871197917e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,2.769097222e-05
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,2.713715278e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,6.138165509e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,2.051649306e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,1.757180213e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,8.810763889e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,5.824208623e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,6.167534722e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0001384548611
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,3.234809028e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,7.577256944e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,4.405381944e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,6.166800492e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,6.608072917e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,1.97067419e-06
+Furnished/enriched cage hen,Keel bone fractures,Excruciating pain,0
+Furnished/enriched cage hen,Skin wound,Excruciating pain,0
+Furnished/enriched cage hen,Skin wound (infected),Excruciating pain,0
+Furnished/enriched cage hen,Vent wound,Excruciating pain,0
+Furnished/enriched cage hen,Vent wound (infected),Excruciating pain,0
+Furnished/enriched cage hen,Vent wound (fatal),Excruciating pain,0.0001265625
+Furnished/enriched cage hen,Fatal cannibalistic attack,Excruciating pain,1.09375e-06
+Furnished/enriched cage hen,Early mortality,Excruciating pain,4.229166667e-05
+Furnished/enriched cage hen,Feather removal,Excruciating pain,0
+Furnished/enriched cage hen,Mutilations - Beak trimming,Excruciating pain,0
+Furnished/enriched cage hen,Mutilations - Fear,Excruciating pain,0
+Furnished/enriched cage hen,Mutilations - Long term pain,Excruciating pain,0
+Furnished/enriched cage hen,Acute peritonitis,Excruciating pain,0.0013359375
+Furnished/enriched cage hen,Chronic peritonitis,Excruciating pain,0
+Furnished/enriched cage hen,Nest building deprivation,Excruciating pain,0
+Furnished/enriched cage hen,Roosting at height deprivation,Excruciating pain,0
+Furnished/enriched cage hen,Foraging deprivation,Excruciating pain,0
+Furnished/enriched cage hen,Dustbathing deprivation,Excruciating pain,0
+Furnished/enriched cage hen,Sunlight deprivation,Excruciating pain,0
+Furnished/enriched cage hen,Movement restriction,Excruciating pain,0
+Furnished/enriched cage hen,Depopulation and transport - Fractures,Excruciating pain,7.957175926e-05
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion,Excruciating pain,0
+Furnished/enriched cage hen,Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Furnished/enriched cage hen,Depopulation and transport - Fear,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding,Excruciating pain,1.005703125e-05
+Furnished/enriched cage hen,Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Scalding - Fear,Excruciating pain,5.028515625e-06
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,3.230613426e-07
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,3.035129458e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,8.810763889e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,3.94134838e-06
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Furnished/enriched cage hen,Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,1.97067419e-06
+Aviary hen (cage-free),Keel bone fractures,Annoying pain,49.06416667
+Aviary hen (cage-free),Skin wound,Annoying pain,2.0475
+Aviary hen (cage-free),Skin wound (infected),Annoying pain,0.1327083333
+Aviary hen (cage-free),Vent wound,Annoying pain,0.2916666667
+Aviary hen (cage-free),Vent wound (infected),Annoying pain,0.01225
+Aviary hen (cage-free),Vent wound (fatal),Annoying pain,9.125e-05
+Aviary hen (cage-free),Fatal cannibalistic attack,Annoying pain,0
+Aviary hen (cage-free),Early mortality,Annoying pain,0
+Aviary hen (cage-free),Feather removal,Annoying pain,7.539583333
+Aviary hen (cage-free),Mutilations - Beak trimming,Annoying pain,1.041666667e-05
+Aviary hen (cage-free),Mutilations - Fear,Annoying pain,0
+Aviary hen (cage-free),Mutilations - Long term pain,Annoying pain,12
+Aviary hen (cage-free),Acute peritonitis,Annoying pain,0.04179375
+Aviary hen (cage-free),Chronic peritonitis,Annoying pain,4.354166667
+Aviary hen (cage-free),Nest building deprivation,Annoying pain,0
+Aviary hen (cage-free),Roosting at height deprivation,Annoying pain,3.128125
+Aviary hen (cage-free),Foraging deprivation,Annoying pain,8.75
+Aviary hen (cage-free),Dustbathing deprivation,Annoying pain,10.9375
+Aviary hen (cage-free),Sunlight deprivation,Annoying pain,61.25
+Aviary hen (cage-free),Movement restriction,Annoying pain,0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Annoying pain,0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Annoying pain,0.245
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Annoying pain,0.0009166666667
+Aviary hen (cage-free),Depopulation and transport - Fear,Annoying pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Annoying pain,0.000215859375
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Annoying pain,1.064232422e-06
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Annoying pain,1.209140625e-06
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Annoying pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Annoying pain,0.000345234375
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Annoying pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Annoying pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Annoying pain,0.0001476851852
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Annoying pain,8.320298032e-07
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Annoying pain,8.810763889e-07
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Annoying pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Annoying pain,0
+Aviary hen (cage-free),Keel bone fractures,Hurtful pain,60.88333333
+Aviary hen (cage-free),Skin wound,Hurtful pain,0.6957708333
+Aviary hen (cage-free),Skin wound (infected),Hurtful pain,0.07863645833
+Aviary hen (cage-free),Vent wound,Hurtful pain,0.8833333333
+Aviary hen (cage-free),Vent wound (infected),Hurtful pain,0.09158333333
+Aviary hen (cage-free),Vent wound (fatal),Hurtful pain,0.004387604167
+Aviary hen (cage-free),Fatal cannibalistic attack,Hurtful pain,2.983333333e-06
+Aviary hen (cage-free),Early mortality,Hurtful pain,0
+Aviary hen (cage-free),Feather removal,Hurtful pain,0.5778645833
+Aviary hen (cage-free),Mutilations - Beak trimming,Hurtful pain,0
+Aviary hen (cage-free),Mutilations - Fear,Hurtful pain,3.54427275e-05
+Aviary hen (cage-free),Mutilations - Long term pain,Hurtful pain,0
+Aviary hen (cage-free),Acute peritonitis,Hurtful pain,0.224128125
+Aviary hen (cage-free),Chronic peritonitis,Hurtful pain,2.333333333
+Aviary hen (cage-free),Nest building deprivation,Hurtful pain,0.4192708333
+Aviary hen (cage-free),Roosting at height deprivation,Hurtful pain,0.8203125
+Aviary hen (cage-free),Foraging deprivation,Hurtful pain,5.833333333
+Aviary hen (cage-free),Dustbathing deprivation,Hurtful pain,0
+Aviary hen (cage-free),Sunlight deprivation,Hurtful pain,0
+Aviary hen (cage-free),Movement restriction,Hurtful pain,0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Hurtful pain,0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Hurtful pain,0.42875
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Hurtful pain,0.004354166667
+Aviary hen (cage-free),Depopulation and transport - Fear,Hurtful pain,0.2408333333
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Hurtful pain,0.00039365625
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Hurtful pain,2.128464844e-06
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Hurtful pain,2.41828125e-06
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Hurtful pain,0.000345234375
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Hurtful pain,1.593457031e-05
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Hurtful pain,1.81125e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Hurtful pain,9.032795139e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Hurtful pain,2.769097222e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Hurtful pain,1.163020833e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Hurtful pain,3.69212963e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Hurtful pain,1.258680556e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Hurtful pain,1.664059606e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Hurtful pain,1.762152778e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Hurtful pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Hurtful pain,4.615162037e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Hurtful pain,1.078269676e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Hurtful pain,2.525752315e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Hurtful pain,1.468460648e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Hurtful pain,2.055600164e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Hurtful pain,2.202690972e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Hurtful pain,0
+Aviary hen (cage-free),Keel bone fractures,Disabling pain,4.304895833
+Aviary hen (cage-free),Skin wound,Disabling pain,0.0005177083333
+Aviary hen (cage-free),Skin wound (infected),Disabling pain,2.967881944e-05
+Aviary hen (cage-free),Vent wound,Disabling pain,0.1590833333
+Aviary hen (cage-free),Vent wound (infected),Disabling pain,0.033315625
+Aviary hen (cage-free),Vent wound (fatal),Disabling pain,0.008057375
+Aviary hen (cage-free),Fatal cannibalistic attack,Disabling pain,4.055555556e-06
+Aviary hen (cage-free),Early mortality,Disabling pain,0.00074703125
+Aviary hen (cage-free),Feather removal,Disabling pain,0.0328125
+Aviary hen (cage-free),Mutilations - Beak trimming,Disabling pain,0
+Aviary hen (cage-free),Mutilations - Fear,Disabling pain,0.0001034461614
+Aviary hen (cage-free),Mutilations - Long term pain,Disabling pain,0
+Aviary hen (cage-free),Acute peritonitis,Disabling pain,0.07396875
+Aviary hen (cage-free),Chronic peritonitis,Disabling pain,0.1866666667
+Aviary hen (cage-free),Nest building deprivation,Disabling pain,0.6744791667
+Aviary hen (cage-free),Roosting at height deprivation,Disabling pain,0
+Aviary hen (cage-free),Foraging deprivation,Disabling pain,0
+Aviary hen (cage-free),Dustbathing deprivation,Disabling pain,0
+Aviary hen (cage-free),Sunlight deprivation,Disabling pain,0
+Aviary hen (cage-free),Movement restriction,Disabling pain,0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Disabling pain,0.4498541667
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Disabling pain,0.2670833333
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Disabling pain,0.004125
+Aviary hen (cage-free),Depopulation and transport - Fear,Disabling pain,0.7029166667
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Disabling pain,8.259375e-05
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Disabling pain,7.449626953e-06
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Disabling pain,8.463984375e-06
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Disabling pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Disabling pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Disabling pain,5.028515625e-06
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Disabling pain,5.311523438e-06
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Disabling pain,6.0375e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Disabling pain,3.871197917e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Disabling pain,2.769097222e-05
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Disabling pain,2.713715278e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Disabling pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Disabling pain,6.138165509e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Disabling pain,2.051649306e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Disabling pain,1.757180213e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Disabling pain,8.810763889e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Disabling pain,5.824208623e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Disabling pain,6.167534722e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Disabling pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Disabling pain,0.0001384548611
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Disabling pain,3.234809028e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Disabling pain,7.577256944e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Disabling pain,4.405381944e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Disabling pain,6.166800492e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Disabling pain,6.608072917e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Disabling pain,1.97067419e-06
+Aviary hen (cage-free),Keel bone fractures,Excruciating pain,0
+Aviary hen (cage-free),Skin wound,Excruciating pain,0
+Aviary hen (cage-free),Skin wound (infected),Excruciating pain,0
+Aviary hen (cage-free),Vent wound,Excruciating pain,0
+Aviary hen (cage-free),Vent wound (infected),Excruciating pain,0
+Aviary hen (cage-free),Vent wound (fatal),Excruciating pain,0.0003421875
+Aviary hen (cage-free),Fatal cannibalistic attack,Excruciating pain,2.5e-06
+Aviary hen (cage-free),Early mortality,Excruciating pain,8.300347222e-05
+Aviary hen (cage-free),Feather removal,Excruciating pain,0
+Aviary hen (cage-free),Mutilations - Beak trimming,Excruciating pain,0
+Aviary hen (cage-free),Mutilations - Fear,Excruciating pain,0
+Aviary hen (cage-free),Mutilations - Long term pain,Excruciating pain,0
+Aviary hen (cage-free),Acute peritonitis,Excruciating pain,0.001265625
+Aviary hen (cage-free),Chronic peritonitis,Excruciating pain,0
+Aviary hen (cage-free),Nest building deprivation,Excruciating pain,0
+Aviary hen (cage-free),Roosting at height deprivation,Excruciating pain,0
+Aviary hen (cage-free),Foraging deprivation,Excruciating pain,0
+Aviary hen (cage-free),Dustbathing deprivation,Excruciating pain,0
+Aviary hen (cage-free),Sunlight deprivation,Excruciating pain,0
+Aviary hen (cage-free),Movement restriction,Excruciating pain,0
+Aviary hen (cage-free),Depopulation and transport - Fractures,Excruciating pain,5.092592593e-05
+Aviary hen (cage-free),Transport - Heat stress and exhaustion,Excruciating pain,0
+Aviary hen (cage-free),Transport - Heat stress and exhaustion (Fatal),Excruciating pain,0
+Aviary hen (cage-free),Depopulation and transport - Fear,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Stunner,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Proper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Neck cutting (Improper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding,Excruciating pain,1.005703125e-05
+Aviary hen (cage-free),Slaughter - CO2 - Stunner - Fear,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Scalding - Fear,Excruciating pain,5.028515625e-06
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding - Fear,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - CO2 - Bleeding (Improper) - Fear,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Proper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Lame),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Leg compression (Injured),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Inversion,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Wing fractures,Excruciating pain,3.230613426e-07
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Pre-stun shocks,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Electronarcosis,Excruciating pain,3.035129458e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Immobilization,Excruciating pain,8.810763889e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Proper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Neck cutting (Improper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Scalding,Excruciating pain,3.94134838e-06
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Shackling,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Effective),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Waterbath (Ineffective),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Stun to neck,Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Proper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Bleeding (Improper),Excruciating pain,0
+Aviary hen (cage-free),Slaughter - Electric waterbath stunning - Fear - Scalding,Excruciating pain,1.97067419e-06

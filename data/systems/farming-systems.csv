@@ -1,0 +1,34 @@
+animal,system,value,unit,region,year,source,where,link
+Pigs,Backyard,19,% of the pig meat produced,World,2005,"MacLeod et al. (2013), FAO",p. 5,https://www.fao.org/4/i3460e/i3460e.pdf
+Pigs,Intermediate,20,% of the pig meat produced,World,2005,"MacLeod et al. (2013), FAO",p. 5,https://www.fao.org/4/i3460e/i3460e.pdf
+Pigs,Industrial,61,% of the pig meat produced,World,2005,"MacLeod et al. (2013), FAO",p. 5,https://www.fao.org/4/i3460e/i3460e.pdf
+Pigs,"Backyard, outside the OECD",3800,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,"Backyard, OECD",99,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,"Intermediate, outside the OECD",2441,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,"Intermediate, OECD",180,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,"Industrial, outside the OECD",2937,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,"Industrial, OECD",5428,"protein from pigs, in the unit of the table",World,2010,"Mottet et al. (2017), Global Food Security",table 1,https://doi.org/10.1016/j.gfs.2017.01.001
+Pigs,Farms that sell more than 500 pigs a year,37.6,% of the pigs produced,China,2011,"Wang and Li (2024), Animal Bioscience",,https://pmc.ncbi.nlm.nih.gov/articles/PMC11016695/
+Pigs,Farms that sell more than 500 pigs a year,65,% of the pigs produced,China,2022,"Wang and Li (2024), Animal Bioscience",,https://pmc.ncbi.nlm.nih.gov/articles/PMC11016695/
+Cattle,Mixed farming,79,% of the beef produced,World,2005,"Opio et al. (2013), FAO",p. 5,https://www.fao.org/4/i3461e/i3461e.pdf
+Cattle,Feedlots,13,% of the beef produced,World,2010,"Mottet et al. (2017), Global Food Security",p. 2,https://doi.org/10.1016/j.gfs.2017.01.001
+Cattle,"Feedlots, earlier estimate",7,% of the beef produced,World,,"Mottet et al. (2017), Global Food Security, quoting an older estimate",p. 2,https://doi.org/10.1016/j.gfs.2017.01.001
+Sheep and goats,Mixed farming,68,% of the meat produced,World,2005,"Opio et al. (2013), FAO",p. 5,https://www.fao.org/4/i3461e/i3461e.pdf
+Rabbits,Commercial farms,119,million rabbits raised for meat,European Union,2016,"European Commission (2017), Commercial rabbit farming in the European Union",p. 3,https://www.asic-wrsa.it/documenti/ReportUECommercialRabbitFarming.pdf
+Rabbits,Backyard farms,61,million rabbits raised for meat,European Union,2016,"European Commission (2017), Commercial rabbit farming in the European Union",p. 3,https://www.asic-wrsa.it/documenti/ReportUECommercialRabbitFarming.pdf
+Rabbits,Conventional cages,85,% of commercial production,European Union,2016,"European Commission (2017), Commercial rabbit farming in the European Union",p. 9,https://www.asic-wrsa.it/documenti/ReportUECommercialRabbitFarming.pdf
+Rabbits,Enriched cages,9,% of commercial production,European Union,2016,"European Commission (2017), Commercial rabbit farming in the European Union",p. 9,https://www.asic-wrsa.it/documenti/ReportUECommercialRabbitFarming.pdf
+Rabbits,Park pens,6,% of commercial production,European Union,2016,"European Commission (2017), Commercial rabbit farming in the European Union",p. 9,https://www.asic-wrsa.it/documenti/ReportUECommercialRabbitFarming.pdf
+Salmon,Tanks on land,40000,"tonnes harvested, forecast",World,2024,"Kontali, quoted by SeafoodSource",,https://www.seafoodsource.com/news/aquaculture/kontali-analyst-land-based-salmon-farming-may-have-reached-tipping-point
+Rainbow trout,Tanks and raceways,68,% of the trout farmed in fresh water,European Union,2018,"EUMOFA (2021), Freshwater aquaculture in the EU",p. 15,https://eumofa.eu/documents/20178/442176/Freshwater+aquaculture+in+the+EU.pdf
+Rainbow trout,Recirculating systems,10,% of the rainbow trout,European Union,2018,"EUMOFA (2021), Freshwater aquaculture in the EU",p. 15,https://eumofa.eu/documents/20178/442176/Freshwater+aquaculture+in+the+EU.pdf
+Carp,Ponds,24531933,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Rice fields,4166499,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Reservoirs,3055800,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Lakes,959996,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Rivers and ditches,485583,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Other waters,940328,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by water body",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Cages,271202,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by method",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Carp,Indoor tanks,501699,"tonnes, all animals farmed in fresh water",China,2023,China Fishery Statistical Yearbook 2024,"p. 21, by method",https://cdn.theoutlawocean.com/inv/food-for-feed/doc/2024-pdf.pdf
+Crabs,Rice fields with mitten crabs,2650000,mu of land (15 mu = 1 hectare),China,2023,"National Fisheries Technology Extension Center of China (2024), report on rice-fish farming",,https://www.sohu.com/a/795755874_121123895
+Crabs,All mitten crab farms,10000000,"mu of land (15 mu = 1 hectare), about",China,2022,"Qingdao Marine Ecology Research Association (2023), Seafood Guide",p. 8,https://www.qmcs.org.cn/uploads/pdf/20240402/1b5c46abed54981a349bc7a3f47e6eb0.pdf

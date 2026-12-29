@@ -1,0 +1,259 @@
+country,species,scientific_name,COUNTRY.UN_CODE,SPECIES.ALPHA_3_CODE,AREA.CODE,ENVIRONMENT.ALPHA_2_CODE,MEASURE,PERIOD,VALUE,STATUS
+Algeria,Penaeus shrimps NEI,Penaeus spp,012,PEN,37,BW,Q_tlw,2020,1.8,A
+Australia,Penaeus shrimps NEI,Penaeus spp,036,PEN,71,BW,Q_tlw,2020,6245.2,A
+Australia,Penaeus shrimps NEI,Penaeus spp,036,PEN,81,BW,Q_tlw,2020,495,A
+Austria,Whiteleg shrimp,Penaeus vannamei,040,PNV,05,MA,Q_tlw,2020,15,I
+Bangladesh,Speckled shrimp,Metapenaeus monoceros,050,MPN,57,BW,Q_tlw,2020,4979,A
+Bangladesh,Indian white prawn,Penaeus indicus,050,PNI,57,BW,Q_tlw,2020,2545,A
+Bangladesh,Giant tiger prawn,Penaeus monodon,050,GIT,57,BW,Q_tlw,2020,64688,A
+Bangladesh,Penaeus shrimps NEI,Penaeus spp,050,PEN,57,BW,Q_tlw,2020,4293,A
+Belize,Whiteleg shrimp,Penaeus vannamei,084,PNV,31,BW,Q_tlw,2020,299.5,A
+Brazil,Whiteleg shrimp,Penaeus vannamei,076,PNV,41,BW,Q_tlw,2020,63169.9,A
+Brunei Darussalam,Giant tiger prawn,Penaeus monodon,096,GIT,71,BW,Q_tlw,2020,118.973,A
+Brunei Darussalam,Blue shrimp,Penaeus stylirostris,096,PNS,71,BW,Q_tlw,2020,142.19,A
+Brunei Darussalam,Whiteleg shrimp,Penaeus vannamei,096,PNV,71,BW,Q_tlw,2020,2784.618,A
+Bulgaria,Whiteleg shrimp,Penaeus vannamei,100,PNV,05,MA,Q_tlw,2020,5,A
+Cabo Verde,Whiteleg shrimp,Penaeus vannamei,132,PNV,34,BW,Q_tlw,2020,22,A
+Cambodia,Penaeus shrimps NEI,Penaeus spp,116,PEN,71,BW,Q_tlw,2020,712.8,A
+China,Fleshy prawn,Penaeus chinensis,156,FLP,61,BW,Q_tlw,2020,30979,A
+China,Kuruma prawn,Penaeus japonicus,156,KUP,61,BW,Q_tlw,2020,42293,A
+China,Giant tiger prawn,Penaeus monodon,156,GIT,61,BW,Q_tlw,2020,84529,A
+China,Penaeus shrimps NEI,Penaeus spp,156,PEN,61,BW,Q_tlw,2020,131965,A
+China,Whiteleg shrimp,Penaeus vannamei,156,PNV,04,IN,Q_tlw,2020,665202,A
+China,Whiteleg shrimp,Penaeus vannamei,156,PNV,61,BW,Q_tlw,2020,1197735,A
+Colombia,Whiteleg shrimp,Penaeus vannamei,170,PNV,31,BW,Q_tlw,2020,5284,A
+Costa Rica,Whiteleg shrimp,Penaeus vannamei,188,PNV,77,BW,Q_tlw,2020,2200,A
+Cuba,Southern white shrimp,Penaeus schmitti,192,PNT,31,BW,Q_tlw,2020,0,A
+Cuba,Whiteleg shrimp,Penaeus vannamei,192,PNV,31,BW,Q_tlw,2020,4724,A
+Cyprus,Indian white prawn,Penaeus indicus,196,PNI,37,BW,Q_tlw,2020,16,A
+Dominican Republic,Penaeus shrimps NEI,Penaeus spp,214,PEN,31,BW,Q_tlw,2020,10,I
+Ecuador,Whiteleg shrimp,Penaeus vannamei,218,PNV,87,BW,Q_tlw,2020,760879,A
+Egypt,Whiteleg shrimp,Penaeus vannamei,818,PNV,37,BW,Q_tlw,2020,2146,A
+El Salvador,Whiteleg shrimp,Penaeus vannamei,222,PNV,77,BW,Q_tlw,2020,1040,A
+Eritrea,Penaeus shrimps NEI,Penaeus spp,232,PEN,51,BW,Q_tlw,2020,0,I
+Fiji,Giant tiger prawn,Penaeus monodon,242,GIT,71,BW,Q_tlw,2020,8.3,A
+France,Kuruma prawn,Penaeus japonicus,250,KUP,27,BW,Q_tlw,2020,50.875,A
+France,Kuruma prawn,Penaeus japonicus,250,KUP,37,BW,Q_tlw,2020,11.186,A
+France,Whiteleg shrimp,Penaeus vannamei,250,PNV,05,MA,Q_tlw,2020,3,I
+French Polynesia,Blue shrimp,Penaeus stylirostris,258,PNS,77,BW,Q_tlw,2020,144,A
+French Polynesia,Blue shrimp,Penaeus stylirostris,258,PNS,77,MA,Q_tlw,2020,7,I
+Germany,Whiteleg shrimp,Penaeus vannamei,276,PNV,05,MA,Q_tlw,2020,25,A
+Ghana,Giant tiger prawn,Penaeus monodon,288,GIT,34,BW,Q_tlw,2020,10,I
+Greece,Giant tiger prawn,Penaeus monodon,300,GIT,37,BW,Q_tlw,2020,11,I
+Guam,Whiteleg shrimp,Penaeus vannamei,316,PNV,71,BW,Q_tlw,2020,3,I
+Guatemala,Whiteleg shrimp,Penaeus vannamei,320,PNV,77,BW,Q_tlw,2020,20568,A
+Guyana,Penaeus shrimps NEI,Penaeus spp,328,PEN,31,BW,Q_tlw,2020,105.919,A
+Honduras,Whiteleg shrimp,Penaeus vannamei,340,PNV,77,BW,Q_tlw,2020,32451.1,A
+India,Indian white prawn,Penaeus indicus,356,PNI,57,BW,Q_tlw,2020,1209,A
+India,Giant tiger prawn,Penaeus monodon,356,GIT,57,BW,Q_tlw,2020,31032,A
+India,Whiteleg shrimp,Penaeus vannamei,356,PNV,57,BW,Q_tlw,2020,894772,A
+Indonesia,Metapenaeus shrimps NEI,Metapenaeus spp,360,MET,71,BW,Q_tlw,2020,49530,A
+Indonesia,Banana prawn,Penaeus merguiensis,360,PBA,71,BW,Q_tlw,2020,1385,A
+Indonesia,Giant tiger prawn,Penaeus monodon,360,GIT,71,BW,Q_tlw,2020,133237,A
+Indonesia,Whiteleg shrimp,Penaeus vannamei,360,PNV,71,BW,Q_tlw,2020,696570,A
+Iran (Islamic Republic of),Whiteleg shrimp,Penaeus vannamei,364,PNV,51,BW,Q_tlw,2020,48450,A
+Italy,Kuruma prawn,Penaeus japonicus,380,KUP,37,BW,Q_tlw,2020,1.4,A
+Japan,Kuruma prawn,Penaeus japonicus,392,KUP,61,BW,Q_tlw,2020,1369,A
+Lebanon,Whiteleg shrimp,Penaeus vannamei,422,PNV,37,BW,Q_tlw,2020,8,I
+Madagascar,Giant tiger prawn,Penaeus monodon,450,GIT,51,BW,Q_tlw,2020,5272.97,A
+Malaysia,Giant tiger prawn,Penaeus monodon,458,GIT,57,BW,Q_tlw,2020,9273.09,A
+Malaysia,Giant tiger prawn,Penaeus monodon,458,GIT,71,BW,Q_tlw,2020,4251.667,A
+Malaysia,Whiteleg shrimp,Penaeus vannamei,458,PNV,57,BW,Q_tlw,2020,7925.31,A
+Malaysia,Whiteleg shrimp,Penaeus vannamei,458,PNV,71,BW,Q_tlw,2020,27223.337,A
+Mexico,Northern brown shrimp,Penaeus aztecus,484,ABS,77,BW,Q_tlw,2020,16.136,A
+Mexico,Northern white shrimp,Penaeus setiferus,484,PST,31,BW,Q_tlw,2020,0.496,A
+Mexico,Blue shrimp,Penaeus stylirostris,484,PNS,31,BW,Q_tlw,2020,3.72,A
+Mexico,Blue shrimp,Penaeus stylirostris,484,PNS,77,BW,Q_tlw,2020,497.65,A
+Mexico,Whiteleg shrimp,Penaeus vannamei,484,PNV,02,BW,Q_tlw,2020,0,A
+Mexico,Whiteleg shrimp,Penaeus vannamei,484,PNV,31,BW,Q_tlw,2020,2194.201,A
+Mexico,Whiteleg shrimp,Penaeus vannamei,484,PNV,77,BW,Q_tlw,2020,211833.381,A
+Mozambique,Giant tiger prawn,Penaeus monodon,508,GIT,51,BW,Q_tlw,2020,150,I
+Myanmar,Giant tiger prawn,Penaeus monodon,104,GIT,57,BW,Q_tlw,2020,59649.86,A
+New Caledonia,Blue shrimp,Penaeus stylirostris,540,PNS,71,BW,Q_tlw,2020,1472,A
+Nicaragua,Whiteleg shrimp,Penaeus vannamei,558,PNV,77,BW,Q_tlw,2020,29459,A
+Nigeria,Penaeus shrimps NEI,Penaeus spp,566,PEN,34,BW,Q_tlw,2020,89.484,A
+Northern Mariana Islands,Whiteleg shrimp,Penaeus vannamei,580,PNV,71,BW,Q_tlw,2020,5,I
+Pakistan,Penaeus shrimps NEI,Penaeus spp,586,PEN,51,BW,Q_tlw,2020,142,A
+Panama,Whiteleg shrimp,Penaeus vannamei,591,PNV,77,BW,Q_tlw,2020,2224,A
+Peru,Whiteleg shrimp,Penaeus vannamei,604,PNV,03,IN,Q_tlw,2020,3840.298,A
+Peru,Whiteleg shrimp,Penaeus vannamei,604,PNV,87,BW,Q_tlw,2020,31392.655,A
+Philippines,Metapenaeus shrimps NEI,Metapenaeus spp,608,MET,71,BW,Q_tlw,2020,408.33,A
+Philippines,Banana prawn,Penaeus merguiensis,608,PBA,71,BW,Q_tlw,2020,1017.718,A
+Philippines,Banana prawn,Penaeus merguiensis,608,PBA,71,MA,Q_tlw,2020,0.21,A
+Philippines,Giant tiger prawn,Penaeus monodon,608,GIT,71,BW,Q_tlw,2020,42093.242,A
+Philippines,Giant tiger prawn,Penaeus monodon,608,GIT,71,MA,Q_tlw,2020,0.133,A
+Philippines,Whiteleg shrimp,Penaeus vannamei,608,PNV,71,BW,Q_tlw,2020,20632.89,A
+Qatar,Whiteleg shrimp,Penaeus vannamei,634,PNV,51,BW,Q_tlw,2020,0.8,A
+Republic of Korea,Fleshy prawn,Penaeus chinensis,410,FLP,61,BW,Q_tlw,2020,1,A
+Republic of Korea,Whiteleg shrimp,Penaeus vannamei,410,PNV,61,BW,Q_tlw,2020,8124,A
+Saudi Arabia,Whiteleg shrimp,Penaeus vannamei,682,PNV,51,BW,Q_tlw,2020,46629.61,A
+Seychelles,Giant tiger prawn,Penaeus monodon,690,GIT,51,BW,Q_tlw,2020,0,A
+Singapore,Giant tiger prawn,Penaeus monodon,702,GIT,71,BW,Q_tlw,2020,4.88,A
+Singapore,Giant tiger prawn,Penaeus monodon,702,GIT,71,MA,Q_tlw,2020,0.16,A
+Singapore,Penaeus shrimps NEI,Penaeus spp,702,PEN,71,BW,Q_tlw,2020,57.87,A
+Singapore,Penaeus shrimps NEI,Penaeus spp,702,PEN,71,MA,Q_tlw,2020,6.64,A
+Singapore,Whiteleg shrimp,Penaeus vannamei,702,PNV,71,BW,Q_tlw,2020,6.3,A
+Singapore,Whiteleg shrimp,Penaeus vannamei,702,PNV,71,MA,Q_tlw,2020,0.03,A
+Spain,Caramote prawn,Penaeus kerathurus,724,TGS,27,BW,Q_tlw,2020,0.504,A
+Spain,Giant tiger prawn,Penaeus monodon,724,GIT,27,BW,Q_tlw,2020,22.036,A
+Spain,Whiteleg shrimp,Penaeus vannamei,724,PNV,05,MA,Q_tlw,2020,30,I
+Sri Lanka,Giant tiger prawn,Penaeus monodon,144,GIT,57,BW,Q_tlw,2020,4720,A
+Sri Lanka,Whiteleg shrimp,Penaeus vannamei,144,PNV,57,BW,Q_tlw,2020,2640,A
+Suriname,Whiteleg shrimp,Penaeus vannamei,740,PNV,31,BW,Q_tlw,2020,10,I
+Switzerland,Whiteleg shrimp,Penaeus vannamei,756,PNV,05,MA,Q_tlw,2020,30,A
+Taiwan Province of China,Greasyback shrimp,Metapenaeus ensis,158,MPE,61,BW,Q_tlw,2020,180.17,A
+Taiwan Province of China,Kuruma prawn,Penaeus japonicus,158,KUP,61,BW,Q_tlw,2020,10.731,A
+Taiwan Province of China,Giant tiger prawn,Penaeus monodon,158,GIT,61,BW,Q_tlw,2020,269.881,A
+Taiwan Province of China,Whiteleg shrimp,Penaeus vannamei,158,PNV,04,IN,Q_tlw,2020,3589.653,A
+Taiwan Province of China,Whiteleg shrimp,Penaeus vannamei,158,PNV,61,BW,Q_tlw,2020,4467.502,A
+Thailand,Metapenaeus shrimps NEI,Metapenaeus spp,764,MET,71,BW,Q_tlw,2020,76,A
+Thailand,Banana prawn,Penaeus merguiensis,764,PBA,71,BW,Q_tlw,2020,93,A
+Thailand,Giant tiger prawn,Penaeus monodon,764,GIT,57,BW,Q_tlw,2020,8927,A
+Thailand,Giant tiger prawn,Penaeus monodon,764,GIT,71,BW,Q_tlw,2020,5893,A
+Thailand,Penaeus shrimps NEI,Penaeus spp,764,PEN,71,BW,Q_tlw,2020,47,A
+Thailand,Whiteleg shrimp,Penaeus vannamei,764,PNV,57,BW,Q_tlw,2020,63650,A
+Thailand,Whiteleg shrimp,Penaeus vannamei,764,PNV,71,BW,Q_tlw,2020,309983,A
+Timor-Leste,Penaeus shrimps NEI,Penaeus spp,626,PEN,57,BW,Q_tlw,2020,1,I
+Timor-Leste,Whiteleg shrimp,Penaeus vannamei,626,PNV,57,BW,Q_tlw,2020,12,I
+United Arab Emirates,Indian white prawn,Penaeus indicus,784,PNI,51,BW,Q_tlw,2020,180,A
+United Kingdom of Great Britain and Northern Ireland,Whiteleg shrimp,Penaeus vannamei,826,PNV,05,MA,Q_tlw,2020,7,I
+United Republic of Tanzania,Giant tiger prawn,Penaeus monodon,834,GIT,51,BW,Q_tlw,2020,73.56,A
+United States of America,Whiteleg shrimp,Penaeus vannamei,840,PNV,31,BW,Q_tlw,2020,2035,A
+Vanuatu,Blue shrimp,Penaeus stylirostris,548,PNS,71,BW,Q_tlw,2020,0.15,A
+Vanuatu,Whiteleg shrimp,Penaeus vannamei,548,PNV,71,BW,Q_tlw,2020,0.2,A
+Venezuela (Bolivarian Republic of),Whiteleg shrimp,Penaeus vannamei,862,PNV,31,BW,Q_tlw,2020,31250,I
+Viet Nam,Metapenaeus shrimps NEI,Metapenaeus spp,704,MET,71,BW,Q_tlw,2020,50770.33,A
+Viet Nam,Banana prawn,Penaeus merguiensis,704,PBA,71,BW,Q_tlw,2020,0,A
+Viet Nam,Giant tiger prawn,Penaeus monodon,704,GIT,71,BW,Q_tlw,2020,263139.38,A
+Viet Nam,Whiteleg shrimp,Penaeus vannamei,704,PNV,71,BW,Q_tlw,2020,621199.08,A
+Australia,Penaeus shrimps NEI,Penaeus spp,036,PEN,71,BW,Q_tlw,2024,9603,A
+Austria,Whiteleg shrimp,Penaeus vannamei,040,PNV,05,MA,Q_tlw,2024,24.537,A
+Bangladesh,Speckled shrimp,Metapenaeus monoceros,050,MPN,57,BW,Q_tlw,2024,6030,A
+Bangladesh,Indian white prawn,Penaeus indicus,050,PNI,57,BW,Q_tlw,2024,3068,A
+Bangladesh,Giant tiger prawn,Penaeus monodon,050,GIT,57,BW,Q_tlw,2024,75990,A
+Bangladesh,Penaeus shrimps NEI,Penaeus spp,050,PEN,57,BW,Q_tlw,2024,5153,A
+Belize,Whiteleg shrimp,Penaeus vannamei,084,PNV,31,BW,Q_tlw,2024,207,A
+Brazil,Whiteleg shrimp,Penaeus vannamei,076,PNV,41,BW,Q_tlw,2024,146831.98,A
+Brunei Darussalam,Giant tiger prawn,Penaeus monodon,096,GIT,71,BW,Q_tlw,2024,50,I
+Brunei Darussalam,Blue shrimp,Penaeus stylirostris,096,PNS,71,BW,Q_tlw,2024,2,I
+Brunei Darussalam,Whiteleg shrimp,Penaeus vannamei,096,PNV,71,BW,Q_tlw,2024,1045,I
+Bulgaria,Whiteleg shrimp,Penaeus vannamei,100,PNV,05,MA,Q_tlw,2024,22.631,A
+Cabo Verde,Whiteleg shrimp,Penaeus vannamei,132,PNV,34,BW,Q_tlw,2024,35,A
+Cambodia,Penaeus shrimps NEI,Penaeus spp,116,PEN,71,BW,Q_tlw,2024,920,I
+China,Fleshy prawn,Penaeus chinensis,156,FLP,61,BW,Q_tlw,2024,27249,A
+China,Kuruma prawn,Penaeus japonicus,156,KUP,61,BW,Q_tlw,2024,44499,A
+China,Giant tiger prawn,Penaeus monodon,156,GIT,61,BW,Q_tlw,2024,137965,A
+China,Penaeus shrimps NEI,Penaeus spp,156,PEN,61,BW,Q_tlw,2024,114781,I
+China,Whiteleg shrimp,Penaeus vannamei,156,PNV,04,IN,Q_tlw,2024,840127,A
+China,Whiteleg shrimp,Penaeus vannamei,156,PNV,61,BW,Q_tlw,2024,1533758,A
+Colombia,Whiteleg shrimp,Penaeus vannamei,170,PNV,31,BW,Q_tlw,2024,5000,I
+Costa Rica,Whiteleg shrimp,Penaeus vannamei,188,PNV,77,BW,Q_tlw,2024,1906.8,A
+Cuba,Whiteleg shrimp,Penaeus vannamei,192,PNV,31,BW,Q_tlw,2024,1103.4,A
+Cyprus,Indian white prawn,Penaeus indicus,196,PNI,37,BW,Q_tlw,2024,15.6,A
+Dominican Republic,Penaeus shrimps NEI,Penaeus spp,214,PEN,31,BW,Q_tlw,2024,10,I
+Ecuador,Whiteleg shrimp,Penaeus vannamei,218,PNV,87,BW,Q_tlw,2024,1218000,I
+Egypt,Whiteleg shrimp,Penaeus vannamei,818,PNV,37,BW,Q_tlw,2024,2473,A
+El Salvador,Whiteleg shrimp,Penaeus vannamei,222,PNV,77,BW,Q_tlw,2024,850,I
+Eritrea,Penaeus shrimps NEI,Penaeus spp,232,PEN,51,BW,Q_tlw,2024,0,I
+Fiji,Giant tiger prawn,Penaeus monodon,242,GIT,71,BW,Q_tlw,2024,46,A
+France,Kuruma prawn,Penaeus japonicus,250,KUP,27,BW,Q_tlw,2024,100,I
+France,Kuruma prawn,Penaeus japonicus,250,KUP,37,BW,Q_tlw,2024,10,I
+France,Whiteleg shrimp,Penaeus vannamei,250,PNV,05,MA,Q_tlw,2024,10,I
+French Polynesia,Blue shrimp,Penaeus stylirostris,258,PNS,77,BW,Q_tlw,2024,116.1,A
+Germany,Whiteleg shrimp,Penaeus vannamei,276,PNV,05,MA,Q_tlw,2024,34.2,A
+Ghana,Giant tiger prawn,Penaeus monodon,288,GIT,34,BW,Q_tlw,2024,10,I
+Greece,Kuruma prawn,Penaeus japonicus,300,KUP,37,BW,Q_tlw,2024,2.211,A
+Greece,Giant tiger prawn,Penaeus monodon,300,GIT,37,BW,Q_tlw,2024,15,I
+Greece,Whiteleg shrimp,Penaeus vannamei,300,PNV,37,BW,Q_tlw,2024,30,I
+Guam,Whiteleg shrimp,Penaeus vannamei,316,PNV,71,BW,Q_tlw,2024,1,A
+Guatemala,Whiteleg shrimp,Penaeus vannamei,320,PNV,77,BW,Q_tlw,2024,9100,A
+Guyana,Southern white shrimp,Penaeus schmitti,328,PNT,31,BW,Q_tlw,2024,330,I
+Guyana,Southern brown shrimp,Penaeus subtilis,328,PNU,31,BW,Q_tlw,2024,330,I
+Guyana,Whiteleg shrimp,Penaeus vannamei,328,PNV,31,BW,Q_tlw,2024,620,I
+Honduras,Whiteleg shrimp,Penaeus vannamei,340,PNV,77,BW,Q_tlw,2024,43400,I
+India,Indian white prawn,Penaeus indicus,356,PNI,57,BW,Q_tlw,2024,1545,A
+India,Giant tiger prawn,Penaeus monodon,356,GIT,57,BW,Q_tlw,2024,93516,A
+India,Whiteleg shrimp,Penaeus vannamei,356,PNV,04,IN,Q_tlw,2024,42892,I
+India,Whiteleg shrimp,Penaeus vannamei,356,PNV,57,BW,Q_tlw,2024,1140561,A
+Indonesia,Metapenaeus shrimps NEI,Metapenaeus spp,360,MET,71,BW,Q_tlw,2024,52503.62,A
+Indonesia,Banana prawn,Penaeus merguiensis,360,PBA,71,BW,Q_tlw,2024,3254,A
+Indonesia,Giant tiger prawn,Penaeus monodon,360,GIT,71,BW,Q_tlw,2024,114324.06,A
+Indonesia,Whiteleg shrimp,Penaeus vannamei,360,PNV,04,IN,Q_tlw,2024,18000,I
+Indonesia,Whiteleg shrimp,Penaeus vannamei,360,PNV,71,BW,Q_tlw,2024,768381.97,A
+Iran (Islamic Republic of),Whiteleg shrimp,Penaeus vannamei,364,PNV,51,BW,Q_tlw,2024,45473,A
+Japan,Kuruma prawn,Penaeus japonicus,392,KUP,61,BW,Q_tlw,2024,1400,A
+Kazakhstan,Whiteleg shrimp,Penaeus vannamei,398,PNV,04,MA,Q_tlw,2024,25,I
+Kenya,Penaeus shrimps NEI,Penaeus spp,404,PEN,51,MA,Q_tlw,2024,1,I
+Kuwait,Whiteleg shrimp,Penaeus vannamei,414,PNV,04,BW,Q_tlw,2024,2,I
+Lebanon,Whiteleg shrimp,Penaeus vannamei,422,PNV,37,BW,Q_tlw,2024,10,I
+Madagascar,Giant tiger prawn,Penaeus monodon,450,GIT,51,BW,Q_tlw,2024,4486.62,A
+Malaysia,Giant tiger prawn,Penaeus monodon,458,GIT,57,BW,Q_tlw,2024,13038.38,A
+Malaysia,Giant tiger prawn,Penaeus monodon,458,GIT,71,BW,Q_tlw,2024,9264.09,A
+Malaysia,Whiteleg shrimp,Penaeus vannamei,458,PNV,57,BW,Q_tlw,2024,15745.31,A
+Malaysia,Whiteleg shrimp,Penaeus vannamei,458,PNV,71,BW,Q_tlw,2024,22923.01,A
+Mauritius,Whiteleg shrimp,Penaeus vannamei,480,PNV,01,IN,Q_tlw,2024,8.8,A
+Mexico,Blue shrimp,Penaeus stylirostris,484,PNS,77,BW,Q_tlw,2024,540.212,A
+Mexico,Whiteleg shrimp,Penaeus vannamei,484,PNV,31,BW,Q_tlw,2024,355.148,A
+Mexico,Whiteleg shrimp,Penaeus vannamei,484,PNV,77,BW,Q_tlw,2024,215058.769,A
+Morocco,Whiteleg shrimp,Penaeus vannamei,504,PNV,34,BW,Q_tlw,2024,6.538,A
+Mozambique,Giant tiger prawn,Penaeus monodon,508,GIT,51,BW,Q_tlw,2024,250,A
+Myanmar,Giant tiger prawn,Penaeus monodon,104,GIT,57,BW,Q_tlw,2024,31699.31,A
+Myanmar,Whiteleg shrimp,Penaeus vannamei,104,PNV,57,BW,Q_tlw,2024,8784.97,A
+New Caledonia,Blue shrimp,Penaeus stylirostris,540,PNS,71,BW,Q_tlw,2024,1260,A
+Nicaragua,Whiteleg shrimp,Penaeus vannamei,558,PNV,77,BW,Q_tlw,2024,17950,I
+Nigeria,Penaeus shrimps NEI,Penaeus spp,566,PEN,34,BW,Q_tlw,2024,100,I
+Northern Mariana Islands,Whiteleg shrimp,Penaeus vannamei,580,PNV,71,BW,Q_tlw,2024,5,I
+Oman,Whiteleg shrimp,Penaeus vannamei,512,PNV,51,BW,Q_tlw,2024,3120,I
+Pakistan,Whiteleg shrimp,Penaeus vannamei,586,PNV,51,BW,Q_tlw,2024,120,A
+Panama,Whiteleg shrimp,Penaeus vannamei,591,PNV,77,BW,Q_tlw,2024,12474.3,A
+Peru,Whiteleg shrimp,Penaeus vannamei,604,PNV,87,BW,Q_tlw,2024,22646,A
+Philippines,Metapenaeus shrimps NEI,Metapenaeus spp,608,MET,71,BW,Q_tlw,2024,219.65,A
+Philippines,Banana prawn,Penaeus merguiensis,608,PBA,71,BW,Q_tlw,2024,355.15,A
+Philippines,Banana prawn,Penaeus merguiensis,608,PBA,71,MA,Q_tlw,2024,0.12,A
+Philippines,Giant tiger prawn,Penaeus monodon,608,GIT,71,BW,Q_tlw,2024,22855.2,A
+Philippines,Giant tiger prawn,Penaeus monodon,608,GIT,71,MA,Q_tlw,2024,0.15,A
+Philippines,Whiteleg shrimp,Penaeus vannamei,608,PNV,71,BW,Q_tlw,2024,48115.37,A
+Qatar,Whiteleg shrimp,Penaeus vannamei,634,PNV,51,BW,Q_tlw,2024,5.68,A
+Republic of Korea,Whiteleg shrimp,Penaeus vannamei,410,PNV,61,BW,Q_tlw,2024,7765.937,A
+Saudi Arabia,Whiteleg shrimp,Penaeus vannamei,682,PNV,51,BW,Q_tlw,2024,71319,A
+Seychelles,Giant tiger prawn,Penaeus monodon,690,GIT,51,BW,Q_tlw,2024,0,A
+Seychelles,Whiteleg shrimp,Penaeus vannamei,690,PNV,51,BW,Q_tlw,2024,100.23,A
+Singapore,Indian white prawn,Penaeus indicus,702,PNI,71,BW,Q_tlw,2024,0.182,A
+Singapore,Giant tiger prawn,Penaeus monodon,702,GIT,71,BW,Q_tlw,2024,8.454,A
+Singapore,Giant tiger prawn,Penaeus monodon,702,GIT,71,MA,Q_tlw,2024,1.424,A
+Singapore,Whiteleg shrimp,Penaeus vannamei,702,PNV,71,BW,Q_tlw,2024,103.815,A
+Singapore,Whiteleg shrimp,Penaeus vannamei,702,PNV,71,MA,Q_tlw,2024,13.629,A
+Spain,Caramote prawn,Penaeus kerathurus,724,TGS,27,BW,Q_tlw,2024,0.949,A
+Spain,Giant tiger prawn,Penaeus monodon,724,GIT,27,BW,Q_tlw,2024,0,Q
+Spain,Whiteleg shrimp,Penaeus vannamei,724,PNV,05,MA,Q_tlw,2024,80,I
+Sri Lanka,Giant tiger prawn,Penaeus monodon,144,GIT,57,BW,Q_tlw,2024,2496,A
+Sri Lanka,Whiteleg shrimp,Penaeus vannamei,144,PNV,57,BW,Q_tlw,2024,4825,A
+Suriname,Whiteleg shrimp,Penaeus vannamei,740,PNV,31,BW,Q_tlw,2024,10,I
+Switzerland,Whiteleg shrimp,Penaeus vannamei,756,PNV,05,MA,Q_tlw,2024,15,I
+Taiwan Province of China,Greasyback shrimp,Metapenaeus ensis,158,MPE,61,BW,Q_tlw,2024,100.242,A
+Taiwan Province of China,Kuruma prawn,Penaeus japonicus,158,KUP,61,BW,Q_tlw,2024,31.683,A
+Taiwan Province of China,Giant tiger prawn,Penaeus monodon,158,GIT,04,IN,Q_tlw,2024,1.3,A
+Taiwan Province of China,Giant tiger prawn,Penaeus monodon,158,GIT,61,BW,Q_tlw,2024,378.09,A
+Taiwan Province of China,Whiteleg shrimp,Penaeus vannamei,158,PNV,04,IN,Q_tlw,2024,3139.026,A
+Taiwan Province of China,Whiteleg shrimp,Penaeus vannamei,158,PNV,61,BW,Q_tlw,2024,5371.341,A
+Thailand,Metapenaeus shrimps NEI,Metapenaeus spp,764,MET,71,BW,Q_tlw,2024,42,A
+Thailand,Banana prawn,Penaeus merguiensis,764,PBA,71,BW,Q_tlw,2024,85,A
+Thailand,Giant tiger prawn,Penaeus monodon,764,GIT,04,IN,Q_tlw,2024,202,A
+Thailand,Giant tiger prawn,Penaeus monodon,764,GIT,57,BW,Q_tlw,2024,10080,A
+Thailand,Giant tiger prawn,Penaeus monodon,764,GIT,71,BW,Q_tlw,2024,10821,A
+Thailand,Penaeus shrimps NEI,Penaeus spp,764,PEN,71,BW,Q_tlw,2024,119,A
+Thailand,Whiteleg shrimp,Penaeus vannamei,764,PNV,04,IN,Q_tlw,2024,73750,A
+Thailand,Whiteleg shrimp,Penaeus vannamei,764,PNV,57,BW,Q_tlw,2024,59769,A
+Thailand,Whiteleg shrimp,Penaeus vannamei,764,PNV,71,BW,Q_tlw,2024,234925,A
+Timor-Leste,Penaeus shrimps NEI,Penaeus spp,626,PEN,57,BW,Q_tlw,2024,1,I
+Timor-Leste,Whiteleg shrimp,Penaeus vannamei,626,PNV,57,BW,Q_tlw,2024,12,I
+Türkiye,Whiteleg shrimp,Penaeus vannamei,792,PNV,37,BW,Q_tlw,2024,20,A
+United Arab Emirates,Indian white prawn,Penaeus indicus,784,PNI,51,BW,Q_tlw,2024,68,A
+United Arab Emirates,Whiteleg shrimp,Penaeus vannamei,784,PNV,04,IN,Q_tlw,2024,3,I
+United Kingdom of Great Britain and Northern Ireland,Whiteleg shrimp,Penaeus vannamei,826,PNV,05,MA,Q_tlw,2024,6,I
+United Republic of Tanzania,Giant tiger prawn,Penaeus monodon,834,GIT,51,BW,Q_tlw,2024,1.2,A
+United States of America,Whiteleg shrimp,Penaeus vannamei,840,PNV,31,BW,Q_tlw,2024,1263,I
+Venezuela (Bolivarian Republic of),Whiteleg shrimp,Penaeus vannamei,862,PNV,31,BW,Q_tlw,2024,72500,I
+Viet Nam,Metapenaeus shrimps NEI,Metapenaeus spp,704,MET,71,BW,Q_tlw,2024,64744.51,A
+Viet Nam,Giant tiger prawn,Penaeus monodon,704,GIT,71,BW,Q_tlw,2024,288553.54,A
+Viet Nam,Whiteleg shrimp,Penaeus vannamei,704,PNV,71,BW,Q_tlw,2024,934028.97,A

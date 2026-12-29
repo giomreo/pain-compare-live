@@ -1,0 +1,5 @@
+scenario_name,mortality_rate,mortality_ref,time_at_slaughter_days,slaughter_ref,notes
+Piglets (HIC),0.0256,https://porcinehealthmanagement.biomedcentral.com/articles/10.1186/s40813-021-00225-y,182,https://www.ciwf.org.uk/media/5235118/The-life-of-Pigs.pdf,Average factory farmed piglet in the EU. Link to notes.
+Piglets (mutilations banned),0.0381,"Most sources do not report an increase in mortality due to increased tail biting after tail docking bans, but one source suggests up to a 2.5% increase (source)",182,https://www.ciwf.org.uk/media/5235118/The-life-of-Pigs.pdf,"Average piglet in the EU if all mutilations (tail docking, teeth clipping, castration) are banned. Link to notes."
+Sows (HIC),0.0875,Figure 2,639.1875,Page 3,Average factory farmed sow in the EU. Link to notes.
+Sows (Crate free),0.075,Figure 2,639.1875,Page 3,Average factory farmed sow in the EU if crates were banned. Link to notes.

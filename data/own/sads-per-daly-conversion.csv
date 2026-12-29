@@ -1,0 +1,5 @@
+option_id,option,days_per_year,disutility_of_a_disabling_pain_day,sads_per_daly,what_it_is
+studies,The seven studies behind our pain weights: a disabling day costs 0.736 healthy days (our default),365,0.736,496,"A DALY is one year (365 days) of healthy life lost. In the seven studies a day of disabling pain costs 0.736 healthy days (geometric mean), so 1 DALY = 365 ÷ 0.736 = 495.9 SADs, rounded to 496. It goes with the weights of the same studies"
+survey,Dutch health survey: a disabling day costs 1.24 healthy days,365,1.24,294,"In the Dutch EQ-5D survey, AIM matches disabling pain to a state with severe problems in all five areas of life (walking, washing, daily activities, pain, anxiety). A day of it costs 1.24 healthy days, so 1 DALY = 365 ÷ 1.24 = 294.35 SADs, rounded to 294. It goes with the pain weights of the same survey"
+full,A disabling day costs exactly one healthy day,365,1,365,"A disabling-pain day is worth exactly one day of lost health, so 1 DALY = 365 ÷ 1 = 365 SADs"
+equal,Animals and people weigh the same (break-even),,,,"Not a fixed number: the Results page works out the value at which the animals' SADs equal people's DALYs"
